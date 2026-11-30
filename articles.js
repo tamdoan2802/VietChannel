@@ -1,74 +1,275 @@
+// VietChannel — dữ liệu bài viết.
+// THÊM BÀI MỚI: copy 1 khối {...} trong ARTICLES, đổi các trường theo mẫu.
+// Xem HUONG-DAN-THEM-BAI.md. Không cần sửa index.html.
+// Trường bắt buộc: id, slug, title, category, topic, region, place, date,
+// dateDisplay, excerpt, image, body. Các trường khác có thể để null / [].
 const ARTICLES = [
   {
-    id: "da-nang-cuoi-tuan",
-    title: "Cuối tuần ở Đà Nẵng: gợi ý 5 hoạt động ngoài trời cho cả gia đình",
-    category: "Đời sống",
-    date: "30/11/2026",
-    excerpt: "Biển, công viên, cầu lông vãng lai hay chợ đêm — vài gợi ý nhẹ nhàng để cuối tuần không chỉ quanh quẩn ở nhà.",
-    content: [
-      "Cuối tuần là lúc nhiều gia đình ở Đà Nẵng tìm một hoạt động chung, vừa vận động vừa thư giãn. Biển Mỹ Khê buổi sáng sớm, công viên ven sông Hàn buổi chiều hay một buổi cầu lông vãng lai đều là lựa chọn dễ sắp xếp.",
-      "Với gia đình có trẻ nhỏ, nên chọn khung giờ mát — sáng trước 9h hoặc chiều sau 16h — và chuẩn bị nước, mũ, kem chống nắng. Một buổi chơi ngắn 60-90 phút thường vừa sức hơn một buổi kéo dài cả ngày.",
-      "Bài viết này là bài mẫu của VietChannel. Khi anh đăng bài thật, chỉ cần thêm một mục mới vào file articles.js là bài sẽ tự hiện ở trang chủ, trang chuyên mục và kết quả tìm kiếm."
+    "id": "phuoc-tra",
+    "slug": "bai-phuoc-tra",
+    "title": "Theo nhịp cồng chiêng ở Phước Trà",
+    "category": "Kinh tế địa phương",
+    "topic": "kinh-te",
+    "region": "mien-nui",
+    "regionLabel": "Qua miền núi",
+    "place": "Phước Trà",
+    "date": "2026-11-23",
+    "dateDisplay": "23/11/2026",
+    "excerpt": "Đọc về tuyến du lịch cộng đồng ở vùng cao Đà Nẵng, nơi nghề đan lát, cồng chiêng và món cá niên góp phần kể câu chuyện địa phương.",
+    "image": "images/phuoc-tra.webp",
+    "featured": false,
+    "body": [
+      "Đọc về tuyến du lịch cộng đồng ở vùng cao Đà Nẵng, nơi nghề đan lát, cồng chiêng và món cá niên góp phần kể câu chuyện địa phương."
+    ],
+    "fieldNote": {
+      "title": "Ghi chép từ hiện trường",
+      "place": "Khu di tích Khu ủy Khu V, Phước Trà",
+      "body": [
+        "Tại ngày hội, người đến xem không chỉ nghe cồng chiêng. Bài gốc ghi nhận các hoạt động trình diễn và trải nghiệm nghề thủ công, trong đó có đan lát và xâu cườm."
+      ],
+      "creditName": "Cáp Vương và Văn Luận",
+      "creditUrl": "https://nongnghiephuuco.vn/da-nang-phuoc-tra-danh-thuc-tiem-nang-du-lich-vung-cao-18704.html"
+    },
+    "follow": {
+      "title": "Đọc lại bối cảnh",
+      "date": "2026-10-15",
+      "dateDisplay": "15/10/2026",
+      "text": "Trước ghi nhận về tuyến du lịch cộng đồng, bài này nói về hư hỏng trên một số tuyến đường qua Phước Trà. Bài mới không xác nhận các tuyến đã sửa xong.",
+      "linkText": "Đường lên vùng cao sau mùa mưa",
+      "linkHref": "#bai-duong-vung-cao"
+    },
+    "related": [
+      {
+        "title": "Đường lên vùng cao sau mùa mưa",
+        "href": "#bai-duong-vung-cao",
+        "text": "Để hiểu thêm chuyện đi lại, đọc lại ghi nhận về các tuyến đường qua Phước Trà sau mùa mưa."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
+        "url": "https://nongnghiephuuco.vn/da-nang-phuoc-tra-danh-thuc-tiem-nang-du-lich-vung-cao-18704.html"
+      }
     ]
   },
   {
-    id: "cau-long-vang-lai",
-    title: "Chơi cầu lông vãng lai: cần chuẩn bị gì cho buổi đầu tiên?",
-    category: "Thể thao",
-    date: "30/11/2026",
-    excerpt: "Vợt, giày, nước uống và một tinh thần thoải mái — danh sách ngắn gọn cho người mới bắt đầu chơi vãng lai.",
-    content: [
-      "Cầu lông vãng lai là hình thức chơi linh hoạt: người chơi ghép nhóm theo buổi, không cần đội cố định. Người mới chỉ cần một cây vợt vừa tay, giày đế bằng bám sân và nước uống.",
-      "Trước buổi chơi, nên nhắn trước cho người tổ chức để xác nhận giờ, sân và trình độ nhóm. Đến sớm 10 phút để khởi động giúp tránh chấn thương và làm quen với mọi người.",
-      "Đây là bài mẫu. Nội dung thật sẽ thay bằng lịch sân, địa điểm và kinh nghiệm thực tế của nhóm anh chơi."
+    "id": "que-phuoc",
+    "slug": "bai-que-phuoc",
+    "title": "Dấu chân của đàn voi Quế Phước",
+    "category": "Môi trường",
+    "topic": "moi-truong",
+    "region": "mien-nui",
+    "regionLabel": "Qua miền núi",
+    "place": "Quế Phước",
+    "date": "2026-11-22",
+    "dateDisplay": "22/11/2026",
+    "excerpt": "Bẫy ảnh và dấu vết trong rừng giúp lực lượng bảo tồn theo dõi đàn voi chín cá thể. Đây là chuyện về bảo tồn, không phải gợi ý tìm voi ngoài thực địa.",
+    "image": "images/que-phuoc.webp",
+    "featured": false,
+    "body": [
+      "Bẫy ảnh và dấu vết trong rừng giúp lực lượng bảo tồn theo dõi đàn voi chín cá thể. Đây là chuyện về bảo tồn, không phải gợi ý tìm voi ngoài thực địa."
+    ],
+    "fieldNote": {
+      "title": "Ghi chép từ hiện trường",
+      "place": "Rừng Quế Phước",
+      "body": [
+        "Bài gốc dẫn ghi nhận của lực lượng bảo vệ rừng: ngoài bẫy ảnh, dấu chân trên đất ẩm và cây cỏ bị voi tác động giúp họ lần theo hoạt động của đàn."
+      ],
+      "creditName": "Ngọc Tuần",
+      "creditUrl": "https://nongnghiephuuco.vn/da-nang-phat-hien-dan-voi-9-ca-the-giua-dai-ngan-que-phuoc-18682.html"
+    },
+    "follow": {
+      "title": "Có gì mới so với lần ghi nhận trước?",
+      "date": "2026-11-22",
+      "dateDisplay": "22/11/2026",
+      "text": "Tháng 9, Ban Quản lý rừng đặc dụng Đà Nẵng công bố ghi nhận đàn 9 cá thể qua bẫy ảnh. Bài ngày 22/11 ghi nhận đàn tiếp tục xuất hiện vào giữa tháng 11.",
+      "linkText": "Đọc bài tháng 9: Phát hiện đàn voi 9 con tại Khu bảo tồn loài và sinh cảnh voi",
+      "linkHref": "https://nbca.gov.vn/phat-hien-dan-voi-9-con-tai-khu-bao-ton-loai-va-sinh-canh-voi/"
+    },
+    "related": [
+      {
+        "title": "Qua những khu vườn ở Tiên Phước",
+        "href": "#bai-tien-phuoc",
+        "text": "Từ chuyện bảo vệ sinh cảnh, chuyển sang một lát cắt khác về cây cối và sinh kế ở những khu vườn miền núi."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
+        "url": "https://nongnghiephuuco.vn/da-nang-phat-hien-dan-voi-9-ca-the-giua-dai-ngan-que-phuoc-18682.html"
+      }
     ]
   },
   {
-    id: "ai-van-phong",
-    title: "AI cho dân văn phòng: bắt đầu từ việc nhỏ, đừng bắt đầu từ công cụ",
-    category: "Công nghệ",
-    date: "30/11/2026",
-    excerpt: "Thay vì học hết mọi công cụ AI, hãy chọn một việc lặp lại hằng ngày và làm nó nhanh hơn 30 phút.",
-    content: [
-      "Nhiều người dùng AI cảm thấy ngợp vì quá nhiều công cụ. Cách bắt đầu đơn giản nhất là chọn một việc cụ thể: tóm tắt biên bản họp, soạn email, hay tổng hợp báo cáo tuần.",
-      "Làm thử với một mẫu có sẵn, kiểm tra lại kết quả rồi mới dùng cho việc thật. Khi một việc đã quen, mới thêm việc thứ hai.",
-      "Đây là bài mẫu của VietChannel. Bài thật có thể là hướng dẫn theo từng chức danh, kèm mẫu dùng ngay."
+    "id": "hoi-an-den-long",
+    "slug": "bai-hoi-an-den-long",
+    "title": "Hội An thắp đèn bên sông Hoài",
+    "category": "Đời sống - Xã hội",
+    "topic": "doi-song",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "place": "Hội An",
+    "date": "2026-11-18",
+    "dateDisplay": "18/11/2026",
+    "excerpt": "Phố cổ và Quảng trường sông Hoài dự kiến đón lễ hội đèn lồng quốc tế từ 3 đến 6/12/2026. Một dịp nhìn Hội An kể chuyện di sản bằng ánh sáng. Nếu định ghé, hãy xem lại lịch trước khi đi.",
+    "image": "images/hoi-an-den-long.webp",
+    "featured": true,
+    "body": [
+      "Phố cổ và Quảng trường sông Hoài dự kiến đón lễ hội đèn lồng quốc tế từ 3 đến 6/12/2026. Một dịp nhìn Hội An kể chuyện di sản bằng ánh sáng. Nếu định ghé, hãy xem lại lịch trước khi đi."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [
+      {
+        "title": "Một cuối tuần vị Hàn ở Hội An",
+        "href": "#bai-hoi-an-vi-han",
+        "text": "Cũng ở Quảng trường sông Hoài, câu chuyện ẩm thực cho thấy một cách khác để phố cổ gặp gỡ những nền văn hóa mới."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
+        "url": "https://nongnghiephuuco.vn/12-thanh-pho-quoc-te-hoi-tu-tai-le-hoi-den-long-hoi-an-18589.html"
+      }
     ]
   },
   {
-    id: "quan-ca-phe-nho",
-    title: "Quán cà phê nhỏ: làm sao để khách quay lại lần hai?",
-    category: "Đời sống",
-    date: "30/11/2026",
-    excerpt: "Không phải menu dài hay giảm giá sâu — khách quay lại vì được nhớ tên, nhớ món và cảm thấy thoải mái.",
-    content: [
-      "Với quán nhỏ, lợi thế lớn nhất là sự quen thuộc. Nhớ tên khách quen, nhớ món họ hay gọi, hỏi han vài câu ngắn gọn — những điều nhỏ này tạo cảm giác được chào đón.",
-      "Menu nên gọn, làm tốt ít món hơn là làm tạm nhiều món. Chất lượng ổn định mỗi ngày quan trọng hơn một món mới mỗi tuần.",
-      "Đây là bài mẫu. Anh có thể thay bằng câu chuyện thật từ quán của mình."
+    "id": "duong-vung-cao",
+    "slug": "bai-duong-vung-cao",
+    "title": "Đường lên vùng cao sau mùa mưa",
+    "category": "Giao thông - Hạ tầng",
+    "topic": "giao-thong",
+    "region": "mien-nui",
+    "regionLabel": "Qua miền núi",
+    "place": "Miền núi Đà Nẵng",
+    "date": "2026-10-15",
+    "dateDisplay": "15/10/2026",
+    "excerpt": "Bài viết ghi nhận hư hỏng trên một số tuyến qua Phước Trà và cách địa phương ưu tiên sửa chữa. Đây là bối cảnh lúc đăng, không phải cập nhật giao thông hiện tại.",
+    "image": "images/duong-vung-cao.webp",
+    "featured": false,
+    "body": [
+      "Bài viết ghi nhận hư hỏng trên một số tuyến qua Phước Trà và cách địa phương ưu tiên sửa chữa. Đây là bối cảnh lúc đăng, không phải cập nhật giao thông hiện tại."
+    ],
+    "fieldNote": null,
+    "follow": {
+      "title": "Có gì mới?",
+      "date": "2026-11-23",
+      "dateDisplay": "23/11/2026",
+      "text": "Phước Trà ra mắt tuyến trải nghiệm du lịch cộng đồng. Đây là diễn biến mới về du lịch địa phương, không phải thông báo đường đã sửa xong.",
+      "linkText": "Theo nhịp cồng chiêng ở Phước Trà",
+      "linkHref": "#bai-phuoc-tra"
+    },
+    "related": [
+      {
+        "title": "Theo nhịp cồng chiêng ở Phước Trà",
+        "href": "#bai-phuoc-tra",
+        "text": "Đi tiếp đến Khu di tích Khu ủy Khu V để đọc về một tuyến trải nghiệm do địa phương giới thiệu."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Da-Nang-uu-tien-go-diem-nghen-ha-tang-tao-dong-luc-phat-trien-mien-nui-d28635.html"
+      }
     ]
   },
   {
-    id: "thoi-tiet-da-nang",
-    title: "Thời tiết Đà Nẵng cuối tháng 11: sáng mát, chiều có thể có mưa rào",
-    category: "Thời sự",
-    date: "30/11/2026",
-    excerpt: "Buổi sáng mát mẻ thích hợp cho hoạt động ngoài trời, buổi chiều nên mang theo áo mưa nhẹ khi ra ngoài.",
-    content: [
-      "Cuối tháng 11, Đà Nẵng thường có sáng mát và chiều nhiều mây, đôi lúc có mưa rào ngắn. Người dân ra ngoài buổi chiều nên mang theo áo mưa nhẹ và hạn chế để đồ điện tử ngoài trời mưa.",
-      "Với người chơi thể thao ngoài trời, khung giờ sáng vẫn là lựa chọn an toàn nhất trong những ngày này.",
-      "Đây là bài mẫu. Bài thời tiết thật nên cập nhật theo dự báo mới nhất trước khi đăng."
+    "id": "ly-son",
+    "slug": "bai-ly-son",
+    "title": "Chả cá Lý Sơn, chuyện từ mẻ cá tươi",
+    "category": "Kinh tế địa phương",
+    "topic": "kinh-te",
+    "region": "mien-bien",
+    "regionLabel": "Ra phía biển",
+    "place": "Lý Sơn",
+    "date": "2026-10-07",
+    "dateDisplay": "07/10/2026",
+    "excerpt": "Từ những chuyến biển đến công đoạn làm chả, bài viết kể cách người dân trên đảo tạo thêm thu nhập từ hải sản đánh bắt được.",
+    "image": "images/ly-son.webp",
+    "featured": false,
+    "body": [
+      "Từ những chuyến biển đến công đoạn làm chả, bài viết kể cách người dân trên đảo tạo thêm thu nhập từ hải sản đánh bắt được."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [
+      {
+        "title": "Qua những khu vườn ở Tiên Phước",
+        "href": "#bai-tien-phuoc",
+        "text": "Từ mẻ cá ngoài đảo đến nông sản miền núi, cả hai câu chuyện đều bắt đầu ở cách người dân làm ra giá trị từ sản vật địa phương."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
+        "url": "https://nongnghiephuuco.vn/cha-ca-ly-son-tu-san-vat-bien-den-nguon-sinh-ke-moi-17652.html"
+      }
     ]
   },
   {
-    id: "hoc-tieng-anh-qua-tro-choi",
-    title: "Học tiếng Anh qua trò chơi: trẻ nhớ từ vì được chơi, không phải vì phải học",
-    category: "Đời sống",
-    date: "30/11/2026",
-    excerpt: "Đoán hình, chọn đáp án, nhận huy hiệu — khi việc học giống trò chơi, trẻ sẽ muốn chơi thêm một lượt nữa.",
-    content: [
-      "Trẻ 5 tuổi học tốt nhất qua chơi: đoán hình, nghe và chọn, đếm và tìm đồ vật. Mỗi lượt chơi ngắn 5-10 phút, có phần thưởng nhỏ và không bị trừ điểm khi sai.",
-      "Phụ huynh có thể chơi cùng: đặt câu hỏi đơn giản, khen khi trẻ thử trả lời, và dừng lại khi trẻ mệt. Mục tiêu là trẻ thích tiếng Anh, không phải thuộc nhiều từ trong một buổi.",
-      "Đây là bài mẫu. Anh có thể thay bằng hoạt động học thật của Wind."
+    "id": "hoi-an-vi-han",
+    "slug": "bai-hoi-an-vi-han",
+    "title": "Một cuối tuần vị Hàn ở Hội An",
+    "category": "Đời sống - Xã hội",
+    "topic": "doi-song",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "place": "Hội An",
+    "date": "2026-09-25",
+    "dateDisplay": "25/09/2026",
+    "excerpt": "Đọc lại câu chuyện về sự kiện tháng 9/2026 ở Quảng trường sông Hoài, nơi khách ghé các gian ẩm thực và thử tự tay làm món Hàn.",
+    "image": "images/hoi-an-vi-han.webp",
+    "featured": false,
+    "body": [
+      "Đọc lại câu chuyện về sự kiện tháng 9/2026 ở Quảng trường sông Hoài, nơi khách ghé các gian ẩm thực và thử tự tay làm món Hàn."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [
+      {
+        "title": "Hội An thắp đèn bên sông Hoài",
+        "href": "#bai-hoi-an-den-long",
+        "text": "Rời các gian bếp, trở lại Quảng trường sông Hoài để xem Hội An chuẩn bị kể chuyện di sản bằng ánh sáng."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
+        "url": "https://nongnghiephuuco.vn/hoi-an-mo-khong-gian-trai-nghiem-am-thuc-va-van-hoa-han-quoc-17383.html"
+      }
+    ]
+  },
+  {
+    "id": "tien-phuoc",
+    "slug": "bai-tien-phuoc",
+    "title": "Qua những khu vườn ở Tiên Phước",
+    "category": "Nông nghiệp",
+    "topic": "nong-nghiep",
+    "region": "mien-nui",
+    "regionLabel": "Qua miền núi",
+    "place": "Tiên Phước",
+    "date": "2026-09-23",
+    "dateDisplay": "23/09/2026",
+    "excerpt": "Bài viết nhìn lại truyền thống làm vườn và cách người dân phát triển nông sản, đồng thời tìm cơ hội kết nối với du lịch sinh thái.",
+    "image": "images/tien-phuoc.webp",
+    "featured": false,
+    "body": [
+      "Bài viết nhìn lại truyền thống làm vườn và cách người dân phát triển nông sản, đồng thời tìm cơ hội kết nối với du lịch sinh thái."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [
+      {
+        "title": "Theo nhịp cồng chiêng ở Phước Trà",
+        "href": "#bai-phuoc-tra",
+        "text": "Từ vườn nhà ở Tiên Phước, đọc tiếp cách Phước Trà đưa nghề thủ công và sản vật vào một tuyến trải nghiệm."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
+        "url": "https://nongnghiephuuco.vn/tien-phuoc-nang-gia-tri-tu-nhung-khu-vuon-xanh-17318.html"
+      }
     ]
   }
 ];
