@@ -26,6 +26,7 @@ thư mục `images/`. **Không sửa `index.html` và `render.js`.**
   "dateDisplay": "01/12/2026",    // ngày/tháng/năm
   "excerpt": "1-2 câu tóm tắt, hiện ở trang chủ.",
   "image": "images/da-nang-moi.webp",
+  "caption": "Chú thích ảnh gốc, copy nguyên văn từ bài gốc (kèm '(Ảnh: ...)' nếu có).",
   "featured": false,              // true = bài nổi bật ở đầu trang (chỉ 1 bài)
   "body": [
     "Đoạn 1.",

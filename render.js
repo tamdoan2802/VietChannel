@@ -30,8 +30,8 @@
 
   function cardHTML(a) {
     return '<article class="article-card" id="' + esc(a.id) + '" data-topic="' + esc(a.topic) + '" data-region="' + esc(a.region) + '">'
-      + '<figure><img src="' + esc(a.image) + '" alt="" width="720" height="480" loading="lazy"><figcaption>Ảnh minh họa</figcaption></figure>'
-      + '<div class="card-content"><div class="kicker">' + esc(a.category) + '</div>'
+      + '<figure><img src="' + esc(a.image) + '" alt="" width="720" height="480" loading="lazy"></figure>'
+      + '<div class="card-content">' + (a.caption ? '<p class="card-caption">' + esc(a.caption) + '</p>' : '') + '<div class="kicker">' + esc(a.category) + '</div>'
       + '<h3><a href="#' + esc(a.slug) + '">' + esc(a.title) + '</a></h3>'
       + '<div class="meta"><a class="venue-link" href="' + venueHref(a.place) + '">' + esc(a.place) + '</a><time datetime="' + esc(a.date) + '">' + esc(a.dateDisplay) + '</time></div>'
       + '<p class="article-summary">' + esc(a.excerpt) + '</p>'
@@ -40,7 +40,7 @@
 
   function featureHTML(a) {
     var s = a.sources && a.sources[0];
-    return '<article class="feature"><figure class="feature-photo"><img src="' + esc(a.image) + '" alt="" width="720" height="480" fetchpriority="high"><figcaption>' + esc(a.place.toUpperCase()) + ' <span>· ẢNH MINH HỌA</span></figcaption></figure>'
+    return '<article class="feature"><figure class="feature-photo"><img src="' + esc(a.image) + '" alt="" width="720" height="480" fetchpriority="high"><figcaption>' + esc(a.caption || a.place) + '</figcaption></figure>'
       + '<div class="feature-copy"><div class="eyebrow"><span></span> BÀI NỔI BẬT</div>'
       + '<h2><a href="#' + esc(a.slug) + '">' + esc(a.title) + '</a></h2><p>' + esc(a.excerpt) + '</p>'
       + '<div class="feature-byline"><time datetime="' + esc(a.date) + '">' + esc(a.dateDisplay) + '</time>'
@@ -105,7 +105,7 @@
       + '<main id="' + esc(a.slug) + '-main" class="shell story-shell"><article>'
       + '<header class="reading story-heading"><div class="eyebrow"><span></span> ' + esc(a.category) + '</div><h1>' + esc(a.title) + '</h1>'
       + '<div class="meta"><a class="venue-link" href="' + venueHref(a.place) + '">' + esc(a.place) + '</a><time datetime="' + esc(a.date) + '">' + esc(a.dateDisplay) + '</time></div></header>'
-      + '<figure class="story-photo"><img src="' + esc(a.image) + '" alt="" width="720" height="480" fetchpriority="high"><figcaption>Ảnh minh họa</figcaption></figure>'
+      + '<figure class="story-photo"><img src="' + esc(a.image) + '" alt="" width="720" height="480" fetchpriority="high">' + (a.caption ? '<figcaption>' + esc(a.caption) + '</figcaption>' : '') + '</figure>'
       + '<div class="reading story-copy">' + body + sourceLine(a) + fieldNoteHTML(a) + followHTML(a) + relatedHTML(a) + '</div>'
       + '</article>' + feedbackHTML(a) + '</main>'
       + '<footer><div class="shell foot"><div><a class="brand foot-brand" href="#top"><span>VietChannel</span></a><p>Viết về Việt Nam.</p></div><p>Viết là nghề. Việt là nơi mỗi câu chuyện bắt đầu.</p><div class="foot-links"><a href="#dia-danh">Theo địa danh</a></div></div></footer>'

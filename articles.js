@@ -45,7 +45,8 @@ const ARTICLES = [
         "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/da-nang-khoi-cong-nha-may-o-to-cong-suat-150000-xe-moi-nam-18807.html"
       }
-    ]
+    ],
+    "caption": "Đại biểu, lãnh đạo thành phố Đà Nẵng cùng đại diện Tập đoàn Tân Thành Đô thực hiện nghi thức khởi công Khu liên hợp sản xuất, lắp ráp ô tô NewCity. (Ảnh: BP)"
   },
   {
     "id": "tin-chi-cac-bon-rung",
@@ -80,7 +81,8 @@ const ARTICLES = [
         "name": "Tạp chí Môi trường",
         "url": "https://tapchimoitruong.vn/da-nang-phat-trien-tin-chi-cac-bon-rung-huong-den-kinh-te-xanh-16328.html"
       }
-    ]
+    ],
+    "caption": "Các đại biểu tham dự Hội thảo, trao đổi và cập nhật những quy định pháp luật liên quan đến phát triển, quản lý tín chỉ các-bon rừng tại TP. Đà Nẵng. Ảnh: PT."
   },
   {
     "id": "evncpc-3-tot",
@@ -115,7 +117,8 @@ const ARTICLES = [
         "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/dien-luc-mien-trung-xay-dung-moi-truong-lam-viec-an-toan-tu-mo-hinh-don-vi-3-tot-18736.html"
       }
-    ]
+    ],
+    "caption": "Trụ sở Tổng công ty Điện lực miền Trung (EVNCPC) tại TP. Đà Nẵng. (Ảnh: Cáp Vương)"
   },
   {
     "id": "phuoc-tra",
@@ -165,7 +168,8 @@ const ARTICLES = [
         "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/da-nang-phuoc-tra-danh-thuc-tiem-nang-du-lich-vung-cao-18704.html"
       }
-    ]
+    ],
+    "caption": "Các đại biểu tham dự Ngày Văn hóa Việt Nam gắn với Ngày hội Đại đoàn kết toàn dân tộc năm 2026 tại xã Phước Trà, TP Đà Nẵng. (Ảnh: Văn Luận)"
   },
   {
     "id": "que-phuoc",
@@ -213,7 +217,8 @@ const ARTICLES = [
         "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/da-nang-phat-hien-dan-voi-9-ca-the-giua-dai-ngan-que-phuoc-18682.html"
       }
-    ]
+    ],
+    "caption": "Đàn voi hoang dã gồm các cá thể trưởng thành và voi con di chuyển trong khu vực rừng tự nhiên tại xã Quế Phước, TP Đà Nẵng. (Ảnh: TV)"
   },
   {
     "body": [
@@ -248,7 +253,8 @@ const ARTICLES = [
       }
     ],
     "title": "Nông nghiệp tuần hoàn: Kết nối nghiên cứu với thị trường",
-    "topic": "nong-nghiep"
+    "topic": "nong-nghiep",
+    "caption": "Hội thảo thu hút đông đảo đại biểu, nhà khoa học, doanh nghiệp, giảng viên và sinh viên tham dự."
   },
   {
     "id": "hoi-an-den-long",
@@ -281,7 +287,8 @@ const ARTICLES = [
         "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/12-thanh-pho-quoc-te-hoi-tu-tai-le-hoi-den-long-hoi-an-18589.html"
       }
-    ]
+    ],
+    "caption": "Bà Nguyễn Thị Anh Thi, Phó Chủ tịch UBND thành phố Đà Nẵng muốn khẳng định vị thế của Hội An trong việc tiếp thu tinh hoa văn hóa thế giới và lan tỏa giá trị bản địa ra năm châu. ( Ảnh: Đỗ Phi )"
   },
   {
     "body": [
@@ -316,7 +323,8 @@ const ARTICLES = [
       }
     ],
     "title": "Quảng Ngãi: Nguy cơ mất an toàn giao thông do nứt tường chắn, sạt lở Quốc lộ 24C",
-    "topic": "giao-thong"
+    "topic": "giao-thong",
+    "caption": "Tường chắn taluy dương tại Km74+600 trên Quốc lộ 24C, đoạn qua thôn Sông Trường, xã Thanh Bồng (Quảng Ngãi), xuất hiện nhiều vết nứt, có nguy cơ đổ sập xuống mặt đường. (Ảnh: PC)"
   },
   {
     "id": "quoc-lo-14d",
@@ -359,7 +367,8 @@ const ARTICLES = [
         "name": "Bạn Đường",
         "url": "https://banduong.vn/Da-Nang-thong-nhat-lo-trinh-phan-luong-xe-tren-Quoc-lo-14D-d28854.html"
       }
-    ]
+    ],
+    "caption": "Các đơn vị chức năng khảo sát thực tế để xây dựng phương án phân luồng giao thông trên Quốc lộ 14D. (Ảnh: NT)"
   },
   {
     "body": [
@@ -402,7 +411,8 @@ const ARTICLES = [
       }
     ],
     "title": "Đà Nẵng: Tháo \"nút thắt\" mặt bằng cho 3 dự án giao thông phía Nam",
-    "topic": "giao-thong"
+    "topic": "giao-thong",
+    "caption": "Phó Chủ tịch UBND thành phố Trần Nam Hưng kiểm tra hồ sơ, trao đổi với các đơn vị liên quan nhằm tháo gỡ khó khăn trong công tác giải phóng mặt bằng dự án. (Ảnh: MP)"
   },
   {
     "body": [
@@ -437,7 +447,8 @@ const ARTICLES = [
       }
     ],
     "title": "Quảng Ngãi đốc thúc nhà thầu thi công các dự án trọng điểm",
-    "topic": "kinh-te"
+    "topic": "kinh-te",
+    "caption": "Chủ tịch UBND tỉnh Nguyễn Đức Tâm phát biểu tại phiên họp. (Ảnh: TD)"
   },
   {
     "body": [
@@ -472,7 +483,8 @@ const ARTICLES = [
       }
     ],
     "title": "Chu Lai mở rộng dư địa tăng trưởng, tạo động lực mới cho kinh tế phía Nam Đà Nẵng",
-    "topic": "kinh-te"
+    "topic": "kinh-te",
+    "caption": "Khu công nghiệp với hệ thống nhà xưởng, hạ tầng giao thông đồng bộ, tạo nền tảng thu hút đầu tư và thúc đẩy phát triển kinh tế khu vực phía Nam Đà Nẵng"
   },
   {
     "body": [
@@ -515,7 +527,8 @@ const ARTICLES = [
       }
     ],
     "title": "Đà Nẵng kết nối giao thương, mở rộng đầu ra cho nông sản và sản phẩm OCOP",
-    "topic": "kinh-te"
+    "topic": "kinh-te",
+    "caption": "Các sản phẩm nông sản, đặc sản địa phương và sản phẩm OCOP được trưng bày tại gian hàng, góp phần quảng bá thương hiệu, kết nối giao thương và mở rộng thị trường tiêu thụ. (Ảnh: TN)"
   },
   {
     "body": [
@@ -550,7 +563,8 @@ const ARTICLES = [
       }
     ],
     "title": "Gia Lai: Ia Hrú phát huy thế mạnh, nâng tầm giá trị nông nghiệp",
-    "topic": "nong-nghiep"
+    "topic": "nong-nghiep",
+    "caption": "Diện tích cà phê, hồ tiêu, cao su và cây ăn quả góp phần tạo nên cơ cấu sản xuất nông nghiệp đa dạng tại xã Ia Hrú, tỉnh Gia Lai."
   },
   {
     "body": [
@@ -593,7 +607,8 @@ const ARTICLES = [
       }
     ],
     "title": "Vịnh An Hòa trở thành tâm điểm của thị trường bất động sản ở Đà Nẵng",
-    "topic": "kinh-te"
+    "topic": "kinh-te",
+    "caption": "Hệ thống nhà xưởng, hạ tầng giao thông và các khu sản xuất tại khu vực Chu Lai tạo nền tảng phát triển công nghiệp, thúc đẩy nhu cầu đô thị hóa và bất động sản phía Nam Đà Nẵng. (Ảnh: Fanpage Vịnh An Hòa - Vịnh An Hòa City)"
   },
   {
     "body": [
@@ -636,7 +651,8 @@ const ARTICLES = [
       }
     ],
     "title": "Vịnh An Hòa City: Đô thị trung tâm kinh tế mới cực Nam Đà Nẵng",
-    "topic": "kinh-te"
+    "topic": "kinh-te",
+    "caption": "Phối cảnh tổng thể Vịnh An Hòa, định hướng phát triển không gian đô thị ven biển gắn với cảnh quan, thương mại và hệ thống hạ tầng đồng bộ. (Ảnh: Fanpage Vịnh An Hoà City)"
   },
   {
     "id": "duong-vung-cao",
@@ -676,7 +692,8 @@ const ARTICLES = [
         "name": "Bạn Đường",
         "url": "https://banduong.vn/Da-Nang-uu-tien-go-diem-nghen-ha-tang-tao-dong-luc-phat-trien-mien-nui-d28635.html"
       }
-    ]
+    ],
+    "caption": "Nhiều vị trí trên tuyến đường ĐH3 bị sạt lở, gây khó khăn cho việc đi lại và tiềm ẩn nguy cơ mất an toàn giao thông. (Ảnh: TV)"
   },
   {
     "body": [
@@ -711,7 +728,8 @@ const ARTICLES = [
       }
     ],
     "title": "Đà Nẵng cấm xe tải nặng trên Quốc lộ 14D từ ngày 10/10",
-    "topic": "giao-thong"
+    "topic": "giao-thong",
+    "caption": "Từ ngày 10/10, Đà Nẵng cấm xe tải nặng lưu thông trên tuyến đường này nhằm bảo đảm an toàn giao thông."
   },
   {
     "body": [
@@ -754,7 +772,8 @@ const ARTICLES = [
       }
     ],
     "title": "Đà Nẵng mở hướng sinh kế mới từ lợi thế vùng cao",
-    "topic": "nong-nghiep"
+    "topic": "nong-nghiep",
+    "caption": "Cán bộ Trung tâm Khuyến nông Đà Nẵng khảo sát, hướng dẫn người dân chăm sóc cây đương quy tại xã Trà Linh. (Ảnh: HA)"
   },
   {
     "id": "ly-son",
@@ -787,7 +806,8 @@ const ARTICLES = [
         "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/cha-ca-ly-son-tu-san-vat-bien-den-nguon-sinh-ke-moi-17652.html"
       }
-    ]
+    ],
+    "caption": "Từ nguồn cá tươi, người dân Lý Sơn chế biến thành chả cá, nâng giá trị sản vật biển. (Ảnh: ĐH)"
   },
   {
     "body": [
@@ -822,7 +842,8 @@ const ARTICLES = [
       }
     ],
     "title": "Đà Nẵng: Người dân Phước Năng đổi tư duy, mở hướng làm giàu",
-    "topic": "nong-nghiep"
+    "topic": "nong-nghiep",
+    "caption": "Mô hình kinh tế tổng hợp giúp chị Đồng Thị Hằng từng bước nâng cao thu nhập. (Ảnh: HT)"
   },
   {
     "body": [
@@ -857,7 +878,8 @@ const ARTICLES = [
       }
     ],
     "title": "Đà Nẵng chấn chỉnh thi công vỉa hè, rà soát nguy cơ ảnh hưởng cây xanh",
-    "topic": "doi-song"
+    "topic": "doi-song",
+    "caption": "Cây xanh bật gốc, ngã vào khu vực kinh doanh trên đường Tố Hữu, trong bối cảnh vỉa hè cạnh đó đang được đào thi công. (Ảnh: HĐ)"
   },
   {
     "body": [
@@ -900,7 +922,8 @@ const ARTICLES = [
       }
     ],
     "title": "Số hóa kinh tế vườn, mở dư địa tăng trưởng mới cho Đà Nẵng",
-    "topic": "nong-nghiep"
+    "topic": "nong-nghiep",
+    "caption": "Hội thảo “Chuyển đổi số thúc đẩy tăng trưởng hai con số trong phát triển kinh tế vườn, kinh tế trang trại” tại Đà Nẵng."
   },
   {
     "body": [
@@ -935,7 +958,8 @@ const ARTICLES = [
       }
     ],
     "title": "Đà Nẵng tưởng niệm 150 năm ngày sinh cụ Huỳnh Thúc Kháng",
-    "topic": "doi-song"
+    "topic": "doi-song",
+    "caption": "Chủ tịch Quốc hội Trần Thanh Mẫn tham quan, tìm hiểu các tư liệu về cuộc đời, sự nghiệp của chí sĩ Huỳnh Thúc Kháng."
   },
   {
     "body": [
@@ -978,7 +1002,8 @@ const ARTICLES = [
       }
     ],
     "title": "Dược liệu vùng cao Đà Nẵng tìm đường ra thị trường, mở sinh kế cho người dân",
-    "topic": "nong-nghiep"
+    "topic": "nong-nghiep",
+    "caption": "Nhiều sản phẩm dược liệu như nấm linh chi, nấm lim xanh được giới thiệu, quảng bá, góp phần mở rộng thị trường cho sản vật vùng cao. (Ảnh: QK)"
   },
   {
     "body": [
@@ -1013,7 +1038,8 @@ const ARTICLES = [
       }
     ],
     "title": "Vùng đồi keo “lột xác” nhờ chuyển hướng trồng ổi ứng dụng công nghệ cao",
-    "topic": "nong-nghiep"
+    "topic": "nong-nghiep",
+    "caption": "Triền đồi Quế Sơn, Đà Nẵng được “đánh thức” bằng mô hình trồng cây ăn quả ứng dụng công nghệ cao, thay thế diện tích keo tràm cho hiệu quả thấp."
   },
   {
     "body": [
@@ -1056,7 +1082,8 @@ const ARTICLES = [
       }
     ],
     "title": "Nút giao Trì Bình - Dung Quất sẵn sàng thông xe sau 8 năm dang dở",
-    "topic": "giao-thong"
+    "topic": "giao-thong",
+    "caption": "Toàn cảnh nút giao Trì Bình - Dung Quất sau khi hoàn thiện, chuẩn bị thông xe. (Ảnh: QT)"
   },
   {
     "id": "hoi-an-vi-han",
@@ -1089,7 +1116,8 @@ const ARTICLES = [
         "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/hoi-an-mo-khong-gian-trai-nghiem-am-thuc-va-van-hoa-han-quoc-17383.html"
       }
-    ]
+    ],
+    "caption": "Người dân và du khách trải nghiệm, thưởng thức các sản phẩm K-Food tại các gian hàng trong khuôn khổ lễ hội."
   },
   {
     "body": [
@@ -1118,7 +1146,8 @@ const ARTICLES = [
       }
     ],
     "title": "Văn phòng Đăng ký đất đai tỉnh Gia Lai số hóa quản trị, lấy dữ liệu phục vụ người dân",
-    "topic": "doi-song"
+    "topic": "doi-song",
+    "caption": "Văn phòng Đăng ký đất đai tỉnh Gia Lai đẩy mạnh số hóa, hướng tới nâng cao hiệu quả quản lý và phục vụ người dân. (Ảnh: ĐVCC)"
   },
   {
     "id": "tien-phuoc",
@@ -1151,6 +1180,7 @@ const ARTICLES = [
         "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/tien-phuoc-nang-gia-tri-tu-nhung-khu-vuon-xanh-17318.html"
       }
-    ]
+    ],
+    "caption": "Kinh tế vườn, trang trại tại Tiên Phước đạt thu nhập bình quân khoảng 170 triệu đồng/ha, chiếm 42% giá trị sản xuất nông nghiệp."
   }
 ];
