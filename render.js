@@ -125,11 +125,9 @@
     var latest = document.getElementById('latest-slot');
     if (latest) latest.innerHTML = latestHTML(byDate.slice(0, 4));
 
-    var journey = document.querySelector('[data-view="journey"]');
     var wrap = document.createElement('div');
     wrap.innerHTML = ARTICLES.map(viewHTML).join('');
-    var parent = journey ? journey.parentNode : document.body;
-    while (wrap.firstChild) parent.insertBefore(wrap.firstChild, journey || null);
+    while (wrap.firstChild) document.body.appendChild(wrap.firstChild);
   }
 
   // Sửa tiêu đề trang cho cả bài mới thêm sau này (bản đồ tiêu đề gốc
