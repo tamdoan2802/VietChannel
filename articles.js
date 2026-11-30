@@ -48,6 +48,76 @@ const ARTICLES = [
     ]
   },
   {
+    "id": "tin-chi-cac-bon-rung",
+    "slug": "bai-tin-chi-cac-bon-rung",
+    "title": "Đà Nẵng phát triển tín chỉ các-bon rừng, hướng đến kinh tế xanh",
+    "category": "Môi trường",
+    "topic": "moi-truong",
+    "region": "mien-nui",
+    "regionLabel": "Qua miền núi",
+    "place": "Đà Nẵng",
+    "date": "2026-11-25",
+    "dateDisplay": "25/11/2026",
+    "excerpt": "Với khoảng 745.000 ha rừng và đất có rừng, Đà Nẵng đặt mục tiêu triển khai từ 1 đến 3 dự án tín chỉ các-bon rừng đến năm 2030, gắn thị trường các-bon với bảo vệ rừng và sinh kế cộng đồng.",
+    "image": "images/tin-chi-cac-bon-rung.webp",
+    "featured": false,
+    "body": [
+      "Với khoảng 745.000 ha rừng và đất có rừng, Đà Nẵng đang từng bước khai thác giá trị kinh tế từ dịch vụ hấp thụ, lưu giữ các-bon. Trong đó, diện tích rừng tự nhiên hơn 503.000 ha, tỷ lệ che phủ rừng đạt 58,25%. Thành phố đặt mục tiêu triển khai từ 1 đến 3 dự án tín chỉ các-bon rừng đến năm 2030.",
+      "Tháng 8/2026, UBND TP. Đà Nẵng ban hành Quyết định số 3688/QĐ-UBND, phê duyệt Đề án phát triển và quản lý tín chỉ các-bon rừng giai đoạn 2026 - 2030, định hướng đến năm 2035. Theo Đề án, đến năm 2030, Thành phố phấn đấu có ít nhất 1 dự án đủ điều kiện tham gia giao dịch trên thị trường các-bon trong nước và ký tối thiểu 1 hợp đồng mua bán tín chỉ các-bon.",
+      "Việc phát triển tín chỉ các-bon được kỳ vọng tạo thêm nguồn lực tài chính cho công tác quản lý, bảo vệ và phát triển rừng. Tuy nhiên, quá trình này đòi hỏi xác định chính xác hiện trạng rừng, khả năng hấp thụ các-bon và đáp ứng các tiêu chuẩn đo đạc, báo cáo, thẩm định, cùng cơ chế phân chia lợi ích công bằng, minh bạch giữa Nhà nước, chủ rừng và cộng đồng dân cư."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [
+      {
+        "title": "Dấu chân của đàn voi Quế Phước",
+        "href": "#bai-que-phuoc",
+        "text": "Cũng là chuyện rừng Đà Nẵng: bẫy ảnh và dấu vết trong rừng giúp lực lượng bảo tồn theo dõi đàn voi chín cá thể."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Tạp chí Môi trường",
+        "url": "https://tapchimoitruong.vn/da-nang-phat-trien-tin-chi-cac-bon-rung-huong-den-kinh-te-xanh-16328.html"
+      }
+    ]
+  },
+  {
+    "id": "evncpc-3-tot",
+    "slug": "bai-evncpc-3-tot",
+    "title": "Điện lực miền Trung xây dựng môi trường làm việc an toàn từ mô hình “Đơn vị 3 tốt”",
+    "category": "Đời sống - Xã hội",
+    "topic": "doi-song",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "place": "Đà Nẵng",
+    "date": "2026-11-24",
+    "dateDisplay": "24/11/2026",
+    "excerpt": "Mô hình “Đơn vị 3 tốt” của Tổng công ty Điện lực miền Trung gắn bảo đảm an ninh trật tự với kỷ luật lao động và văn hóa doanh nghiệp, đưa trách nhiệm an toàn thành công việc hằng ngày.",
+    "image": "images/evncpc-3-tot.webp",
+    "featured": false,
+    "body": [
+      "Gắn bảo đảm an ninh trật tự với kỷ luật lao động và văn hóa doanh nghiệp, mô hình “Đơn vị 3 tốt” được Tổng công ty Điện lực miền Trung (EVNCPC) triển khai nhằm đưa phong trào Toàn dân bảo vệ an ninh Tổ quốc vào công việc hằng ngày. Trọng tâm là nâng cao trách nhiệm của từng tập thể, cá nhân trong bảo vệ tài sản, dữ liệu, chấp hành quy trình và phục vụ khách hàng.",
+      "Mô hình kết nối ba tiêu chí: tốt về an ninh trật tự (bảo vệ an ninh nội bộ, an ninh kinh tế, an ninh mạng; quản lý tài sản và nâng cao tinh thần cảnh giác), tốt về kỷ luật lao động (chấp hành nội quy, quy trình chuyên môn và quy định an toàn) và tốt về văn hóa doanh nghiệp (môi trường làm việc đoàn kết, văn minh, đề cao trách nhiệm và tinh thần phục vụ).",
+      "Tại Ngày hội Toàn dân bảo vệ an ninh Tổ quốc năm 2025, EVNCPC triển khai mô hình đối với ba đơn vị trên địa bàn Đà Nẵng: Công ty Công nghệ thông tin Điện lực miền Trung, Công ty Dịch vụ Điện lực miền Trung và Trung tâm Chăm sóc khách hàng Điện lực miền Trung. Tổng công ty được Bộ Công an tặng Bằng khen vì thành tích xuất sắc trong phong trào Toàn dân bảo vệ an ninh Tổ quốc năm 2025."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [
+      {
+        "title": "Đà Nẵng khởi công nhà máy ô tô công suất 150.000 xe mỗi năm",
+        "href": "#bai-nha-may-o-to-newcity",
+        "text": "Cũng là chuyện kinh tế Đà Nẵng: Khu liên hợp ô tô NewCity khởi công tại Cụm công nghiệp Hòa Liên, công suất 150.000 xe/năm."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
+        "url": "https://nongnghiephuuco.vn/dien-luc-mien-trung-xay-dung-moi-truong-lam-viec-an-toan-tu-mo-hinh-don-vi-3-tot-18736.html"
+      }
+    ]
+  },
+  {
     "id": "phuoc-tra",
     "slug": "bai-phuoc-tra",
     "title": "Theo nhịp cồng chiêng ở Phước Trà",
@@ -62,7 +132,9 @@ const ARTICLES = [
     "image": "images/phuoc-tra.webp",
     "featured": false,
     "body": [
-      "Đọc về tuyến du lịch cộng đồng ở vùng cao Đà Nẵng, nơi nghề đan lát, cồng chiêng và món cá niên góp phần kể câu chuyện địa phương."
+      "Tại Khu di tích Khu ủy Khu V, xã Phước Trà tổ chức Ngày Văn hóa Việt Nam gắn với Ngày hội Đại đoàn kết toàn dân tộc năm 2026 và ra mắt tuyến trải nghiệm du lịch cộng đồng. Từ những nhịp cồng chiêng, nghề đan lát, xâu cườm đến sản vật cá niên và các phiên chợ vùng cao, địa phương đang từng bước đưa giá trị văn hóa bản địa trở thành sản phẩm du lịch.",
+      "Theo lộ trình giới thiệu tại chương trình, từ Nhà làng truyền thống, du khách sẽ đến Di tích lịch sử cấp tỉnh gắn với cuộc khởi nghĩa Làng Ông Tía, tiếp đó là vườn tre Trà Nô bên dòng sông trong xanh, nơi tìm hiểu hoạt động đánh bắt cá niên, rồi cây chò đôi gắn với câu chuyện tình yêu đôi lứa, trước khi tham quan Khu di tích lịch sử quốc gia Khu ủy Khu V rộng gần 20 ha.",
+      "Bên cạnh tham quan, du khách còn được trải nghiệm nghề đan lát, xâu cườm, đánh bắt cá niên, bắn nỏ, giã gạo, thưởng thức ẩm thực vùng cao và giao lưu cồng chiêng. Phiên chợ nông sản vùng cao cũng mở thêm hướng tiêu thụ sản phẩm, tạo thêm nguồn thu cho cộng đồng."
     ],
     "fieldNote": {
       "title": "Ghi chép từ hiện trường",
