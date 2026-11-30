@@ -134,6 +134,49 @@ const ARTICLES = [
     ]
   },
   {
+    "id": "quoc-lo-14d",
+    "slug": "bai-quoc-lo-14d",
+    "title": "Đà Nẵng thống nhất lộ trình phân luồng xe trên Quốc lộ 14D",
+    "category": "Giao thông - Hạ tầng",
+    "topic": "giao-thong",
+    "region": "mien-nui",
+    "regionLabel": "Qua miền núi",
+    "place": "Đà Nẵng",
+    "date": "2026-11-13",
+    "dateDisplay": "13/11/2026",
+    "excerpt": "Đà Nẵng thống nhất phương án phân luồng trên Quốc lộ 14D: xe chở hàng tiếp tục lưu thông đến hết 31/12/2026, từ 1/1/2027 tổng tải trọng mỗi xe không quá 42 tấn.",
+    "image": "images/quoc-lo-14d.webp",
+    "featured": false,
+    "body": [
+      "Công an thành phố Đà Nẵng phối hợp với các đơn vị liên quan khảo sát thực tế trên Quốc lộ 14D để thống nhất phương án phân luồng giao thông trong thời gian triển khai dự án nâng cấp, mở rộng tuyến đường.",
+      "Trước mắt, phương tiện vận chuyển hàng hóa tiếp tục lưu thông bình thường trên Quốc lộ 14D đến hết ngày 31/12/2026. Từ ngày 1/1/2027, việc kiểm soát phương tiện thực hiện theo lộ trình mới, với tổng trọng tải dự kiến không vượt quá 42 tấn mỗi xe, bao gồm cả trọng lượng phương tiện và hàng hóa.",
+      "Quốc lộ 14D là tuyến giao thông quan trọng kết nối khu vực phía Tây thành phố với Cửa khẩu quốc tế Nam Giang. Trước đó, từ ngày 10/10/2026, các phương tiện tải trọng lớn từ 4 trục trở lên tạm dừng lưu thông trên tuyến để bảo đảm an toàn giao thông và phục vụ thi công."
+    ],
+    "fieldNote": {
+      "title": "Ghi chép từ hiện trường",
+      "place": "Quốc lộ 14D",
+      "body": [
+        "Tại buổi khảo sát, các đơn vị thống nhất tạo điều kiện cho xe chở hàng lưu thông đến hết năm 2026, đồng thời xây dựng lộ trình kiểm soát tải trọng. Lực lượng Cảnh sát giao thông sẽ tăng cường tuần tra, kiểm soát trên toàn tuyến trong quá trình nâng cấp."
+      ],
+      "creditName": "NT",
+      "creditUrl": "https://banduong.vn/Da-Nang-thong-nhat-lo-trinh-phan-luong-xe-tren-Quoc-lo-14D-d28854.html"
+    },
+    "follow": null,
+    "related": [
+      {
+        "title": "Đường lên vùng cao sau mùa mưa",
+        "href": "#bai-duong-vung-cao",
+        "text": "Cũng là chuyện đường sá miền núi Đà Nẵng: ghi nhận hư hỏng trên một số tuyến qua Phước Trà sau mùa mưa và cách địa phương ưu tiên sửa chữa."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Da-Nang-thong-nhat-lo-trinh-phan-luong-xe-tren-Quoc-lo-14D-d28854.html"
+      }
+    ]
+  },
+  {
     "id": "duong-vung-cao",
     "slug": "bai-duong-vung-cao",
     "title": "Đường lên vùng cao sau mùa mưa",
