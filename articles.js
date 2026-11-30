@@ -5,6 +5,49 @@
 // dateDisplay, excerpt, image, body. Các trường khác có thể để null / [].
 const ARTICLES = [
   {
+    "id": "nha-may-o-to-newcity",
+    "slug": "bai-nha-may-o-to-newcity",
+    "title": "Đà Nẵng khởi công nhà máy ô tô công suất 150.000 xe mỗi năm",
+    "category": "Kinh tế địa phương",
+    "topic": "kinh-te",
+    "region": "mien-bien",
+    "regionLabel": "Ra phía biển",
+    "place": "Đà Nẵng",
+    "date": "2026-11-29",
+    "dateDisplay": "29/11/2026",
+    "excerpt": "Khu liên hợp sản xuất, lắp ráp ô tô NewCity khởi công ngày 27/11 tại Cụm công nghiệp Hòa Liên, công suất 150.000 xe/năm, xe đầu tiên dự kiến xuất xưởng quý IV/2028.",
+    "image": "images/nha-may-o-to-newcity.webp",
+    "featured": false,
+    "body": [
+      "Ngày 27/11, Tập đoàn Tân Thành Đô (NewCity Group) phối hợp với UBND TP Đà Nẵng tổ chức khởi công Khu liên hợp sản xuất, lắp ráp ô tô NewCity tại Cụm công nghiệp Hòa Liên. Dự án được kỳ vọng tạo động lực phát triển ngành công nghiệp ô tô và công nghiệp hỗ trợ tại khu vực miền Trung.",
+      "Khu liên hợp được xây dựng trên diện tích 58,42 ha, nằm liền kề Khu công nghệ cao Đà Nẵng. Trong đó, diện tích đất sản xuất công nghiệp chiếm 43,17 ha, khu sản xuất chính rộng hơn 30 ha với ba phân xưởng hàn, sơn và lắp ráp, tổng diện tích sàn gần 200.000 m².",
+      "Theo thiết kế, nhà máy có công suất khoảng 150.000 xe/năm, tương đương 40 xe/giờ. Các dòng sản phẩm dự kiến gồm ô tô hybrid, xe điện thuần túy (EV) và xe điện mở rộng phạm vi hoạt động (EREV), phục vụ nhu cầu trong nước và từng bước hướng đến thị trường xuất khẩu. Theo kế hoạch, chiếc ô tô đầu tiên dự kiến xuất xưởng vào quý IV/2028, tạo việc làm cho khoảng 1.500 lao động."
+    ],
+    "fieldNote": {
+      "title": "Ghi chép từ hiện trường",
+      "place": "Cụm công nghiệp Hòa Liên",
+      "body": [
+        "Đại biểu, lãnh đạo thành phố Đà Nẵng cùng đại diện Tập đoàn Tân Thành Đô thực hiện nghi thức khởi công Khu liên hợp sản xuất, lắp ráp ô tô NewCity."
+      ],
+      "creditName": "BP",
+      "creditUrl": "https://nongnghiephuuco.vn/da-nang-khoi-cong-nha-may-o-to-cong-suat-150000-xe-moi-nam-18807.html"
+    },
+    "follow": null,
+    "related": [
+      {
+        "title": "Theo nhịp cồng chiêng ở Phước Trà",
+        "href": "#bai-phuoc-tra",
+        "text": "Từ một dự án công nghiệp lớn, đọc tiếp câu chuyện kinh tế địa phương ở vùng cao Đà Nẵng."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
+        "url": "https://nongnghiephuuco.vn/da-nang-khoi-cong-nha-may-o-to-cong-suat-150000-xe-moi-nam-18807.html"
+      }
+    ]
+  },
+  {
     "id": "phuoc-tra",
     "slug": "bai-phuoc-tra",
     "title": "Theo nhịp cồng chiêng ở Phước Trà",
