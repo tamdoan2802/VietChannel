@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VietChannel — Tin bài</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html">Viet<span>Channel</span></a>
+    <nav id="nav"></nav>
+  </div>
+</header>
+<main class="wrap">
+  <div class="search">
+    <input id="q" type="search" placeholder="Tìm bài viết... ví dụ: cầu lông, Đà Nẵng, AI">
+    <button onclick="render()">Tìm</button>
+  </div>
+  <div class="cats" id="cats"></div>
+  <div id="list"></div>
+  <p style="color:#666;font-size:14px">Bài mẫu ban đầu — thêm bài mới bằng cách thêm một mục vào file articles.js rồi push lên GitHub.</p>
+</main>
+<footer>VietChannel — web tin bài tĩnh trên GitHub Pages</footer>
+<script src="articles.js"></script>
+<script>
+let activeCat = "Tất cả";
+const params = new URLSearchParams(location.search);
+if (params.get("cat")) activeCat = params.get("cat");
+if (params.get("q")) document.getElementById("q").value = params.get("q");
+
+function nav(){
+  const cats = ["Tất cả", ...new Set(ARTICLES.map(a=>a.category))];
+  document.getElementById("nav").innerHTML = cats.map(c =>
+    `<a href="?cat=${encodeURIComponent(c)}" class="${c===activeCat?'active':''}">${c}</a>`).join("");
+  document.getElementById("cats").innerHTML = cats.map(c =>
+    `<button class="${c===activeCat?'active':''}" onclick="location.href='?cat=${encodeURIComponent(c)}'">${c}</button>`).join("");
+}
+function render(){
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  const list = ARTICLES.filter(a =>
+    (activeCat==="Tất cả" || a.category===activeCat) &&
+    (!q || (a.title+" "+a.excerpt+" "+a.category).toLowerCase().includes(q))
+  );
+  document.getElementById("list").innerHTML = list.length ? list.map(a => `
+    <div class="card">
+      <h2><a href="article.html?id=${a.id}">${a.title}</a></h2>
+      <div class="meta"><b>${a.category}</b> · ${a.date}</div>
+      <div>${a.excerpt}</div>
+    </div>`).join("") :
+    `<div class="empty">Không tìm thấy bài phù hợp. Thử từ khóa khác.</div>`;
+}
+document.getElementById("q").addEventListener("input", render);
+nav(); render();
+</script>
+</body>
+</html>
