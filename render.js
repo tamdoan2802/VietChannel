@@ -97,8 +97,8 @@
   }
 
   function viewHTML(a) {
-    var body = (a.body || []).map(function (p, i) {
-      return i === 0 ? '<p class="story-lead">' + esc(p) + '</p>' : '<p>' + esc(p) + '</p>';
+    var body = (a.body || []).map(function (p) {
+      return '<p>' + esc(p) + '</p>';
     }).join('');
     return '<div data-view="' + esc(a.slug) + '" hidden><a class="skip" href="#' + esc(a.slug) + '-main">Đến nội dung chính</a>'
       + '<header class="masthead"><div class="shell story-top"><a class="brand" href="#top" aria-label="VietChannel, trang chủ"><img src="images/logo.webp" width="400" height="260" alt="Viet Channel"></a><a class="text-link" href="#journal">Tin bài</a></div></header>'
