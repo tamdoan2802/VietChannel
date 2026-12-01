@@ -17,8 +17,8 @@ thư mục `images/`. **Không sửa `index.html` và `render.js`.**
   "id": "da-nang-moi",            // duy nhất, không dấu, không khoảng trắng
   "slug": "bai-da-nang-moi",      // "bai-" + id, đường dẫn của bài
   "title": "Tiêu đề bài viết",
-  "category": "Đời sống - Xã hội", // tên chuyên mục hiển thị
-  "topic": "doi-song",            // mã chuyên mục (xem dưới)
+  "category": "Văn hóa - Đời sống", // tên chuyên mục hiển thị
+  "topic": "van-hoa-doi-song",     // mã chuyên mục (xem dưới)
   "region": "pho-ven-song",       // mã vùng (xem dưới)
   "regionLabel": "Phố ven sông",
   "place": "Đà Nẵng",             // địa danh hiển thị
@@ -41,9 +41,11 @@ thư mục `images/`. **Không sửa `index.html` và `render.js`.**
 }
 ```
 
-Mã `topic`: `nong-nghiep` (Nông nghiệp), `moi-truong` (Môi trường),
-`giao-thong` (Giao thông - Hạ tầng), `doi-song` (Đời sống - Xã hội),
-`kinh-te` (Kinh tế địa phương).
+Mã `topic`: `nong-nghiep-moi-truong` (Nông nghiệp - Môi trường),
+`khoa-hoc-cong-nghe` (Khoa học công nghệ), `giao-thong-ha-tang`
+(Giao thông - Hạ tầng), `van-hoa-doi-song` (Văn hóa - Đời sống),
+`kinh-te-xa-hoi` (Kinh tế - Xã hội), `doanh-nghiep-doanh-nhan`
+(Doanh nghiệp, Doanh nhân), `goc-nhin` (Góc nhìn).
 
 Mã `region`: `pho-ven-song` (Phố ven sông), `mien-nui` (Qua miền núi),
 `mien-bien` (Ra phía biển).
