@@ -95,18 +95,20 @@ section,article[id]{scroll-margin-top:20px}
 .reset:enabled:hover{background:#eee6d8}
 .reset:disabled{opacity:.6}
 .result-count{margin:.65rem 0 1.1rem;font-size:.9rem;color:var(--muted)}
-.archive-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem}
-.article-card{display:flex;flex-direction:column;background:var(--light);border:1px solid var(--rule);min-width:0}
+.archive-grid{display:grid;grid-template-columns:1fr;gap:.9rem}
+@media(min-width:768px){.archive-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.article-card{display:flex;flex-direction:row;gap:.9rem;align-items:flex-start;background:var(--light);border:1px solid var(--rule);min-width:0;padding:.8rem}
 .article-card:target{outline:2px solid var(--red);outline-offset:3px}
-.article-card figure{position:relative;aspect-ratio:1.9;background:#e3dbcb}
-.article-card figure img{position:absolute;inset:0}
-.article-card figcaption{position:absolute;bottom:0;right:0;background:#202924e8;color:white;font-size:.73rem;padding:.16rem .42rem}
-.card-content{flex:1;display:flex;flex-direction:column;padding:1rem}
+.article-card figure{flex:0 0 96px;width:96px;aspect-ratio:4/3;background:#e3dbcb;overflow:hidden}
+.article-card figure img{width:100%;height:100%;object-fit:cover;display:block}
+.article-card .card-caption,.article-card .article-summary,.article-card .card-source{display:none}
+.card-content{flex:1;min-width:0;display:flex;flex-direction:column;padding:0}
 .kicker{color:var(--deep-red);font-weight:700;text-transform:uppercase;letter-spacing:.09em;font-size:.74rem}
-.card-content h3{font:700 clamp(1.5rem,2.25vw,2.1rem)/1.17 var(--head);letter-spacing:-.027em;margin:.31rem 0 .48rem}
+.card-content h3{font:700 1.02rem/1.35 var(--head);letter-spacing:-.01em;margin:.15rem 0 .3rem}
+.card-content h3 a{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .meta{display:flex;flex-wrap:wrap;gap:.05rem .45rem;color:var(--muted);font-size:.84rem}
-.article-summary{font-family:var(--serif);margin:.65rem 0 1rem}
-.card-source{border-top:1px solid var(--rule);padding-top:.42rem;margin-top:auto;color:var(--muted);font-size:.8rem}
+.load-more{text-align:center;margin-top:1.4rem}
+.load-count{color:var(--muted);font-size:.9rem;margin:0 0 .7rem}
 .card-source span:not(.sr-only){display:block}
 .empty{border:1px solid var(--rule);padding:1rem 1.2rem;background:var(--light)}
 .manifesto{background:#eee3d0;border-top:1px solid #dbccb3;padding-block:3.4rem}
@@ -229,6 +231,7 @@ footer{background:#26352f;color:#fff8e9}
 <button class="reset" type="button" id="reset-search">Bỏ lọc</button></div>
 <p id="result-count" class="result-count" role="status"></p>
 <div class="archive-grid" id="archive-grid"></div>
+<div class="load-more" id="load-more" hidden><p class="load-count" id="load-count" role="status" aria-live="polite"></p><button class="editorial-button" type="button" id="load-more-btn">Xem thêm 10 bài</button></div>
 <div class="empty" id="empty" hidden><h3>Chưa tìm thấy bài phù hợp.</h3><p>Thử một địa danh khác hoặc bỏ bớt bộ lọc.</p></div></section>
 <section id="media" class="shell archive"><div class="section-line"><h2>Media</h2></div><div class="video-grid"><article class="video-item"><div class="video-frame"><iframe src="https://www.youtube.com/embed/A3_qR9lMrmc" title="VRG GSC: 20 NĂM &quot;NHỮNG BƯỚC CHÂN KHÔNG MỎI&quot;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><h3>VRG GSC: 20 NĂM "NHỮNG BƯỚC CHÂN KHÔNG MỎI"</h3><p class="video-source">YouTube · Caro Media</p></article><article class="video-item"><div class="video-frame"><iframe src="https://www.youtube.com/embed/-3SvN7IOIkk" title="Timelapse Đà Nẵng" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><h3>Timelapse Đà Nẵng</h3><p class="video-source">YouTube · Caro Media</p></article></div></section>
 <section id="ve-vietchannel" class="manifesto"><div class="shell manifesto-inner"><h2>Về Viet Channel</h2><div class="manifesto-copy"><p>Viet Channel mang đến những thông tin chọn lọc về đời sống Việt Nam, được tổng hợp từ các nguồn đáng tin cậy và ghi dẫn nguồn minh bạch. Chúng tôi hướng đến việc giúp bạn đọc tiếp cận thông tin nhanh chóng, nắm bắt nội dung chính xác và dễ dàng kiểm chứng, để mỗi thông tin đều hữu ích và đáng tin cậy.</p></div></div></section>
@@ -245,15 +248,20 @@ const articles=[...document.querySelectorAll('.article-card')];
 const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/đ/g,'d').trim();
 const index=new Map(articles.map(a=>[a,normalize(a.textContent)]));
 let exact='';
+let shown=10;
 const reset=()=>{search.value='';topic.value='';place.value='';exact='';};
-window.setOfflineVenue=(venue)=>{reset();if(articles.some(a=>a.querySelector('.venue-link').textContent===venue)){exact=venue;search.value=venue;}update();};
+window.setOfflineVenue=(venue)=>{reset();if(articles.some(a=>a.querySelector('.venue-link').textContent===venue)){exact=venue;search.value=venue;}shown=10;update();};
 function update(){
  const words=normalize(search.value).split(/\s+/).filter(Boolean);
  let n=0;
  articles.forEach(a=>{
   const match=(!exact||a.querySelector('.venue-link').textContent===exact)&&(!topic.value||a.dataset.topic===topic.value)&&(!place.value||a.dataset.region===place.value)&&words.every(w=>index.get(a).includes(w));
-  a.hidden=!match;if(match)n++;
+  if(match)n++;
+  a.hidden=!match||n>shown;
  });
+ const more=document.querySelector('#load-more');
+ if(n>shown){more.hidden=false;document.querySelector('#load-count').textContent='Đã xem '+shown+'/'+n+' bài';document.querySelector('#load-more-btn').textContent='Xem thêm '+Math.min(10,n-shown)+' bài';}
+ else{more.hidden=true;}
  document.querySelector('#result-count').textContent=n+' bài viết'+(exact?' · '+exact:'');
  const empty=document.querySelector('#empty');const emptyTitle=empty.querySelector('h3'),emptyText=empty.querySelector('p');if(n===0&&topic.value&&!search.value&&!place.value&&!exact){emptyTitle.textContent='Chuyên mục này chưa có bài viết.';emptyText.textContent='Bài viết mới sẽ được cập nhật tại đây.';}else{emptyTitle.textContent='Chưa tìm thấy bài phù hợp.';emptyText.textContent='Thử một địa danh khác hoặc bỏ bớt bộ lọc.';}empty.hidden=n!==0;
  document.querySelector('#reset-search').disabled=!search.value&&!topic.value&&!place.value;
@@ -264,24 +272,25 @@ open.hidden=false;
 open.addEventListener('click',()=>{location.hash='journal';search.focus({preventScroll:true});});
 search.addEventListener('input',()=>{
  if(exact&&search.value!==exact){const value=search.value;reset();search.value=value;}
- update();
+ shown=10;update();
 });
-topic.addEventListener('change',update);
-place.addEventListener('change',update);
-document.querySelector('#search-form').addEventListener('submit',e=>{e.preventDefault();update();});
-document.querySelector('#reset-search').addEventListener('click',()=>{reset();update();search.focus();});
+topic.addEventListener('change',()=>{shown=10;update();});
+place.addEventListener('change',()=>{shown=10;update();});
+document.querySelector('#search-form').addEventListener('submit',e=>{e.preventDefault();shown=10;update();});
+document.querySelector('#reset-search').addEventListener('click',()=>{reset();shown=10;update();search.focus();});
 document.addEventListener('click',e=>{
  const a=e.target.closest('[data-topic-link],[data-place-link],[data-story-jump]');
  if(!a)return;
  reset();
  if(a.dataset.topicLink)topic.value=a.dataset.topicLink;
  if(a.dataset.placeLink)place.value=a.dataset.placeLink;
- update();
+ shown=10;update();
 });
 window.addEventListener('hashchange',()=>{
  const a=articles.find(a=>'#'+a.id===location.hash);
- if(a?.hidden){reset();update();a.scrollIntoView();}
+ if(a?.hidden){reset();shown=articles.length;update();a.scrollIntoView();}
 });
+document.querySelector('#load-more-btn').addEventListener('click',()=>{shown+=10;update();});
 update();
 })();</script><script>(()=>{const titles={"bai-duong-vung-cao": "Đường lên vùng cao sau mùa mưa | VietChannel", "bai-hoi-an-den-long": "Hội An thắp đèn bên sông Hoài | VietChannel", "bai-hoi-an-vi-han": "Một cuối tuần vị Hàn ở Hội An | VietChannel", "bai-ly-son": "Chả cá Lý Sơn, chuyện từ mẻ cá tươi | VietChannel", "bai-phuoc-tra": "Theo nhịp cồng chiêng ở Phước Trà | VietChannel", "bai-que-phuoc": "Dấu chân của đàn voi Quế Phước | VietChannel", "bai-tien-phuoc": "Qua những khu vườn ở Tiên Phước | VietChannel"};
 
