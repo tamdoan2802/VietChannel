@@ -52,16 +52,14 @@
   function featureHTML(a) {
     var s = a.sources && a.sources[0];
     return '<article class="feature"><figure class="feature-photo"><img src="' + esc(a.image) + '" alt="" width="720" height="480" fetchpriority="high"><figcaption>' + esc(a.caption || a.place) + '</figcaption></figure>'
-      + '<div class="feature-copy"><div class="eyebrow"><span></span> BÀI NỔI BẬT</div>'
+      + '<div class="feature-copy"><div class="eyebrow"><span></span> ' + esc(a.category) + '</div>'
       + '<h2><a href="/bai/' + esc(a.id) + '.html">' + esc(a.title) + '</a></h2><p>' + esc(a.excerpt) + '</p>'
-      + '<div class="feature-byline"><time datetime="' + esc(a.date) + '">' + esc(a.dateDisplay) + '</time>'
-      + (s ? '<span>' + esc(s.name) + '</span>' + sourceLink(a) : '')
-      + '</div></div></article>';
+      + '<a class="text-link" href="/bai/' + esc(a.id) + '.html">Đọc tóm tắt</a></div></article>';
   }
 
   function latestHTML(list) {
     return list.map(function (a) {
-      return '<li><div class="latest-meta"><span>' + esc(a.place) + '</span><time datetime="' + esc(a.date) + '">' + esc(a.dateDisplay) + '</time></div><a href="/bai/' + esc(a.id) + '.html">' + esc(a.title) + '</a></li>';
+      return '<li><a href="/bai/' + esc(a.id) + '.html">' + esc(a.title) + '</a><div class="latest-meta"><span>' + esc(a.place) + '</span><time datetime="' + esc(a.date) + '">' + esc(a.dateDisplay) + '</time></div></li>';
     }).join('');
   }
 
