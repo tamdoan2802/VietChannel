@@ -39,6 +39,16 @@
       + cardSource(a) + '</div></article>';
   }
 
+  function groupHTML(topic) {
+    var list = ARTICLES.filter(function (a) { return a.topic === topic; });
+    if (!list.length) return '';
+    return '<section class="topic-group" data-topic="' + esc(topic) + '"><h3 class="topic-heading">' + esc(list[0].category) + '</h3><div class="topic-cards">'
+      + list.map(cardHTML).join('') + '</div>'
+      + '<div class="load-more topic-more" hidden><p class="load-count" role="status" aria-live="polite"></p><button class="editorial-button" type="button" data-topic-more="' + esc(topic) + '">Xem thêm</button></div></section>';
+  }
+
+  var TOPIC_ORDER = ['nong-nghiep-moi-truong', 'khoa-hoc-cong-nghe', 'giao-thong-ha-tang', 'van-hoa-doi-song', 'kinh-te-xa-hoi', 'doanh-nghiep-doanh-nhan', 'goc-nhin'];
+
   function featureHTML(a) {
     var s = a.sources && a.sources[0];
     return '<article class="feature"><figure class="feature-photo"><img src="' + esc(a.image) + '" alt="" width="720" height="480" fetchpriority="high"><figcaption>' + esc(a.caption || a.place) + '</figcaption></figure>'
@@ -118,7 +128,7 @@
     var featured = ARTICLES.find(function (a) { return a.featured; }) || byDate[0];
 
     var grid = document.getElementById('archive-grid');
-    if (grid) grid.innerHTML = ARTICLES.map(cardHTML).join('');
+    if (grid) grid.innerHTML = TOPIC_ORDER.map(groupHTML).join('');
 
     var slot = document.getElementById('feature-slot');
     if (slot) slot.outerHTML = featureHTML(featured);

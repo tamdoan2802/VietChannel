@@ -95,8 +95,8 @@ section,article[id]{scroll-margin-top:20px}
 .reset:enabled:hover{background:#eee6d8}
 .reset:disabled{opacity:.6}
 .result-count{margin:.65rem 0 1.1rem;font-size:.9rem;color:var(--muted)}
-.archive-grid{display:grid;grid-template-columns:1fr;gap:.9rem}
-@media(min-width:768px){.archive-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.topic-cards{display:grid;grid-template-columns:1fr;gap:.9rem}
+@media(min-width:768px){.topic-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .article-card{display:flex;flex-direction:row;gap:.9rem;align-items:flex-start;background:var(--light);border:1px solid var(--rule);min-width:0;padding:.8rem}
 .article-card:target{outline:2px solid var(--red);outline-offset:3px}
 .article-card figure{flex:0 0 96px;width:96px;aspect-ratio:4/3;background:#e3dbcb;overflow:hidden}
@@ -109,6 +109,11 @@ section,article[id]{scroll-margin-top:20px}
 .meta{display:flex;flex-wrap:wrap;gap:.05rem .45rem;color:var(--muted);font-size:.84rem}
 .load-more{text-align:center;margin-top:1.4rem}
 .load-count{color:var(--muted);font-size:.9rem;margin:0 0 .7rem}
+.topic-group{margin-bottom:2rem}
+.topic-heading{font:700 1.3rem/1.2 var(--head);letter-spacing:-.02em;border-bottom:1px solid var(--rule);padding-bottom:.5rem;margin:0 0 1rem}
+#archive-grid.flat .topic-heading,#archive-grid.flat .topic-more{display:none}
+#archive-grid.flat .topic-group.show-heading .topic-heading{display:block}
+#archive-grid.flat .topic-group{margin-bottom:0}
 .card-source span:not(.sr-only){display:block}
 .empty{border:1px solid var(--rule);padding:1rem 1.2rem;background:var(--light)}
 .manifesto{background:#eee3d0;border-top:1px solid #dbccb3;padding-block:3.4rem}
@@ -125,8 +130,8 @@ footer{background:#26352f;color:#fff8e9}
 .foot>p{max-width:530px}
 .foot-links{display:flex;flex-direction:column;gap:.4rem;font-size:.89rem;white-space:nowrap}
 @media(max-width:1080px){.shell{width:calc(100% - 56px)}.front-grid{gap:1.05rem}.feature{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}.feature-copy h2{font-size:clamp(1.8rem,4.3vw,3.6rem)}.feature-photo{min-height:360px}}
-@media(max-width:820px){.section-head{align-items:start;flex-direction:column;gap:.6rem}.archive-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.place-card{min-height:210px}.foot{gap:1rem}.front-grid{grid-template-columns:1fr}.latest ol{display:grid;grid-template-columns:1fr 1fr;column-gap:1.1rem}.latest{padding-bottom:0}.latest h2{font-size:1.38rem}}
-@media(max-width:600px){.shell{width:calc(100% - 32px)}.utility{grid-template-columns:1fr auto;gap:.4rem}.utility-center{display:none}.utility>div{gap:.62rem}.nameplate{padding:.9rem 0 .82rem}.nav{width:100%;overflow:auto;justify-content:start;padding-inline:16px;gap:1.2rem;scrollbar-width:thin}.front{padding-block:1.4rem 2.4rem}.feature{grid-template-columns:1fr}.feature-photo{min-height:230px;aspect-ratio:1.6}.feature-copy{padding:1.1rem}.feature-copy h2{font-size:clamp(2.1rem,8.6vw,3.35rem)}.latest ol{grid-template-columns:1fr}.latest li a{font-size:1.15rem}.places{padding-block:2.35rem 1.7rem}.place-grid{grid-template-columns:1fr;gap:.7rem}.place-card{min-height:166px}.archive{padding-block:2.3rem 2.8rem}.archive-tools{grid-template-columns:1fr 1fr;gap:.55rem}.archive-tools form{grid-column:1/-1}.reset{justify-self:start}.archive-grid{grid-template-columns:1fr;gap:.85rem}.manifesto{padding-block:2.3rem}.manifesto-inner{grid-template-columns:1fr;gap:1rem}.manifesto-copy{padding-left:.8rem}.foot{grid-template-columns:1fr 1fr}.foot>p{grid-column:1/-1;grid-row:2}.foot-links{white-space:normal}}
+@media(max-width:820px){.section-head{align-items:start;flex-direction:column;gap:.6rem}.topic-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.place-card{min-height:210px}.foot{gap:1rem}.front-grid{grid-template-columns:1fr}.latest ol{display:grid;grid-template-columns:1fr 1fr;column-gap:1.1rem}.latest{padding-bottom:0}.latest h2{font-size:1.38rem}}
+@media(max-width:600px){.shell{width:calc(100% - 32px)}.utility{grid-template-columns:1fr auto;gap:.4rem}.utility-center{display:none}.utility>div{gap:.62rem}.nameplate{padding:.9rem 0 .82rem}.nav{width:100%;overflow:auto;justify-content:start;padding-inline:16px;gap:1.2rem;scrollbar-width:thin}.front{padding-block:1.4rem 2.4rem}.feature{grid-template-columns:1fr}.feature-photo{min-height:230px;aspect-ratio:1.6}.feature-copy{padding:1.1rem}.feature-copy h2{font-size:clamp(2.1rem,8.6vw,3.35rem)}.latest ol{grid-template-columns:1fr}.latest li a{font-size:1.15rem}.places{padding-block:2.35rem 1.7rem}.place-grid{grid-template-columns:1fr;gap:.7rem}.place-card{min-height:166px}.archive{padding-block:2.3rem 2.8rem}.archive-tools{grid-template-columns:1fr 1fr;gap:.55rem}.archive-tools form{grid-column:1/-1}.reset{justify-self:start}.topic-cards{grid-template-columns:1fr;gap:.85rem}.manifesto{padding-block:2.3rem}.manifesto-inner{grid-template-columns:1fr;gap:1rem}.manifesto-copy{padding-left:.8rem}.foot{grid-template-columns:1fr 1fr}.foot>p{grid-column:1/-1;grid-row:2}.foot-links{white-space:normal}}
 @media(max-width:370px){.brand{gap:.4rem;font-size:2.7rem}.archive-tools{grid-template-columns:1fr}.utility>span:first-child{letter-spacing:.06em}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
 .nameplate>p{margin:.37rem 0 0;color:var(--muted);font-size:.88rem}
@@ -249,19 +254,43 @@ const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase
 const index=new Map(articles.map(a=>[a,normalize(a.textContent)]));
 let exact='';
 let shown=10;
+const GROUP_N=4;
+const groupShown={};
 const reset=()=>{search.value='';topic.value='';place.value='';exact='';};
 window.setOfflineVenue=(venue)=>{reset();if(articles.some(a=>a.querySelector('.venue-link').textContent===venue)){exact=venue;search.value=venue;}shown=10;update();};
 function update(){
  const words=normalize(search.value).split(/\s+/).filter(Boolean);
  let n=0;
+ const filterActive=!!(exact||topic.value||place.value||search.value.trim());
  articles.forEach(a=>{
   const match=(!exact||a.querySelector('.venue-link').textContent===exact)&&(!topic.value||a.dataset.topic===topic.value)&&(!place.value||a.dataset.region===place.value)&&words.every(w=>index.get(a).includes(w));
-  if(match)n++;
-  a.hidden=!match||n>shown;
+  a._match=match;if(match)n++;
  });
+ const grid=document.querySelector('#archive-grid');
  const more=document.querySelector('#load-more');
- if(n>shown){more.hidden=false;document.querySelector('#load-count').textContent='Đã xem '+shown+'/'+n+' bài';document.querySelector('#load-more-btn').textContent='Xem thêm '+Math.min(10,n-shown)+' bài';}
- else{more.hidden=true;}
+ if(!filterActive){
+  grid.classList.remove('flat');
+  more.hidden=true;
+  document.querySelectorAll('.topic-group').forEach(sec=>{
+   const cards=[...sec.querySelectorAll('.article-card')];
+   const total=cards.length;
+   const show=Math.min(groupShown[sec.dataset.topic]||GROUP_N,total);
+   cards.forEach((c,i)=>{c.hidden=i>=show;});
+   const tm=sec.querySelector('.topic-more');
+   if(total>show){tm.hidden=false;tm.querySelector('.load-count').textContent='Đã xem '+show+'/'+total+' bài';tm.querySelector('button').textContent='Xem thêm '+Math.min(GROUP_N,total-show)+' bài';}
+   else{tm.hidden=true;}
+  });
+ }else{
+  grid.classList.add('flat');
+  let k=0;
+  articles.forEach(a=>{if(a._match)k++;a.hidden=!a._match||k>shown;});
+  document.querySelectorAll('.topic-group').forEach(sec=>{
+   sec.classList.toggle('show-heading',!!topic.value&&sec.dataset.topic===topic.value);
+   sec.querySelector('.topic-more').hidden=true;
+  });
+  if(n>shown){more.hidden=false;document.querySelector('#load-count').textContent='Đã xem '+shown+'/'+n+' bài';document.querySelector('#load-more-btn').textContent='Xem thêm '+Math.min(10,n-shown)+' bài';}
+  else{more.hidden=true;}
+ }
  document.querySelector('#result-count').textContent=n+' bài viết'+(exact?' · '+exact:'');
  const empty=document.querySelector('#empty');const emptyTitle=empty.querySelector('h3'),emptyText=empty.querySelector('p');if(n===0&&topic.value&&!search.value&&!place.value&&!exact){emptyTitle.textContent='Chuyên mục này chưa có bài viết.';emptyText.textContent='Bài viết mới sẽ được cập nhật tại đây.';}else{emptyTitle.textContent='Chưa tìm thấy bài phù hợp.';emptyText.textContent='Thử một địa danh khác hoặc bỏ bớt bộ lọc.';}empty.hidden=n!==0;
  document.querySelector('#reset-search').disabled=!search.value&&!topic.value&&!place.value;
@@ -288,9 +317,16 @@ document.addEventListener('click',e=>{
 });
 window.addEventListener('hashchange',()=>{
  const a=articles.find(a=>'#'+a.id===location.hash);
- if(a?.hidden){reset();shown=articles.length;update();a.scrollIntoView();}
+ if(a?.hidden){reset();shown=articles.length;groupShown[a.dataset.topic]=articles.length;update();a.scrollIntoView();}
 });
 document.querySelector('#load-more-btn').addEventListener('click',()=>{shown+=10;update();});
+document.querySelector('#archive-grid').addEventListener('click',e=>{
+ const b=e.target.closest('[data-topic-more]');
+ if(!b)return;
+ const t=b.dataset.topicMore;
+ groupShown[t]=(groupShown[t]||GROUP_N)+GROUP_N;
+ update();
+});
 update();
 })();</script><script>(()=>{const titles={"bai-duong-vung-cao": "Đường lên vùng cao sau mùa mưa | VietChannel", "bai-hoi-an-den-long": "Hội An thắp đèn bên sông Hoài | VietChannel", "bai-hoi-an-vi-han": "Một cuối tuần vị Hàn ở Hội An | VietChannel", "bai-ly-son": "Chả cá Lý Sơn, chuyện từ mẻ cá tươi | VietChannel", "bai-phuoc-tra": "Theo nhịp cồng chiêng ở Phước Trà | VietChannel", "bai-que-phuoc": "Dấu chân của đàn voi Quế Phước | VietChannel", "bai-tien-phuoc": "Qua những khu vườn ở Tiên Phước | VietChannel"};
 
