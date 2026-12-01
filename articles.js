@@ -327,6 +327,145 @@ const ARTICLES = [
     "caption": "Tường chắn taluy dương tại Km74+600 trên Quốc lộ 24C, đoạn qua thôn Sông Trường, xã Thanh Bồng (Quảng Ngãi), xuất hiện nhiều vết nứt, có nguy cơ đổ sập xuống mặt đường. (Ảnh: PC)"
   },
   {
+    "body": [
+      "Trước nguy cơ săn bắt chim hoang dã và khai thác thủy sản trái phép, phường Sơn Trà huy động 160 người thuộc nhiều lực lượng tổ chức tuần tra, kiểm soát và tháo gỡ bẫy, góp phần bảo vệ hệ sinh thái bán đảo Sơn Trà. Đợt ra quân sáng 15/11 chia thành 2 tổ công tác, kiểm tra các khu vực rừng, ven rừng, ven biển và những điểm có nguy cơ xảy ra săn bắt trái phép.",
+      "Qua kiểm tra thực địa, lực lượng kiểm lâm ghi nhận các loại bẫy kẹp, bẫy dây, bẫy sóc, bẫy chồn vẫn tiềm ẩn nguy cơ đe dọa động vật hoang dã. Các tổ công tác tiến hành tháo gỡ, thu gom bẫy, lưới và phương tiện săn bắt trái phép. Trên biển, lực lượng liên ngành tăng cường kiểm tra các hành vi khai thác tận diệt như dùng chất nổ, chất độc, xung điện và ngư cụ bị cấm.",
+      "Mô hình liên ngành của phường Sơn Trà có sự tham gia của Công an, Bộ đội Biên phòng, Dân quân tự vệ, Kiểm lâm, lực lượng bảo vệ rừng và Kiểm ngư. Song song với kiểm tra, xử lý, các lực lượng chú trọng tuyên truyền để người dân, ngư dân và du khách nâng cao nhận thức về bảo vệ động vật hoang dã, chim di cư và nguồn lợi thủy sản."
+    ],
+    "caption": "Các lực lượng liên ngành triển khai nhiệm vụ trước giờ ra quân tuần tra tại bán đảo Sơn Trà. (Ảnh: Fanpage Công an thành phố Đà Nẵng)",
+    "category": "Nông nghiệp - Môi trường",
+    "date": "2026-11-17",
+    "dateDisplay": "17/11/2026",
+    "excerpt": "160 cán bộ, chiến sĩ và lực lượng chức năng tuần tra bán đảo Sơn Trà, tháo gỡ bẫy, kiểm soát săn bắt chim hoang dã và khai thác thủy sản trái phép.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "son-tra-tuan-tra-bao-ve-dvhd",
+    "image": "images/son-tra-tuan-tra-bao-ve-dvhd.webp",
+    "place": "Sơn Trà",
+    "region": "mien-bien",
+    "regionLabel": "Ra phía biển",
+    "related": [
+      {
+        "href": "#bai-tin-chi-cac-bon-rung",
+        "text": "Bảo vệ rừng và đa dạng sinh học cũng gắn với hướng phát triển tín chỉ các-bon rừng.",
+        "title": "Tín chỉ các-bon rừng: hướng đến kinh tế xanh"
+      },
+      {
+        "href": "#bai-ly-son",
+        "text": "Bảo vệ nguồn lợi biển cũng là cách giữ sinh kế bền vững cho ngư dân.",
+        "title": "Chả cá Lý Sơn: Từ sản vật biển đến nguồn sinh kế mới"
+      },
+      {
+        "href": "#bai-evncpc-3-tot",
+        "text": "An toàn và ý thức bảo vệ môi trường cũng được chú trọng trong các đơn vị khác.",
+        "title": "EVNCPC: Xây dựng môi trường làm việc an toàn từ mô hình đơn vị 3 tốt"
+      }
+    ],
+    "slug": "bai-son-tra-tuan-tra-bao-ve-dvhd",
+    "sources": [
+      {
+        "name": "Nông nghiệp Hữu cơ VN",
+        "url": "https://nongnghiephuuco.vn/da-nang-huy-dong-160-nguoi-tuan-tra-bao-ve-dong-vat-hoang-da-o-son-tra-18571.html"
+      }
+    ],
+    "title": "Đà Nẵng huy động 160 người tuần tra, bảo vệ động vật hoang dã ở Sơn Trà",
+    "topic": "nong-nghiep-moi-truong"
+  },
+  {
+    "body": [
+      "Trong không khí hướng đến kỷ niệm 96 năm Ngày truyền thống Mặt trận Tổ quốc Việt Nam (18/11/1930 – 18/11/2026), nhiều khu dân cư trên địa bàn xã Vu Gia tổ chức Ngày hội Đại đoàn kết toàn dân tộc gắn với các hoạt động hưởng ứng Ngày Văn hóa Việt Nam năm 2026. Ngày hội là dịp để cán bộ, đảng viên và nhân dân cùng ôn lại truyền thống của Mặt trận, nhìn lại kết quả các cuộc vận động, phong trào thi đua yêu nước tại địa phương.",
+      "Tại thôn Trang Điền – Gia Nam, ngày hội diễn ra sáng 12/11 với sự tham dự của lãnh đạo Đảng ủy, HĐND, Ủy ban MTTQ Việt Nam xã cùng đông đảo cán bộ và nhân dân. Ban tổ chức biểu dương, khen thưởng 2 tập thể và 7 cá nhân có nhiều đóng góp trong các phong trào thi đua, đồng thời trao 12 suất quà cho hộ nghèo và gia đình có hoàn cảnh đặc biệt khó khăn. Không khí thêm sôi nổi với các trò chơi dân gian, tiêu biểu là trò chơi “Đoàn kết đưa bóng về đích”.",
+      "Sáng 14/11, thôn Thanh Vân tổ chức ngày hội với chủ đề “Đoàn kết – Dân chủ – Đổi mới – Phát triển”, là một trong 21 khu dân cư tiêu biểu của TP. Đà Nẵng được chọn tổ chức điểm trong năm đầu tiên Ngày Văn hóa Việt Nam được tổ chức quy mô toàn quốc gắn với Ngày hội Đại đoàn kết. Đến sáng 15/11, thôn Mỹ Phước tiếp tục tổ chức ngày hội, với các hoạt động khen thưởng tập thể, cá nhân tiêu biểu, trao quà cho hộ nghèo, hộ cận nghèo và học sinh nghèo vượt khó học giỏi.",
+      "Sau phần lễ, đại biểu và người dân tham quan các cổng trại, gian hàng trưng bày sản phẩm OCOP đặc trưng của địa phương và tham gia các trò chơi dân gian. Từ Trang Điền – Gia Nam, Thanh Vân đến Mỹ Phước, mỗi ngày hội có dấu ấn riêng nhưng đều hướng đến mục tiêu chung là phát huy sức mạnh khối đại đoàn kết, chăm lo an sinh xã hội và xây dựng nếp sống văn minh ngay từ mỗi khu dân cư."
+    ],
+    "caption": "Đồng chí Trịnh Ngọc Hòa – Ủy viên Ban Thường vụ Đảng ủy, Phó Chủ tịch HĐND xã Vu Gia tham dự Ngày hội Đại đoàn kết toàn dân tộc tại thôn Mỹ Phước.",
+    "category": "Văn hóa - Đời sống",
+    "date": "2026-11-17",
+    "dateDisplay": "17/11/2026",
+    "excerpt": "Nhiều khu dân cư ở xã Vu Gia tổ chức Ngày hội Đại đoàn kết toàn dân tộc gắn với Ngày Văn hóa Việt Nam 2026, với các hoạt động giao lưu, khen thưởng và chăm lo an sinh xã hội.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "ngay-hoi-dai-doan-ket-vu-gia",
+    "image": "images/ngay-hoi-dai-doan-ket-vu-gia.webp",
+    "place": "Vu Gia",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "related": [
+      {
+        "href": "#bai-huynh-thuc-khang-150-nam",
+        "text": "Đọc thêm về hoạt động văn hóa tưởng niệm 150 năm ngày sinh cụ Huỳnh Thúc Kháng ở Đà Nẵng.",
+        "title": "Đà Nẵng tưởng niệm 150 năm ngày sinh cụ Huỳnh Thúc Kháng"
+      },
+      {
+        "href": "#bai-hoi-an-vi-han",
+        "text": "Đọc thêm về không gian trải nghiệm văn hóa, ẩm thực tại Hội An.",
+        "title": "Hội An mở không gian trải nghiệm ẩm thực và văn hóa Hàn Quốc"
+      },
+      {
+        "href": "#bai-phuoc-tra",
+        "text": "Đọc thêm về đời sống cộng đồng và du lịch vùng cao ở Phước Trà.",
+        "title": "Đà Nẵng: Phước Trà đánh thức tiềm năng du lịch vùng cao"
+      }
+    ],
+    "slug": "bai-ngay-hoi-dai-doan-ket-vu-gia",
+    "sources": [
+      {
+        "name": "Nông nghiệp Hữu cơ VN",
+        "url": "https://nongnghiephuuco.vn/da-nang-ngay-hoi-dai-doan-ket-that-chat-tinh-lang-nghia-xom-o-vu-gia-18569.html"
+      }
+    ],
+    "title": "Đà Nẵng: Ngày hội Đại đoàn kết thắt chặt tình làng nghĩa xóm ở Vu Gia",
+    "topic": "van-hoa-doi-song"
+  },
+  {
+    "body": [
+      "Từ ngày 12 đến 15/11, Hội trại “Đại đoàn kết toàn dân tộc” và “Ngày Văn hóa Việt Nam” với chủ đề “Về chung một nhà” được tổ chức tại sân vận động thôn Nam Thành, xã Hòa Vang. Chương trình quy tụ 7 trại tham gia với nhiều hoạt động giao lưu văn hóa, văn nghệ và trò chơi dân gian như nhảy sạp, nhảy bao bố, bịt mắt bắt vịt, đập niêu, cùng đêm văn nghệ, biểu diễn thời trang tái chế và “Lửa trại đoàn kết”.",
+      "Sáng 15/11, ngày hội tiếp tục với các hoạt động ôn lại truyền thống 96 năm của Mặt trận Tổ quốc Việt Nam, tổng kết hội trại và tổ chức “Bữa cơm Đại đoàn kết”. Thôn Nam Thành được hình thành trên cơ sở sáp nhập 3 thôn Nam Thành, An Châu và Hòa Thọ, hiện có 531 hộ dân. Thời gian qua, Ban Công tác Mặt trận thôn đã phối hợp với người dân triển khai nhiều hoạt động hướng đến xây dựng khu dân cư sáng, xanh, sạch, đẹp.",
+      "Trong năm 2026, thôn đã tổ chức 40 đợt ra quân thực hiện mô hình “Ngày Chủ nhật xanh – sạch – đẹp”, thu hút hơn 2.500 lượt người tham gia; 530 hộ dân đăng ký thực hiện các tiêu chí tự quản. Công tác an sinh xã hội cũng được quan tâm: thôn vận động Quỹ “Vì người nghèo” được 23,5 triệu đồng, trao 22 suất quà trị giá 11 triệu đồng cho các hộ khó khăn. Ngày hội là dịp để người dân nhìn lại kết quả đã đạt được, củng cố sự đồng thuận và tiếp tục chung sức xây dựng các khu dân cư ngày càng văn minh, nghĩa tình."
+    ],
+    "caption": "Đại biểu và người dân thôn Nam Thành tham dự Ngày hội Đại đoàn kết toàn dân tộc năm 2026.",
+    "category": "Văn hóa - Đời sống",
+    "date": "2026-11-16",
+    "dateDisplay": "16/11/2026",
+    "excerpt": "Hội trại “Đại đoàn kết toàn dân tộc” và “Ngày Văn hóa Việt Nam” với chủ đề “Về chung một nhà” diễn ra từ 12 đến 15/11 tại thôn Nam Thành, xã Hòa Vang, thu hút đông đảo người dân tham gia.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "ngay-hoi-dai-doan-ket-hoa-vang",
+    "image": "images/ngay-hoi-dai-doan-ket-hoa-vang.webp",
+    "place": "Hòa Vang",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "related": [
+      {
+        "href": "#bai-huynh-thuc-khang-150-nam",
+        "text": "Đọc thêm về hoạt động văn hóa tưởng niệm 150 năm ngày sinh cụ Huỳnh Thúc Kháng ở Đà Nẵng.",
+        "title": "Đà Nẵng tưởng niệm 150 năm ngày sinh cụ Huỳnh Thúc Kháng"
+      },
+      {
+        "href": "#bai-hoi-an-den-long",
+        "text": "Đọc thêm về lễ hội văn hóa thu hút bạn bè quốc tế tại Hội An.",
+        "title": "12 thành phố quốc tế hội tụ tại Lễ hội Đèn lồng Hội An"
+      },
+      {
+        "href": "#bai-phuoc-tra",
+        "text": "Đọc thêm về đời sống cộng đồng và du lịch vùng cao ở Phước Trà.",
+        "title": "Đà Nẵng: Phước Trà đánh thức tiềm năng du lịch vùng cao"
+      }
+    ],
+    "slug": "bai-ngay-hoi-dai-doan-ket-hoa-vang",
+    "sources": [
+      {
+        "name": "Nông nghiệp Hữu cơ VN",
+        "url": "https://nongnghiephuuco.vn/da-nang-ngay-hoi-dai-doan-ket-gan-ket-cong-dong-hoa-vang-18557.html"
+      }
+    ],
+    "title": "Đà Nẵng: Ngày hội Đại đoàn kết gắn kết cộng đồng Hòa Vang",
+    "topic": "van-hoa-doi-song"
+  },
+  {
     "id": "quoc-lo-14d",
     "slug": "bai-quoc-lo-14d",
     "title": "Đà Nẵng thống nhất lộ trình phân luồng xe trên Quốc lộ 14D",
@@ -369,6 +508,52 @@ const ARTICLES = [
       }
     ],
     "caption": "Các đơn vị chức năng khảo sát thực tế để xây dựng phương án phân luồng giao thông trên Quốc lộ 14D. (Ảnh: NT)"
+  },
+  {
+    "body": [
+      "Mưa lớn kéo dài khiến nhiều tuyến đường tại khu vực miền núi Đà Nẵng bị ngập, sạt lở và chia cắt. Ngày 11/11, mưa lớn tiếp tục diễn biến phức tạp tại nhiều xã miền núi phía tây và phía nam thành phố, làm nước sông, suối dâng cao và gây ách tắc giao thông.",
+      "Tại xã Nam Giang, tuyến đường vào thôn Pà Rum bị đất đá sạt lở, khiến người dân có nguy cơ thiếu lương thực do bị cô lập. Công an xã Nam Giang phối hợp vận chuyển gạo, mì ăn liền, nước mắm, muối và nhu yếu phẩm vào thôn, phải khuân vác và trung chuyển từng phần hàng qua các đoạn đường trơn trượt.",
+      "Mưa lớn cũng gây ngập sâu trên quốc lộ 14H qua xã Quế Phước và sạt lở trên quốc lộ 40B cùng nhiều tuyến đường khác. Chính quyền các xã vùng cao tăng cường rà soát khu dân cư ven sông, suối và khu vực có nguy cơ sạt lở để chủ động sơ tán người dân, đồng thời duy trì ứng trực và chuẩn bị phương án cứu hộ, cứu nạn."
+    ],
+    "caption": "Cán bộ, chiến sĩ Công an xã Nam Giang khẩn trương vận chuyển lương thực, nhu yếu phẩm hỗ trợ người dân khu vực bị cô lập do sạt lở. (Ảnh: NG)",
+    "category": "Nông nghiệp - Môi trường",
+    "date": "2026-11-13",
+    "dateDisplay": "13/11/2026",
+    "excerpt": "Mưa lớn gây ngập, sạt lở và chia cắt nhiều xã miền núi Đà Nẵng; lực lượng công an vượt qua các điểm sạt lở để đưa lương thực, nhu yếu phẩm đến người dân thôn Pà Rum bị cô lập.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "ho-tro-vung-co-lap-mua-lon",
+    "image": "images/ho-tro-vung-co-lap-mua-lon.webp",
+    "place": "Nam Giang",
+    "region": "mien-nui",
+    "regionLabel": "Qua miền núi",
+    "related": [
+      {
+        "href": "#bai-duong-vung-cao",
+        "text": "Sau mùa mưa, những tuyến đường lên vùng cao cũng cần được ưu tiên sửa chữa.",
+        "title": "Đường lên vùng cao sau mùa mưa"
+      },
+      {
+        "href": "#bai-sinh-ke-vung-cao",
+        "text": "Vượt qua khó khăn thiên tai, người dân vùng cao đang mở hướng sinh kế mới.",
+        "title": "Đà Nẵng mở hướng sinh kế mới từ lợi thế vùng cao"
+      },
+      {
+        "href": "#bai-phuoc-tra",
+        "text": "Phước Trà cũng là một xã miền núi đang từng bước thay đổi.",
+        "title": "Đà Nẵng: Phước Trà đánh thức tiềm năng du lịch vùng cao"
+      }
+    ],
+    "slug": "bai-ho-tro-vung-co-lap-mua-lon",
+    "sources": [
+      {
+        "name": "Nông nghiệp Hữu cơ VN",
+        "url": "https://nongnghiephuuco.vn/da-nang-ho-tro-dan-vung-bi-co-lap-do-mua-lon-18490.html"
+      }
+    ],
+    "title": "Đà Nẵng hỗ trợ dân vùng bị cô lập do mưa lớn",
+    "topic": "nong-nghiep-moi-truong"
   },
   {
     "body": [
@@ -487,6 +672,53 @@ const ARTICLES = [
     "caption": "Khu công nghiệp với hệ thống nhà xưởng, hạ tầng giao thông đồng bộ, tạo nền tảng thu hút đầu tư và thúc đẩy phát triển kinh tế khu vực phía Nam Đà Nẵng"
   },
   {
+    "id": "ha-tang-nut-giao-tuy-loan",
+    "slug": "bai-ha-tang-nut-giao-tuy-loan",
+    "title": "Đà Nẵng rà soát hạ tầng nút giao Túy Loan, tránh đầu tư chồng chéo",
+    "category": "Giao thông - Hạ tầng",
+    "topic": "giao-thong-ha-tang",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "place": "Đà Nẵng",
+    "date": "2026-10-24",
+    "dateDisplay": "24/10/2026",
+    "excerpt": "Đà Nẵng đang rà soát phương án tổ chức hệ thống giao thông thông minh, thu phí và kiểm soát tải trọng tại nút giao Túy Loan, đồng thời đẩy nhanh tiến độ các khu tái định cư phục vụ cao tốc Hòa Liên – Túy Loan.",
+    "image": "images/ha-tang-nut-giao-tuy-loan.webp",
+    "caption": "Thi công các hạng mục tại khu vực nút giao Túy Loan, TP. Đà Nẵng, nhằm hoàn thiện hạ tầng giao thông, bảo đảm kết nối đồng bộ giữa các tuyến đường và hạn chế đầu tư chồng chéo. (Ảnh: HQ)",
+    "featured": false,
+    "body": [
+      "Vừa qua, Thứ trưởng Bộ Xây dựng Lê Hồng Vinh kiểm tra hiện trường dự án cao tốc Bắc – Nam phía Đông, đoạn Hòa Liên – Túy Loan và tình hình triển khai các hệ thống giao thông tại khu vực nút giao Túy Loan, TP Đà Nẵng. Tại buổi kiểm tra, việc bổ sung hệ thống giao thông thông minh (ITS), trạm thu phí và công trình kiểm soát tải trọng xe được xác định là những nội dung cần sớm có phương án xử lý thống nhất.",
+      "Các công trình dự kiến bổ sung đang gặp khó khăn do nằm ngoài ranh giới quy hoạch được duyệt, trong khi quỹ đất tại khu vực không còn nhiều. Nếu triển khai đầu tư độc lập, dự án có thể phải mở rộng phạm vi giải phóng mặt bằng, phát sinh thêm chi phí và ảnh hưởng tiến độ thi công. Phạm vi dự án nút giao dài khoảng 1,7 km; trạm thu phí của VEC ở phía Nam cách tim nút giao khoảng 4 km, trong khi cao tốc Hòa Liên – Túy Loan ở phía Bắc đang triển khai hệ thống ITS, thu phí và trạm cân, dự kiến hoàn thành trong tháng 12/2026, bắt đầu thu phí từ tháng 1/2027.",
+      "Theo kiến nghị của ban quản lý dự án, hệ thống ITS, trạm thu phí và công trình kiểm soát tải trọng xe tại nút giao cần được xem xét tích hợp với hạ tầng hiện hữu hoặc hệ thống quản lý tập trung. Thứ trưởng Bộ Xây dựng Lê Hồng Vinh yêu cầu các đơn vị khẩn trương thống nhất phương án, ưu tiên tận dụng hạ tầng đã đầu tư, bảo đảm các hệ thống có khả năng kết nối và vận hành đồng bộ; mục tiêu là bảo đảm tiến độ thông tuyến trước ngày 31/12, hạn chế đầu tư trùng lặp và tránh phát sinh chi phí không cần thiết.",
+      "Song song với việc hoàn thiện hạ tầng giao thông, công tác bồi thường, hỗ trợ và tái định cư phục vụ cao tốc Hòa Liên – Túy Loan tiếp tục được yêu cầu tập trung xử lý. Đến nay, thành phố đã bố trí 546 lô đất tái định cư cho 202 hộ bị ảnh hưởng; kế hoạch vốn năm 2026 của tiểu dự án là hơn 246,4 tỷ đồng, số vốn đã giải ngân đạt hơn 171,1 tỷ đồng, tương đương 69,46%. Ban quản lý dự án đề xuất gia hạn thời gian thực hiện tiểu dự án đến hết năm 2027."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [
+      {
+        "title": "Nút giao Trì Bình - Dung Quất sẵn sàng thông xe sau 8 năm dang dở",
+        "href": "#bai-nut-giao-tri-binh-dung-quat",
+        "text": "Một nút giao khác trên trục cao tốc Đà Nẵng - Quảng Ngãi cũng vừa sẵn sàng thông xe."
+      },
+      {
+        "title": "Đà Nẵng thống nhất lộ trình phân luồng xe trên Quốc lộ 14D",
+        "href": "#bai-quoc-lo-14d",
+        "text": "Đọc thêm về tuyến Quốc lộ 14D nối vùng cao phía Tây Đà Nẵng với cửa khẩu Nam Giang."
+      },
+      {
+        "title": "Đà Nẵng cấm xe tải nặng trên Quốc lộ 14D từ ngày 10/10",
+        "href": "#bai-cam-xe-tai-14d",
+        "text": "Phương án phân luồng xe tải nặng trên Quốc lộ 14D trong thời gian tuyến đường được cải tạo, nâng cấp."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Da-Nang-thong-xe-ky-thuat-du-an-cai-tao-mo-rong-duong-Tuy-Loan-d28702.html"
+      }
+    ]
+  },
+  {
     "body": [
       "Ngày 22/10, Sở Công Thương TP Đà Nẵng phối hợp với UBND xã Nam Phước tổ chức khai mạc Chương trình kết nối giao thương giữa doanh nghiệp, hợp tác xã, cơ sở sản xuất, kinh doanh nông sản với các doanh nghiệp xuất khẩu và tổ chức xúc tiến thương mại năm 2026. Chương trình diễn ra từ ngày 22 đến 25/10, quy tụ các cơ quan quản lý, tổ chức xúc tiến thương mại, hiệp hội doanh nghiệp cùng nhiều đơn vị sản xuất, kinh doanh và chủ thể OCOP trên địa bàn thành phố.",
       "Với hơn 50 gian hàng tiêu chuẩn, sự kiện giới thiệu đa dạng sản phẩm, từ OCOP đạt chứng nhận 3-5 sao, nông sản chế biến sâu, sản phẩm công nghiệp nông thôn tiêu biểu đến hàng thủ công mỹ nghệ và đặc sản vùng miền. Trọng tâm của chương trình là tạo điều kiện để doanh nghiệp, hợp tác xã và cơ sở sản xuất tiếp xúc trực tiếp với hệ thống phân phối, đơn vị thu mua và doanh nghiệp xuất khẩu, trao đổi về nhu cầu thị trường, tiêu chuẩn hàng hóa, giá cả và khả năng cung ứng.",
@@ -529,6 +761,53 @@ const ARTICLES = [
     "title": "Đà Nẵng kết nối giao thương, mở rộng đầu ra cho nông sản và sản phẩm OCOP",
     "topic": "kinh-te-xa-hoi",
     "caption": "Các sản phẩm nông sản, đặc sản địa phương và sản phẩm OCOP được trưng bày tại gian hàng, góp phần quảng bá thương hiệu, kết nối giao thương và mở rộng thị trường tiêu thụ. (Ảnh: TN)"
+  },
+  {
+    "body": [
+      "Theo kết quả giải ngân vốn đầu tư công được Văn phòng UBND tỉnh Quảng Ngãi công bố, tính đến ngày 15/10, có 86 trong tổng số 109 chủ đầu tư đạt tỷ lệ giải ngân bằng hoặc cao hơn mức bình quân chung cả nước. Một số đơn vị đã giải ngân trên 90%, thậm chí hoàn thành toàn bộ kế hoạch vốn được giao. Tuy nhiên, vẫn còn 23 chủ đầu tư có tỷ lệ giải ngân thấp hơn mức bình quân 63,8% của cả nước tại cùng thời điểm.",
+      "Ở nhóm có kết quả tích cực, một số địa phương như Cẩm Thành, Sa Huỳnh, Đăk Côi, Trà Bồng và Bình Chương ghi nhận tiến độ giải ngân cao. Trong khối sở, ngành, Sở Xây dựng đạt hơn 96%, còn Sở Văn hóa, Thể thao và Du lịch đạt gần 72%. Ngược lại, Trung tâm Phát triển quỹ đất tỉnh được giao hơn 218 tỷ đồng nhưng mới giải ngân gần 85 tỷ đồng, tương đương khoảng 39%; Sở Nông nghiệp và Môi trường đạt khoảng 26%, còn Sở Giáo dục và Đào tạo mới giải ngân gần 1,8 tỷ đồng trên hơn 37 tỷ đồng, tương đương 4,7% kế hoạch — thấp nhất trong số 109 chủ đầu tư.",
+      "Năm 2026, tỉnh được giao hơn 7.720 tỷ đồng vốn đầu tư công. Địa phương đặt mục tiêu giải ngân toàn bộ phần vốn kéo dài trước ngày 31/12/2026 và hoàn thành giải ngân vốn năm 2026 trước ngày 31/1/2027. Việc chậm giải ngân không chỉ ảnh hưởng đến tiến độ thi công mà còn làm giảm hiệu quả huy động nguồn lực ngân sách cho phát triển hạ tầng và kinh tế địa phương.",
+      "Trước tình trạng trên, Quảng Ngãi đang chuyển trọng tâm sang các giải pháp thúc đẩy tiến độ theo từng dự án, đồng thời tăng cường kiểm tra và trách nhiệm của các đơn vị được giao quản lý vốn. Tỉnh triển khai chiến dịch “100 ngày đêm giải ngân vốn đầu tư công”, yêu cầu rà soát để điều chuyển vốn từ các dự án không có khả năng sử dụng hết sang các dự án có nhu cầu bổ sung. Từ tháng 10/2026, tỉnh áp dụng chấm điểm KPI đối với kết quả giải ngân vốn ngân sách nhà nước, làm căn cứ đánh giá người đứng đầu và cán bộ phụ trách."
+    ],
+    "caption": "Các đơn vị thi công huy động máy móc, phương tiện đẩy nhanh tiến độ thực hiện các công trình, dự án trên địa bàn tỉnh Quảng Ngãi. (Ảnh: CX)",
+    "category": "Kinh tế - Xã hội",
+    "date": "2026-10-23",
+    "dateDisplay": "23/10/2026",
+    "excerpt": "Đến giữa tháng 10/2026, tiến độ giải ngân vốn đầu tư công tại Quảng Ngãi ghi nhận sự phân hóa rõ rệt giữa các chủ đầu tư, buộc tỉnh phải triển khai các giải pháp quyết liệt nhằm bảo đảm hiệu quả sử dụng nguồn vốn.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "quang-ngai-giai-ngan-dau-tu-cong",
+    "image": "images/quang-ngai-giai-ngan-dau-tu-cong.webp",
+    "place": "Quảng Ngãi",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "related": [
+      {
+        "href": "#bai-quang-ngai-doc-thuc-nha-thau",
+        "text": "Đọc thêm về Quảng Ngãi đốc thúc nhà thầu thi công các dự án trọng điểm.",
+        "title": "Quảng Ngãi đốc thúc nhà thầu thi công các dự án trọng điểm"
+      },
+      {
+        "href": "#bai-chu-lai-tang-truong",
+        "text": "Đọc thêm về Chu Lai mở rộng dư địa tăng trưởng, tạo động lực mới cho kinh tế phía Nam Đà Nẵng.",
+        "title": "Chu Lai mở rộng dư địa tăng trưởng, tạo động lực mới cho kinh tế phía Nam Đà Nẵng"
+      },
+      {
+        "href": "#bai-dang-ky-dat-dai-gia-lai",
+        "text": "Đọc thêm về Văn phòng Đăng ký đất đai tỉnh Gia Lai số hóa quản trị.",
+        "title": "Văn phòng Đăng ký đất đai tỉnh Gia Lai số hóa quản trị, lấy dữ liệu phục vụ người dân"
+      }
+    ],
+    "slug": "bai-quang-ngai-giai-ngan-dau-tu-cong",
+    "sources": [
+      {
+        "name": "Nông nghiệp Hữu cơ VN",
+        "url": "https://nongnghiephuuco.vn/quang-ngai-tang-toc-giai-ngan-von-dau-tu-cong-18051.html"
+      }
+    ],
+    "title": "Quảng Ngãi tăng tốc giải ngân đầu tư công, siết trách nhiệm chủ đầu tư",
+    "topic": "kinh-te-xa-hoi"
   },
   {
     "body": [
@@ -653,6 +932,53 @@ const ARTICLES = [
     "title": "Vịnh An Hòa City: Đô thị trung tâm kinh tế mới cực Nam Đà Nẵng",
     "topic": "kinh-te-xa-hoi",
     "caption": "Phối cảnh tổng thể Vịnh An Hòa, định hướng phát triển không gian đô thị ven biển gắn với cảnh quan, thương mại và hệ thống hạ tầng đồng bộ. (Ảnh: Fanpage Vịnh An Hoà City)"
+  },
+  {
+    "id": "mo-rong-khong-gian-phat-trien-phia-nam",
+    "slug": "bai-mo-rong-khong-gian-phat-trien-phia-nam",
+    "title": "Đà Nẵng mở rộng không gian phát triển, phía Nam nổi lên thành cực tăng trưởng mới",
+    "category": "Kinh tế - Xã hội",
+    "topic": "kinh-te-xa-hoi",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "place": "Đà Nẵng",
+    "date": "2026-10-18",
+    "dateDisplay": "18/10/2026",
+    "excerpt": "Kinh tế duy trì đà tăng trưởng, dòng vốn đầu tư gia tăng và thị trường bất động sản dần phục hồi đang mở ra những chuyển động mới tại Đà Nẵng, với hạt nhân là Chu Lai – Tam Kỳ – Núi Thành.",
+    "image": "images/mo-rong-khong-gian-phat-trien-phia-nam.webp",
+    "caption": "Không gian đô thị tại khu vực phía Nam Đà Nẵng với hệ thống giao thông, quỹ đất phát triển và các khu dân cư hiện hữu, tạo nền tảng mở rộng đô thị gắn với tăng trưởng kinh tế. (Ảnh: Fanpage Vịnh An Hòa-Vịnh An Hòa City)",
+    "featured": false,
+    "body": [
+      "Trong 9 tháng đầu năm 2026, GRDP của Đà Nẵng ước tăng 10,31% so với cùng kỳ; khu vực công nghiệp - xây dựng tăng 11,43%, dịch vụ tăng 10,55%. Tổng vốn đầu tư thực hiện toàn xã hội đạt hơn 88.000 tỷ đồng, tăng 42,25%. Thị trường bất động sản cũng ghi nhận tín hiệu phục hồi: trong 5 tháng đầu năm 2026, doanh thu dịch vụ kinh doanh bất động sản đạt 7.898 tỷ đồng, tăng 17,7% so với cùng kỳ năm 2025.",
+      "Phía Nam Đà Nẵng đang sở hữu nhiều điều kiện để đón dòng đầu tư mới nhờ Khu kinh tế mở Chu Lai cùng hệ thống khu công nghiệp, cảng biển, sân bay và các tuyến giao thông liên vùng. Theo kế hoạch của Ban Quản lý Khu kinh tế mở Chu Lai, mục tiêu thu hút vốn đầu tư mới giai đoạn 2026–2030 đạt khoảng 5 tỷ USD. Khi công nghiệp và logistics mở rộng, nhu cầu nhà ở cho người lao động, chuyên gia, mặt bằng thương mại và dịch vụ lưu trú có thể gia tăng, tạo cơ sở để bất động sản khu vực phía Nam phát triển gắn với hoạt động kinh tế thực.",
+      "Theo định hướng điều chỉnh quy hoạch, Đà Nẵng hướng đến mô hình phát triển đa trung tâm: khu vực Chu Lai – Tam Kỳ – Núi Thành được định hướng phát triển công nghiệp, dịch vụ, logistics và khoa học công nghệ; khu vực phía Bắc tiếp tục phát huy thế mạnh đô thị, thương mại, tài chính, du lịch và di sản. Vai trò của phía Nam không chỉ nằm ở việc mở rộng địa giới hay bổ sung quỹ đất, mà còn ở khả năng hình thành một trung tâm kinh tế có chức năng riêng, bổ trợ cho khu vực đô thị hiện hữu.",
+      "Dù vậy, để trở thành cực tăng trưởng thực chất, khu vực phía Nam cần giải quyết đồng bộ nhiều vấn đề: tiến độ đầu tư hạ tầng, giải phóng mặt bằng, chất lượng nguồn nhân lực và khả năng thu hút doanh nghiệp. Với thị trường bất động sản, tính minh bạch về quy hoạch, pháp lý cùng sự cân đối giữa nguồn cung và nhu cầu thực sẽ quyết định khả năng phát triển ổn định."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [
+      {
+        "title": "Chu Lai mở rộng dư địa tăng trưởng, tạo động lực mới cho kinh tế phía Nam Đà Nẵng",
+        "href": "#bai-chu-lai-tang-truong",
+        "text": "Chu Lai mở rộng dư địa tăng trưởng, tạo động lực mới cho kinh tế phía Nam Đà Nẵng."
+      },
+      {
+        "title": "Vịnh An Hòa City: Đô thị trung tâm kinh tế mới cực Nam Đà Nẵng",
+        "href": "#bai-vinh-an-hoa-city",
+        "text": "Khu đô thị sinh thái Vịnh An Hòa City, một ví dụ về định hướng tổ chức không gian đô thị phía Nam."
+      },
+      {
+        "title": "Vịnh An Hòa trở thành tâm điểm của thị trường bất động sản ở Đà Nẵng",
+        "href": "#bai-vinh-an-hoa-bds",
+        "text": "Thị trường bất động sản khu vực Vịnh An Hòa đang ghi nhận nhiều chuyển động mới."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Da-Nang-mo-rong-khong-gian-phat-trien-phia-Nam-noi-len-thanh-cuc-tang-truong-moi-d28656.html"
+      }
+    ]
   },
   {
     "id": "duong-vung-cao",
@@ -1150,6 +1476,53 @@ const ARTICLES = [
     "caption": "Văn phòng Đăng ký đất đai tỉnh Gia Lai đẩy mạnh số hóa, hướng tới nâng cao hiệu quả quản lý và phục vụ người dân. (Ảnh: ĐVCC)"
   },
   {
+    "body": [
+      "Nhân dịp Tết Trung thu 2026, sáng 23/9, Ủy viên Trung ương Đảng, Bí thư Thành ủy, Trưởng đoàn Đại biểu Quốc hội thành phố Đà Nẵng Lê Ngọc Quang đến thăm, tặng quà và động viên trẻ em đang điều trị tại Bệnh viện Phụ sản - Nhi Đà Nẵng và trẻ em có hoàn cảnh đặc biệt được chăm sóc tại Trung tâm Nuôi dạy trẻ mồ côi Chữ thập đỏ thành phố.",
+      "Tại Bệnh viện Phụ sản - Nhi Đà Nẵng, Bí thư Thành ủy trực tiếp thăm hỏi các bệnh nhi đang điều trị nội trú, tìm hiểu tình hình sức khỏe cũng như điều kiện sinh hoạt của các em trong thời gian nằm viện. Ông động viên phụ huynh có con đang điều trị, gửi lời chúc các bệnh nhi sớm hồi phục, có một mùa Trung thu vui tươi, ấm áp, đồng thời đánh giá cao tinh thần trách nhiệm của đội ngũ cán bộ, bác sĩ, điều dưỡng và nhân viên bệnh viện.",
+      "Bí thư Thành ủy đề nghị Bệnh viện Phụ sản - Nhi tiếp tục phát huy những kết quả đạt được, tập trung phát triển các kỹ thuật chuyên sâu, nhất là trong chẩn đoán, sàng lọc và điều trị bệnh tim bẩm sinh ở trẻ em, nhằm tăng khả năng phát hiện bệnh sớm và điều trị ngay tại thành phố.",
+      "Cùng ngày, đoàn công tác đến Trung tâm Nuôi dạy trẻ mồ côi Chữ thập đỏ thành phố tại phường Ngũ Hành Sơn, thăm và trao quà Trung thu cho các em đang được chăm sóc tại đây. Bí thư Thành ủy dành thời gian hỏi thăm đời sống, việc học tập và sinh hoạt của các em, động viên các cháu cố gắng học tập, rèn luyện và có thêm niềm tin vào tương lai; đồng thời đề nghị các cấp, ngành và địa phương tiếp tục quan tâm, hỗ trợ trung tâm."
+    ],
+    "caption": "Bí thư Thành ủy Lê Ngọc Quang thăm hỏi, động viên các bệnh nhi đang điều trị tại bệnh viện.",
+    "category": "Văn hóa - Đời sống",
+    "date": "2026-09-24",
+    "dateDisplay": "24/09/2026",
+    "excerpt": "Nhân dịp Tết Trung thu 2026, sáng 23/9, Bí thư Thành ủy Đà Nẵng Lê Ngọc Quang đến thăm, tặng quà và động viên trẻ em đang điều trị tại Bệnh viện Phụ sản - Nhi Đà Nẵng và trẻ em có hoàn cảnh đặc biệt tại Trung tâm Nuôi dạy trẻ mồ côi Chữ thập đỏ thành phố.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "lanh-dao-tham-tre-em-trung-thu",
+    "image": "images/lanh-dao-tham-tre-em-trung-thu.webp",
+    "place": "Đà Nẵng",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "related": [
+      {
+        "href": "#bai-hoi-an-den-long",
+        "text": "Đọc thêm về Lễ hội Đèn lồng Hội An với 12 thành phố quốc tế cùng hội tụ.",
+        "title": "Hội An thắp đèn bên sông Hoài"
+      },
+      {
+        "href": "#bai-huynh-thuc-khang-150-nam",
+        "text": "Đọc thêm về lễ tưởng niệm 150 năm ngày sinh cụ Huỳnh Thúc Kháng tại Đà Nẵng.",
+        "title": "Đà Nẵng tưởng niệm 150 năm ngày sinh cụ Huỳnh Thúc Kháng"
+      },
+      {
+        "href": "#bai-que-phuoc",
+        "text": "Đọc thêm về đàn voi 9 cá thể được phát hiện giữa đại ngàn Quế Phước.",
+        "title": "Dấu chân của đàn voi Quế Phước"
+      }
+    ],
+    "slug": "bai-lanh-dao-tham-tre-em-trung-thu",
+    "sources": [
+      {
+        "name": "Nông nghiệp Hữu cơ VN",
+        "url": "https://nongnghiephuuco.vn/lanh-dao-da-nang-tham-tre-em-tan-tat-va-thieu-nhi-dinh-nhap-cu-nhan-dip-tet-trung-thu-17382.html"
+      }
+    ],
+    "title": "Lãnh đạo Đà Nẵng thăm trẻ em điều trị, nuôi dưỡng nhân Tết Trung thu",
+    "topic": "van-hoa-doi-song"
+  },
+  {
     "id": "tien-phuoc",
     "slug": "bai-tien-phuoc",
     "title": "Qua những khu vườn ở Tiên Phước",
@@ -1182,5 +1555,2909 @@ const ARTICLES = [
       }
     ],
     "caption": "Kinh tế vườn, trang trại tại Tiên Phước đạt thu nhập bình quân khoảng 170 triệu đồng/ha, chiếm 42% giá trị sản xuất nông nghiệp."
+  },
+  {
+    "body": [
+      "Máy bay không người lái, cảm biến, IoT và AI đang từng bước thay đổi cách sản xuất nông nghiệp tại Đà Nẵng. Tại Hợp tác xã Bình Nam, xã Thăng Trường, máy bay không người lái được dùng để phun giống và phân bón trên ruộng lúa, giúp giảm nhân công và hạn chế thuốc bảo vệ thực vật. Năng suất lúa đạt khoảng 65 tạ/ha, lợi nhuận tăng thêm khoảng 5 triệu đồng/ha so với năm trước.",
+      "Công nghệ không chỉ dừng ở khâu sản xuất mà còn mở rộng sang sơ chế, bảo quản và chế biến sau thu hoạch. Các doanh nghiệp được khuyến khích đầu tư hệ thống chế biến để giảm hao hụt, kéo dài thời gian bảo quản và nâng giá trị nông sản.",
+      "Thành phố hỗ trợ 50% chi phí đầu tư hệ thống tưới thông minh, cảm biến và phần mềm quản lý, tối đa 700 triệu đồng/dự án. Định hướng là hình thành các vùng sản xuất nông nghiệp công nghệ cao, kết nối vùng nguyên liệu với chế biến, thương hiệu và thị trường."
+    ],
+    "caption": "Máy bay không người lái được ứng dụng trên đồng ruộng, cho thấy công nghệ đang từng bước thay đổi phương thức sản xuất nông nghiệp tại Đà Nẵng.",
+    "category": "Khoa học công nghệ",
+    "date": "2026-09-23",
+    "dateDisplay": "23/09/2026",
+    "excerpt": "Máy bay không người lái, cảm biến, IoT và AI đang từng bước thay đổi cách sản xuất nông nghiệp tại Đà Nẵng, mở hướng nâng chất lượng nông sản và phát triển chế biến sâu.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "cong-nghe-nong-nghiep-da-gia-tri",
+    "image": "images/cong-nghe-nong-nghiep-da-gia-tri.webp",
+    "place": "Thăng Trường",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "related": [
+      {
+        "href": "#bai-nong-nghiep-tuan-hoan",
+        "text": "Nghiên cứu và công nghệ cũng là cầu nối đưa nông nghiệp tuần hoàn ra thị trường.",
+        "title": "Nông nghiệp tuần hoàn: Kết nối nghiên cứu với thị trường"
+      },
+      {
+        "href": "#bai-so-hoa-kinh-te-vuon",
+        "text": "Chuyển đổi số đang mở thêm dư địa tăng trưởng cho kinh tế vườn ở Đà Nẵng.",
+        "title": "Số hóa kinh tế vườn mở dư địa tăng trưởng mới cho Đà Nẵng"
+      },
+      {
+        "href": "#bai-ket-noi-giao-thuong-ocop",
+        "text": "Công nghệ đi cùng với mở rộng đầu ra cho nông sản và sản phẩm OCOP.",
+        "title": "Đà Nẵng kết nối giao thương, mở rộng đầu ra cho nông sản và sản phẩm OCOP"
+      }
+    ],
+    "slug": "bai-cong-nghe-nong-nghiep-da-gia-tri",
+    "sources": [
+      {
+        "name": "Nông nghiệp Hữu cơ VN",
+        "url": "https://nongnghiephuuco.vn/cong-nghe-mo-huong-phat-trien-nong-nghiep-da-gia-tri-o-da-nang-17319.html"
+      }
+    ],
+    "title": "Công nghệ mở hướng phát triển nông nghiệp đa giá trị ở Đà Nẵng",
+    "topic": "khoa-hoc-cong-nghe"
+  },
+  {
+    "id": "duong-ven-bien-vo-chi-cong",
+    "slug": "bai-duong-ven-bien-vo-chi-cong",
+    "title": "Đường ven biển nối hai đầu Đà Nẵng tăng tốc về đích",
+    "category": "Giao thông - Hạ tầng",
+    "topic": "giao-thong-ha-tang",
+    "region": "mien-bien",
+    "regionLabel": "Ra phía biển",
+    "place": "Đà Nẵng",
+    "date": "2026-09-21",
+    "dateDisplay": "21/09/2026",
+    "excerpt": "Tuyến đường ven biển Võ Chí Công, đoạn từ nút giao Quốc lộ 40B đến ĐT.620, đang từng bước hoàn thiện, mở rộng không gian kết nối từ Đà Nẵng - Hội An đến Chu Lai.",
+    "image": "images/duong-ven-bien-vo-chi-cong.webp",
+    "caption": "Tuyến đường ven biển 129 đang được khẩn trương thi công, từng bước hoàn thiện các hạng mục của giai đoạn 2. (Ảnh: TT)",
+    "featured": false,
+    "body": [
+      "Dự án đường ven biển 129 (đường Võ Chí Công), giai đoạn 2, có chiều dài khoảng 26,5 km, bắt đầu từ nút giao Quốc lộ 40B tại khu vực dốc Diên Hồng, phường Quảng Phú và kết thúc tại nút giao ĐT.620, kết nối với tuyến đường vào Cảng hàng không Chu Lai. Đây là một trong những tuyến giao thông quan trọng hình thành hành lang ven biển phía nam TP Đà Nẵng, kết nối các khu vực Đà Nẵng - Hội An - Chu Lai và liên thông với mạng lưới giao thông về phía Quảng Ngãi.",
+      "Dự án được triển khai từ năm 2022, tổng mức đầu tư gần 1.100 tỉ đồng; sau điều chỉnh, thời gian thực hiện kéo dài đến năm 2027. Tuyến được đầu tư mở rộng, hoàn thiện nền, mặt đường, hệ thống thoát nước, chiếu sáng, cây xanh và các hạng mục tổ chức giao thông, với quy mô nền đường từ 25–38 m. Theo chủ đầu tư, đến nay toàn tuyến đã hoàn thành 6 cây cầu, thảm bê tông nhựa hơn 19 km và lắp đặt khoảng 17,2 km hệ thống chiếu sáng; giá trị xây lắp đạt khoảng 70%.",
+      "Riêng đoạn đầu tuyến dài khoảng 8,6 km, từ Km0+120 đến Km8+720, đã cơ bản hoàn thành nền, mặt đường, hệ thống an toàn giao thông và các công trình trên tuyến, được tổ chức thông xe tạm thời từ tháng 6/2026. Dù khối lượng thi công đã đạt mức khá cao, dự án vẫn đối mặt với một số khó khăn, trong đó đáng chú ý là công tác giải phóng mặt bằng: khoảng 25,12/26,5 km mặt bằng đã được bàn giao, đạt khoảng 95%; phần còn lại tập trung tại một số khu vực thuộc Tam Xuân, Tam Anh và Núi Thành.",
+      "Tại cuộc kiểm tra dự án ngày 18/9, Phó Chủ tịch UBND TP Đà Nẵng Trần Nam Hưng yêu cầu các địa phương liên quan tập trung xử lý dứt điểm những tồn tại trong công tác giải phóng mặt bằng, hoàn thành bàn giao phần còn lại chậm nhất ngày 30/10/2026. Khi hoàn thành, tuyến Võ Chí Công sẽ liên kết với Quốc lộ 14H, Quốc lộ 1A, khu vực Khu công nghiệp Đông Quế Sơn cùng các tuyến giao thông ven biển hiện hữu, tạo thêm một hành lang giao thông quan trọng theo hướng bắc - nam và tăng khả năng kết nối giữa Cảng hàng không quốc tế Đà Nẵng và Cảng hàng không Chu Lai."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [
+      {
+        "title": "Nút giao Trì Bình - Dung Quất sẵn sàng thông xe sau 8 năm dang dở",
+        "href": "#bai-nut-giao-tri-binh-dung-quat",
+        "text": "Một nút giao khác trên trục cao tốc Đà Nẵng - Quảng Ngãi cũng vừa sẵn sàng thông xe."
+      },
+      {
+        "title": "Chu Lai mở rộng dư địa tăng trưởng, tạo động lực mới cho kinh tế phía Nam Đà Nẵng",
+        "href": "#bai-chu-lai-tang-truong",
+        "text": "Chu Lai mở rộng dư địa tăng trưởng, tạo động lực mới cho kinh tế phía Nam Đà Nẵng."
+      },
+      {
+        "title": "Vịnh An Hòa City: Đô thị trung tâm kinh tế mới cực Nam Đà Nẵng",
+        "href": "#bai-vinh-an-hoa-city",
+        "text": "Khu đô thị sinh thái Vịnh An Hòa City, một ví dụ về định hướng tổ chức không gian đô thị phía Nam."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Duong-ven-bien-noi-hai-dau-Da-Nang-tang-toc-ve-dich-d28467.html"
+      }
+    ]
+  },
+  {
+    "body": [
+      "Vừa qua, Phó Chủ tịch UBND TP. Đà Nẵng Trần Nam Hưng đi kiểm tra thực tế một số dự án, công trình giao thông và phòng chống xói lở trên địa bàn. Qua kiểm tra, lãnh đạo thành phố yêu cầu các đơn vị tập trung nguồn lực, tháo gỡ các điểm nghẽn để bảo đảm tiến độ đề ra.",
+      "Tại dự án khắc phục xói lở bờ biển Hội An, công trình được triển khai theo lệnh khẩn cấp và khởi công từ ngày 20/5/2026. Đến nay, giá trị xây lắp thực hiện đạt khoảng 200/232 tỷ đồng, tương đương 86% giá trị hợp đồng. Khu vực bãi tắm Cửa Đại đã hoàn thành lát mái kè và đang triển khai đường trên đỉnh kè; khu vực 3, đoạn giáp bãi tắm An Bàng, đã thực hiện khoảng 75% khối lượng lát mái bê tông.",
+      "Cùng trong đợt kiểm tra, lãnh đạo thành phố khảo sát dự án Hoàn thiện đường ven biển 129 (Võ Chí Công) – dự án thành phần 2, tuyến đường dài 23,1 km. Đến nay, giá trị xây lắp đạt khoảng 264 tỷ đồng trên tổng giá trị hợp đồng hơn 492 tỷ đồng; đã hoàn thành 3/4 cầu, 80/106 cống và khoảng 14,2 km mặt đường bê tông nhựa. Tuy nhiên, tiến độ vẫn chịu tác động từ công tác giải phóng mặt bằng khi mới có khoảng 20,1 km mặt bằng được bàn giao, còn khoảng 3 km chưa hoàn tất.",
+      "Trong năm 2026, Ban Quản lý dự án Đầu tư xây dựng các công trình giao thông và nông nghiệp Đà Nẵng được giao tổng kế hoạch vốn hơn 5.172,9 tỷ đồng; đến giữa tháng 9 đã giải ngân hơn 3.722,3 tỷ đồng, đạt 71,96%. Lãnh đạo thành phố cũng kiểm tra dự án cải tạo, nâng cấp Quốc lộ 14E, yêu cầu khẩn trương hoàn thiện những hạng mục còn lại, phấn đấu đưa công trình đến mốc khánh thành trong tháng 10/2026."
+    ],
+    "caption": "Ông Trần Nam Hưng yêu cầu các đơn vị tập trung thi công, phấn đấu cơ bản hoàn thành kè Cửa Đại trước ngày 30/9/2026.",
+    "category": "Giao thông - Hạ tầng",
+    "date": "2026-09-20",
+    "dateDisplay": "20/09/2026",
+    "excerpt": "Lãnh đạo TP. Đà Nẵng kiểm tra loạt dự án giao thông trọng điểm, yêu cầu giải quyết dứt điểm mặt bằng và tăng tốc giải ngân khi thời gian hoàn thành không còn nhiều.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "da-nang-chay-nuoc-rut-du-an",
+    "image": "images/da-nang-chay-nuoc-rut-du-an.webp",
+    "place": "Đà Nẵng",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "related": [
+      {
+        "href": "#bai-nut-giao-tri-binh-dung-quat",
+        "text": "Một công trình giao thông khác cũng từng dang dở nhiều năm trước khi sẵn sàng thông xe.",
+        "title": "Nút giao Trì Bình - Dung Quất sẵn sàng thông xe sau 8 năm dang dở"
+      },
+      {
+        "href": "#bai-quoc-lo-14d",
+        "text": "Một tuyến huyết mạch khác của Đà Nẵng cũng đang được tổ chức lại luồng xe để phục vụ thi công.",
+        "title": "Đà Nẵng thống nhất lộ trình phân luồng xe trên Quốc lộ 14D"
+      },
+      {
+        "href": "#bai-chan-chinh-via-he",
+        "text": "Hạ tầng đô thị Đà Nẵng cũng đang được rà soát, chấn chỉnh trong quá trình thi công.",
+        "title": "Đà Nẵng chấn chỉnh thi công vỉa hè, rà soát nguy cơ ảnh hưởng cây xanh"
+      }
+    ],
+    "slug": "bai-da-nang-chay-nuoc-rut-du-an",
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Da-Nang-chay-nuoc-rut-hoan-thanh-cau-Quang-Da-d28457.html"
+      }
+    ],
+    "title": "Đà Nẵng “chạy nước rút” với loạt dự án giao thông trọng điểm",
+    "topic": "giao-thong-ha-tang"
+  },
+  {
+    "body": [
+      "Mỗi khi mưa lớn xuất hiện trong thời gian ngắn, khả năng tiêu thoát nước của đô thị được thử thách rõ nhất. Với Đà Nẵng, bài toán này ngày càng phức tạp khi không gian đô thị được mở rộng, kéo theo sự khác biệt về địa hình, cao độ nền, lưu vực và hướng thoát nước giữa các khu vực.",
+      "Khả năng tiêu thoát không đồng đều: một số cửa xả có cao độ thấp, chịu tác động của triều nên hiệu quả thoát nước giảm khi mực nước ngoài sông, biển dâng cao. Thực tế cho thấy khi lượng mưa đạt khoảng 40–50 mm/giờ, một số khu vực bắt đầu phát sinh ngập; những điểm xung yếu như khu vực đường Núi Thành, nút giao Lê Duẩn – Hoàng Hoa Thám có thể bị ảnh hưởng sớm hơn khi cường độ mưa khoảng 25–30 mm/giờ.",
+      "Tại phường Hải Châu, chính quyền địa phương đã rà soát hơn 1.584 cửa thu nước, hố ga và các vị trí có nguy cơ phát sinh ngập; những điểm có bùn, rác hoặc vật cản được tổ chức nạo vét, khơi thông nhằm bảo đảm dòng chảy trước mùa mưa. Trong năm 2026, phường triển khai dịch vụ thoát nước đối với 8 tuyến cống thuộc phạm vi quản lý, đồng thời xây dựng kế hoạch nạo vét bùn, làm sạch cửa thu nước.",
+      "Về lâu dài, Đà Nẵng hiện triển khai 12 dự án liên quan đến thoát nước, chống ngập, trong đó 3 dự án đã hoàn thành. Đáng chú ý, trạm bơm chống ngập Ông Ích Khiêm sau khi được nâng cấp giai đoạn 2 đã bổ sung 4 máy bơm, đưa tổng công suất lên 25 m³/giây, tổng mức đầu tư 46,78 tỷ đồng. Thành phố cũng tiếp tục phát triển bản đồ ngập lụt số hóa và hệ thống theo dõi mưa, ngập thông qua Danang SmartCity, đồng thời đề xuất hoàn thiện quy định quản lý hệ thống thoát nước, làm rõ trách nhiệm quản lý, vận hành của chính quyền cấp cơ sở."
+    ],
+    "caption": "Trạm bơm Ông Ích Khiêm sau nâng cấp có tổng công suất tiêu thoát đạt 25 m³/giây.",
+    "category": "Giao thông - Hạ tầng",
+    "date": "2026-09-20",
+    "dateDisplay": "20/09/2026",
+    "excerpt": "Từ khơi thông cửa thu nước, nạo vét kênh cống đến nâng công suất trạm bơm và đầu tư các dự án chống ngập quy mô lớn, Đà Nẵng đang từng bước nâng khả năng tiêu thoát nước đô thị.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "tieu-thoat-nuoc-da-nang",
+    "image": "images/tieu-thoat-nuoc-da-nang.webp",
+    "place": "Đà Nẵng",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "related": [
+      {
+        "href": "#bai-chan-chinh-via-he",
+        "text": "Hạ tầng đô thị Đà Nẵng cũng đang được rà soát, chấn chỉnh trong quá trình thi công.",
+        "title": "Đà Nẵng chấn chỉnh thi công vỉa hè, rà soát nguy cơ ảnh hưởng cây xanh"
+      },
+      {
+        "href": "#bai-quoc-lo-14d",
+        "text": "Một tuyến huyết mạch khác của Đà Nẵng cũng đang được tổ chức lại luồng xe để phục vụ thi công.",
+        "title": "Đà Nẵng thống nhất lộ trình phân luồng xe trên Quốc lộ 14D"
+      },
+      {
+        "href": "#bai-nut-giao-tri-binh-dung-quat",
+        "text": "Một công trình giao thông khác cũng từng dang dở nhiều năm trước khi sẵn sàng thông xe.",
+        "title": "Nút giao Trì Bình - Dung Quất sẵn sàng thông xe sau 8 năm dang dở"
+      }
+    ],
+    "slug": "bai-tieu-thoat-nuoc-da-nang",
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Da-Nang-giai-phong-mat-bang-nut-giao-Nga-tu-Tran-Cao-Van---Nui-Thanh---Duong-2-9-d28458.html"
+      }
+    ],
+    "title": "Đà Nẵng tăng năng lực tiêu thoát nước, chuyển từ xử lý điểm ngập sang toàn hệ thống",
+    "topic": "giao-thong-ha-tang"
+  },
+  {
+    "id": "camera-phat-nguoi-1800-vi-pham",
+    "slug": "bai-camera-phat-nguoi-1800-vi-pham",
+    "title": "Camera giám sát ghi nhận hơn 1.800 vi phạm giao thông tại Đà Nẵng",
+    "category": "Giao thông - Hạ tầng",
+    "topic": "giao-thong-ha-tang",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "place": "Đà Nẵng",
+    "date": "2026-09-18",
+    "dateDisplay": "18/09/2026",
+    "excerpt": "Hơn 1.800 trường hợp vi phạm giao thông đã được lực lượng Cảnh sát giao thông Công an thành phố Đà Nẵng phát hiện qua hệ thống camera từ ngày 1/9 đến nay, trong đó xe mô tô, xe gắn máy chiếm hơn một nửa.",
+    "image": "images/camera-phat-nguoi-1800-vi-pham.webp",
+    "caption": "Hệ thống camera giám sát giúp lực lượng CSGT kịp thời ghi nhận, xác minh và xử lý các hành vi vi phạm giao thông.",
+    "featured": false,
+    "body": [
+      "Vượt đèn đỏ, đi ngược chiều, đi sai phần đường, làn đường, chạy quá tốc độ hay sử dụng điện thoại khi điều khiển phương tiện là những lỗi được hệ thống camera giám sát ghi nhận tại nhiều tuyến đường, nút giao trên địa bàn Đà Nẵng. Từ ngày 1/9 đến nay, lực lượng chức năng đã phát hiện và xử lý hơn 1.800 trường hợp vi phạm; trong số này, hơn 900 trường hợp liên quan đến xe mô tô, xe gắn máy và các phương tiện tương tự, chiếm hơn 50%.",
+      "Đáng chú ý, camera không chỉ ghi nhận những lỗi vi phạm phổ biến mà còn phát hiện các hành vi có nguy cơ dẫn đến va chạm. Một số trường hợp người điều khiển xe mô tô, xe gắn máy dừng chờ đèn đỏ nhưng đứng không đúng phần đường dành cho phương tiện, có thể lọt vào điểm mù của xe tải hoặc phương tiện kích thước lớn khi các phương tiện cùng di chuyển trở lại sau tín hiệu đèn.",
+      "Theo Đại tá Phan Thanh Hồng, Trưởng Phòng Cảnh sát giao thông Công an thành phố Đà Nẵng, hệ thống camera là một trong những công cụ hỗ trợ hiệu quả cho công tác quản lý giao thông. Hiện gần 200 camera được bố trí tại các tuyến đường, nút giao có mật độ phương tiện cao; hình ảnh thu được được lưu trữ, trích xuất để phục vụ việc xác minh khi phát hiện dấu hiệu vi phạm. Sau khi ghi nhận hành vi vi phạm, lực lượng CSGT không xử lý chỉ dựa trên một hình ảnh đơn lẻ mà tiến hành kiểm tra, đối chiếu thông tin phương tiện cùng các dữ liệu liên quan.",
+      "Trong hai tuần cuối tháng 8, lực lượng chức năng cũng ghi nhận gần 2.000 trường hợp vi phạm các loại qua đợt tăng cường triển khai chuyên đề. Việc tăng cường phạt nguội được thực hiện song song với tuần tra, kiểm soát trực tiếp; từ dữ liệu camera, lực lượng chức năng cũng có thêm cơ sở để nhận diện những lỗi thường xuyên xảy ra tại từng tuyến đường, nút giao, phục vụ việc bố trí lực lượng và đưa ra các giải pháp phòng ngừa phù hợp."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [
+      {
+        "title": "Đà Nẵng chấn chỉnh thi công vỉa hè, rà soát nguy cơ ảnh hưởng cây xanh",
+        "href": "#bai-chan-chinh-via-he",
+        "text": "Thành phố cũng đang chấn chỉnh thi công vỉa hè và rà soát nguy cơ ảnh hưởng cây xanh trên các tuyến đường."
+      },
+      {
+        "title": "Đà Nẵng cấm xe tải nặng trên Quốc lộ 14D từ ngày 10/10",
+        "href": "#bai-cam-xe-tai-14d",
+        "text": "Phương án phân luồng xe tải nặng trên Quốc lộ 14D trong thời gian tuyến đường được cải tạo, nâng cấp."
+      },
+      {
+        "title": "Đà Nẵng thống nhất lộ trình phân luồng xe trên Quốc lộ 14D",
+        "href": "#bai-quoc-lo-14d",
+        "text": "Đọc thêm về tuyến Quốc lộ 14D nối vùng cao phía Tây Đà Nẵng với cửa khẩu Nam Giang."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Da-Nang-tang-cuong-xu-ly-vi-pham-thong-qua-camera-phat-nguoi-d28447.html"
+      }
+    ]
+  },
+  {
+    "body": [
+      "Dự án Nhà ở xã hội Lê Kim Lăng tại phường Hòa Xuân chính thức khởi công ngày 16/9, với tổng vốn đầu tư hơn 489 tỷ đồng. Công trình gồm một tòa nhà cao 12 tầng, một tầng hầm và một tầng tum trên khu đất rộng khoảng 6.968,5 m², cung cấp 326 căn hộ diện tích từ 45 đến 70 m².",
+      "Cùng với khối nhà ở, dự án được quy hoạch các hạng mục phục vụ cộng đồng như trường mầm non, khu vui chơi trẻ em, khuôn viên cây xanh, khu thể thao, siêu thị tiện ích và phòng sinh hoạt cộng đồng. Dự án dự kiến hoàn thành và bàn giao vào quý II/2028.",
+      "Tại lễ khởi công, lãnh đạo thành phố nhấn mạnh yêu cầu kiểm soát chất lượng từng căn hộ, an toàn công trình, phòng cháy chữa cháy và cảnh quan môi trường. Quy trình xét duyệt, ký hợp đồng và bàn giao căn hộ phải bảo đảm công khai, minh bạch, đúng đối tượng theo quy định."
+    ],
+    "caption": "Các đại biểu thực hiện nghi thức ấn nút, chính thức khởi công dự án Nhà ở xã hội Lê Kim Lăng. (Ảnh: MC)",
+    "category": "Kinh tế - Xã hội",
+    "date": "2026-09-17",
+    "dateDisplay": "17/09/2026",
+    "excerpt": "Dự án Nhà ở xã hội Lê Kim Lăng tại phường Hòa Xuân khởi công với tổng vốn hơn 489 tỷ đồng, cung cấp 326 căn hộ cho người lao động và các đối tượng được hưởng chính sách nhà ở xã hội.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "nha-o-xa-hoi-le-kim-lang",
+    "image": "images/nha-o-xa-hoi-le-kim-lang.webp",
+    "place": "Hòa Xuân",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "related": [
+      {
+        "href": "#bai-vinh-an-hoa-city",
+        "text": "Một dự án đô thị khác cũng đang hình thành ở phía Nam Đà Nẵng.",
+        "title": "Vịnh An Hòa City: Đô thị trung tâm kinh tế mới cực Nam Đà Nẵng"
+      },
+      {
+        "href": "#bai-vinh-an-hoa-bds",
+        "text": "Thị trường bất động sản Đà Nẵng đang có nhiều diễn biến mới.",
+        "title": "Vịnh An Hòa trở thành tâm điểm của thị trường bất động sản ở Đà Nẵng"
+      },
+      {
+        "href": "#bai-chu-lai-tang-truong",
+        "text": "Phát triển đô thị gắn với tăng trưởng kinh tế phía Nam Đà Nẵng.",
+        "title": "Chu Lai mở rộng dư địa tăng trưởng"
+      }
+    ],
+    "slug": "bai-nha-o-xa-hoi-le-kim-lang",
+    "sources": [
+      {
+        "name": "Nông nghiệp Hữu cơ VN",
+        "url": "https://nongnghiephuuco.vn/da-nang-khoi-cong-nha-o-xa-hoi-le-kim-lang-them-326-can-ho-gia-tot-cho-nguoi-thu-nhap-thap-17190.html"
+      }
+    ],
+    "title": "Đà Nẵng khởi công nhà ở xã hội Lê Kim Lăng, thêm 326 căn hộ cho người thu nhập thấp",
+    "topic": "kinh-te-xa-hoi"
+  },
+  {
+    "body": [
+      "Mưa lớn kéo dài khiến nhiều diện tích lúa đến kỳ thu hoạch tại Đà Nẵng bị ngã đổ, gây khó khăn cho máy móc. Tranh thủ thời tiết thuận lợi, chính quyền, công an, quân đội và các đoàn thể xuống đồng hỗ trợ người dân thu hoạch.",
+      "Sáng 15/9, tại xã Hà Nha (TP Đà Nẵng), nhiều lực lượng được huy động hỗ trợ người dân gặt lúa tại các cánh đồng An Hòa, Hà Nha và Ngọc Kinh. Hội Nông dân, Hội Liên hiệp Phụ nữ, Đoàn Thanh niên, Hội Cựu chiến binh cùng công an, dân quân xã trực tiếp xuống đồng. Những thửa ruộng thuận lợi được tạo lối để máy gặt tiếp cận; tại các khu vực lúa ngã rạp xuống bùn, lực lượng hỗ trợ trực tiếp cắt, gom và vận chuyển lúa về nhà dân.",
+      "Không chỉ tại Hà Nha, công an và lực lượng vũ trang ở một số địa phương khác cũng xuống đồng hỗ trợ người dân sau mưa lớn. Tại xã Chiên Đàn, hơn 1,5 ha lúa ở thôn Phú Yên bị ngã đổ; lực lượng đã giúp gia đình bà Đoàn Thị Liễu thu hoạch hơn 2 sào lúa và gia đình bà Nguyễn Thị Huệ thu hoạch hơn 1,5 sào. Tại xã Phước Chánh, lực lượng vũ trang cũng phối hợp người dân thu hoạch lúa mùa trong những ngày mưa lớn kéo dài do ảnh hưởng của áp thấp nhiệt đới.",
+      "Trong điều kiện thời tiết còn diễn biến bất lợi, các địa phương đang tranh thủ từng khoảng thời gian tạnh ráo để đưa lúa ra khỏi đồng, hạn chế nguy cơ hư hỏng, nảy mầm và giảm năng suất, chất lượng sau thu hoạch."
+    ],
+    "caption": "Nhiều lực lượng cùng người dân xuống đồng thu hoạch lúa bị ngã đổ sau mưa lớn, tranh thủ thời tiết thuận lợi để hạn chế thiệt hại. (Ảnh: HN)",
+    "category": "Văn hóa - Đời sống",
+    "date": "2026-09-16",
+    "dateDisplay": "16/09/2026",
+    "excerpt": "Mưa lớn kéo dài khiến nhiều diện tích lúa đến kỳ thu hoạch tại Đà Nẵng bị ngã đổ, gây khó khăn cho máy móc. Tranh thủ thời tiết thuận lợi, chính quyền, công an, quân đội và các đoàn thể xuống đồng hỗ trợ người dân thu hoạch.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "mua-lon-quat-nga-lua-ha-nha",
+    "image": "images/mua-lon-quat-nga-lua-ha-nha.webp",
+    "place": "Hà Nha",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "related": [
+      {
+        "href": "#bai-doi-keo-trong-oi",
+        "text": "Đọc thêm về vùng đồi keo chuyển hướng trồng ổi, ứng dụng công nghệ cao.",
+        "title": "Vùng đồi keo “lột xác” nhờ chuyển hướng trồng ổi ứng dụng công nghệ cao"
+      },
+      {
+        "href": "#bai-sinh-ke-vung-cao",
+        "text": "Đọc thêm về hướng sinh kế mới từ lợi thế vùng cao của Đà Nẵng.",
+        "title": "Đà Nẵng mở hướng sinh kế mới từ lợi thế vùng cao"
+      },
+      {
+        "href": "#bai-duoc-lieu-vung-cao",
+        "text": "Đọc thêm về dược liệu vùng cao tìm đường ra thị trường.",
+        "title": "Dược liệu vùng cao Đà Nẵng tìm đường ra thị trường, mở sinh kế cho người dân"
+      }
+    ],
+    "slug": "bai-mua-lon-quat-nga-lua-ha-nha",
+    "sources": [
+      {
+        "name": "Nông nghiệp Hữu cơ VN",
+        "url": "https://nongnghiephuuco.vn/mua-lon-quat-nga-lua-ca-xa-loi-bun-chay-dua-voi-thoi-tiet-17189.html"
+      }
+    ],
+    "title": "Mưa lớn quật ngã lúa, cả xã lội bùn “chạy đua” với thời tiết",
+    "topic": "van-hoa-doi-song"
+  },
+  {
+    "body": [
+      "Trung tâm xã Đông Giang, Sở Công Thương thành phố Đà Nẵng phối hợp với UBND xã Đông Giang khai mạc Phiên chợ đưa hàng Việt về miền núi, vùng đồng bào dân tộc thiểu số năm 2026. Phiên chợ diễn ra đến hết ngày 16/9, quy tụ hơn 20 gian hàng của các đơn vị do Sở Công Thương bố trí và địa phương tham gia.",
+      "Không gian mua bán lần này không chỉ có những mặt hàng thiết yếu phục vụ đời sống hằng ngày mà còn có nông sản, sản phẩm OCOP, hàng thủ công mỹ nghệ và các sản phẩm gắn với đời sống, văn hóa của đồng bào Cơ Tu. Từ bòn bon, sầu riêng, chuối, các loại đậu, rau củ quả đến những sản phẩm chế biến, đặc sản địa phương, nhiều sản phẩm miền núi có thêm cơ hội tiếp cận người tiêu dùng ngay tại nơi sản xuất.",
+      "Điểm đáng chú ý là những gian hàng của địa phương đã tạo nên một chiều kết nối ngược: nông sản miền núi có cơ hội đi ra thị trường, tìm kiếm người mua và giới thiệu câu chuyện phía sau sản phẩm. Đây là hướng đi có ý nghĩa đối với những hộ sản xuất nhỏ, cơ sở chế biến và hợp tác xã đang tìm cách đưa nông sản địa phương ra khỏi phạm vi tiêu thụ quen thuộc. Cơ sở sản xuất rượu và nông lâm sản Thu Thảo mang đến hơn 25 loại sản phẩm, trong đó có 3 sản phẩm đã được công nhận OCOP.",
+      "Sự tham gia của các nhà phân phối như Siêu thị Co.opmart Tam Kỳ với hàng nghìn sản phẩm thuộc khoảng 70 nhóm hàng cho thấy phiên chợ đang được đặt trong một bài toán rộng hơn: kết nối cung - cầu thay vì chỉ tổ chức một điểm bán hàng ngắn ngày. Trước Đông Giang, ngày 9/9, Sở Công Thương thành phố Đà Nẵng cũng phối hợp tổ chức Phiên chợ đưa hàng Việt về miền núi tại xã Tây Giang."
+    ],
+    "caption": "Các đại biểu thực hiện nghi thức khai mạc Phiên chợ đưa hàng Việt tại xã Đông Giang. (Ảnh: HV)",
+    "category": "Nông nghiệp - Môi trường",
+    "date": "2026-09-16",
+    "dateDisplay": "16/09/2026",
+    "excerpt": "Phiên chợ đưa hàng Việt về miền núi tại xã Đông Giang không chỉ đưa hàng Việt đến gần hơn với người tiêu dùng vùng cao mà còn mở ra không gian kết nối giữa sản phẩm địa phương với thị trường, góp phần nâng giá trị nông sản và sản phẩm OCOP của đồng bào miền núi.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "hang-viet-ve-dong-giang",
+    "image": "images/hang-viet-ve-dong-giang.webp",
+    "place": "Đông Giang",
+    "region": "mien-nui",
+    "regionLabel": "Qua miền núi",
+    "related": [
+      {
+        "href": "#bai-ket-noi-giao-thuong-ocop",
+        "text": "Đọc thêm về cách Đà Nẵng mở rộng đầu ra cho nông sản và sản phẩm OCOP.",
+        "title": "Đà Nẵng kết nối giao thương, mở rộng đầu ra cho nông sản và sản phẩm OCOP"
+      },
+      {
+        "href": "#bai-sinh-ke-vung-cao",
+        "text": "Đọc thêm về hướng sinh kế mới từ lợi thế vùng cao của Đà Nẵng.",
+        "title": "Đà Nẵng mở hướng sinh kế mới từ lợi thế vùng cao"
+      },
+      {
+        "href": "#bai-phuoc-nang-lam-giau",
+        "text": "Đọc thêm về người dân Phước Năng đổi tư duy làm giàu từ nông sản địa phương.",
+        "title": "Đà Nẵng: Người dân Phước Năng đổi tư duy, mở hướng làm giàu"
+      }
+    ],
+    "slug": "bai-hang-viet-ve-dong-giang",
+    "sources": [
+      {
+        "name": "Nông nghiệp Hữu cơ VN",
+        "url": "https://www.nongnghiephuuco.vn/dua-hang-viet-ve-mien-nui-mo-them-dau-ra-cho-nong-san-dong-giang-17181.html"
+      }
+    ],
+    "title": "Đưa hàng Việt về miền núi, mở thêm “đầu ra” cho nông sản Đông Giang",
+    "topic": "nong-nghiep-moi-truong"
+  },
+  {
+    "id": "mua-lon-gay-ngap-cuc-bo",
+    "slug": "bai-mua-lon-gay-ngap-cuc-bo",
+    "title": "Mưa lớn gây ngập cục bộ, Đà Nẵng khẩn trương ứng phó",
+    "category": "Văn hóa - Đời sống",
+    "topic": "van-hoa-doi-song",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "place": "Đà Nẵng",
+    "date": "2026-09-15",
+    "dateDisplay": "15/09/2026",
+    "excerpt": "Mưa lớn diện rộng từ ngày 11 đến 13/9 khiến nhiều khu vực tại Đà Nẵng đứng trước nguy cơ ngập úng, lũ quét, sạt lở đất. Thành phố đã chủ động khơi thông hệ thống thoát nước, bố trí lực lượng ứng trực và rà soát các điểm xung yếu.",
+    "image": "images/mua-lon-gay-ngap-cuc-bo.webp",
+    "caption": "Bản đồ nguy cơ lũ quét, sạt lở đất đá trên các khu vực.",
+    "featured": false,
+    "body": [
+      "Đợt mưa lớn diện rộng do ảnh hưởng của hình thái thời tiết phức tạp và áp thấp nhiệt đới làm gia tăng nguy cơ ngập úng tại các khu vực đô thị, vùng trũng thấp, đồng thời tiềm ẩn nguy cơ lũ quét, sạt lở đất ở khu vực miền núi. Trong 3 giờ từ 18h đến 21h ngày 12/9, lượng mưa ghi nhận tại Hòa Khê đạt 72,8 mm, Hồ Hòa Trung 59 mm; mực nước trên sông Vu Gia và sông Cẩm Lệ vẫn ở dưới báo động 1.",
+      "Cơ quan khí tượng cảnh báo nguy cơ ngập úng trên các tuyến đường và khu vực thấp trũng, độ sâu phổ biến 0,2–0,5 m, có nơi cao hơn, thời gian ngập có thể kéo dài đến khoảng 2h ngày 13/9. Các khu vực được cảnh báo gồm phường Hòa Khánh, phường Thanh Khê và phường Liên Chiểu, với cấp độ rủi ro thiên tai do ngập lụt ở cấp 1. Tổng lượng mưa cả đợt được dự báo phổ biến 250 mm, có nơi trên 350 mm.",
+      "Trước khi đợt mưa lớn xảy ra, thành phố đã triển khai nhiều biện pháp giảm nguy cơ ngập úng: lực lượng chức năng và người dân đồng loạt tổng vệ sinh, thu gom rác, nạo vét và khơi thông các cửa thu nước; Sở Xây dựng yêu cầu rà soát toàn bộ hệ thống thoát nước, tổ chức canh gác tại các khu vực ngập sâu. Các trạm bơm chống ngập như Thuận Phước, Trương Chí Cương, K20, Đảo Xanh, Ông Ích Khiêm và Yên Khê 2 được yêu cầu kiểm tra nguồn điện, bảo đảm vận hành ổn định.",
+      "Mưa lớn còn làm gia tăng nguy cơ lũ quét và sạt lở đất tại các xã, phường miền núi, với cấp độ rủi ro được xác định ở cấp 2. Các vị trí ngập sâu, ngầm tràn và khu vực có nguy cơ sạt lở được bố trí lực lượng cảnh giới, rào chắn và phân luồng giao thông. Đợt mưa cho thấy nguy cơ ngập úng tại khu vực đô thị Đà Nẵng vẫn hiện hữu khi xuất hiện mưa với cường độ lớn trong thời gian ngắn."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [
+      {
+        "title": "Đường lên vùng cao sau mùa mưa",
+        "href": "#bai-duong-vung-cao",
+        "text": "Hư hỏng trên một số tuyến đường lên vùng cao sau mùa mưa và cách địa phương ưu tiên sửa chữa."
+      },
+      {
+        "title": "Đà Nẵng mở hướng sinh kế mới từ lợi thế vùng cao",
+        "href": "#bai-sinh-ke-vung-cao",
+        "text": "Vùng cao Đà Nẵng mở hướng sinh kế mới từ lợi thế sẵn có của địa phương."
+      },
+      {
+        "title": "Theo nhịp cồng chiêng ở Phước Trà",
+        "href": "#bai-phuoc-tra",
+        "text": "Phước Trà đánh thức tiềm năng du lịch vùng cao sau những đợt mưa lớn."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Da-Nang-mua-lon-gay-ngap-cuc-bo-khan-truong-ung-pho-d28412.html"
+      }
+    ]
+  },
+  {
+    "body": [
+      "Mưa kéo dài đúng thời điểm thu hoạch lúa Hè Thu khiến nhiều hộ dân tại phường Điện Bàn Bắc, TP Đà Nẵng không thể phơi lúa. Một số ruộng lúa sau khi đưa về nhà đã có dấu hiệu nảy mầm, buộc người dân phải tìm cách sấy khẩn cấp để cứu thành quả sản xuất. Chính quyền địa phương đã vận động người dân khẩn trương thu hoạch theo phương châm “xanh nhà hơn già đồng”.",
+      "Thu hoạch được lúa lại phát sinh một bài toán khác: không có điều kiện phơi, sấy trong thời tiết mưa ẩm kéo dài. Trong điều kiện độ ẩm cao, thóc tươi nếu không được làm khô kịp thời có thể nảy mầm, lên men, ẩm mốc và giảm chất lượng. UBND phường Điện Bàn Bắc đã kết nối với Công ty CP Giống cây trồng Trung ương Quảng Nam, doanh nghiệp đang hoạt động trên địa bàn, để hỗ trợ người dân sấy lúa.",
+      "Từ ngày 12/9, doanh nghiệp bắt đầu tiếp nhận lúa của nông dân. Riêng trong ngày đầu, hơn 20 tấn lúa được đưa vào hệ thống sấy; dự kiến ngày 13/9, lượng lúa tiếp tục được đưa vào sấy khoảng 30 - 40 tấn. Do nhu cầu tăng cao, doanh nghiệp bố trí cán bộ, nhân viên hỗ trợ người dân đưa lúa vào bin, vận hành thiết bị và trực máy liên tục 24/24 giờ. Có những hộ dân phải tranh thủ vận chuyển lúa đến doanh nghiệp vào ban đêm, có trường hợp khoảng 22h vẫn đưa lúa tới để sấy.",
+      "Đáng chú ý, doanh nghiệp chỉ thu 300 đồng/kg lúa đầu vào, tương đương 300.000 đồng/tấn, chủ yếu nhằm bù chi phí than và điện phục vụ quá trình sấy — thấp hơn nhiều so với mức phí sấy phổ biến trên thị trường khoảng 900.000 - 1,1 triệu đồng/tấn. Mỗi tấn lúa được hỗ trợ có thể giúp nông dân giảm khoảng 600.000 - 800.000 đồng chi phí. Doanh nghiệp cho biết sẽ tiếp tục hỗ trợ trong thời gian mưa còn kéo dài; các hộ có nhu cầu đăng ký thông qua trưởng khu phố."
+    ],
+    "caption": "Mưa lớn khiến nhiều diện tích lúa Hè Thu tại Đà Nẵng bị ngã rạp, ngập trong nước, gây khó khăn cho việc thu hoạch và làm gia tăng nguy cơ thiệt hại sau mưa. (Ảnh: BX)",
+    "category": "Nông nghiệp - Môi trường",
+    "date": "2026-09-15",
+    "dateDisplay": "15/09/2026",
+    "excerpt": "Mưa kéo dài đúng thời điểm thu hoạch lúa Hè Thu khiến nhiều hộ dân tại phường Điện Bàn Bắc, TP Đà Nẵng không thể phơi lúa. Một số ruộng lúa sau khi đưa về nhà đã có dấu hiệu nảy mầm, buộc người dân phải tìm cách sấy khẩn cấp để cứu thành quả sản xuất.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "nong-dan-say-lua-dien-ban-bac",
+    "image": "images/nong-dan-say-lua-dien-ban-bac.webp",
+    "place": "Điện Bàn Bắc",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "related": [
+      {
+        "href": "#bai-doi-keo-trong-oi",
+        "text": "Đọc thêm về vùng đồi keo chuyển hướng trồng ổi, ứng dụng công nghệ cao.",
+        "title": "Vùng đồi keo “lột xác” nhờ chuyển hướng trồng ổi ứng dụng công nghệ cao"
+      },
+      {
+        "href": "#bai-sinh-ke-vung-cao",
+        "text": "Đọc thêm về hướng sinh kế mới từ lợi thế vùng cao của Đà Nẵng.",
+        "title": "Đà Nẵng mở hướng sinh kế mới từ lợi thế vùng cao"
+      },
+      {
+        "href": "#bai-nong-nghiep-tuan-hoan",
+        "text": "Đọc thêm về nông nghiệp tuần hoàn kết nối nghiên cứu với thị trường.",
+        "title": "Nông nghiệp tuần hoàn: Kết nối nghiên cứu với thị trường"
+      }
+    ],
+    "slug": "bai-nong-dan-say-lua-dien-ban-bac",
+    "sources": [
+      {
+        "name": "Nông nghiệp Hữu cơ VN",
+        "url": "https://nongnghiephuuco.vn/nong-dan-chay-dua-say-lua-giua-nhung-ngay-mua-lon-17168.html"
+      }
+    ],
+    "title": "Nông dân “chạy đua” sấy lúa giữa những ngày mưa lớn",
+    "topic": "nong-nghiep-moi-truong"
+  },
+  {
+    "body": [
+      "Không có khu nghỉ dưỡng hào nhoáng hay điểm vui chơi đông đúc, Nông Sơn hấp dẫn du khách bằng vẻ đẹp nguyên sơ của dòng Thu Bồn, những vườn cây trái trĩu quả và nhịp sống bình yên của miền quê trung du. Làng Đại Bình được ví như “miền Nam thu nhỏ” với những vườn măng cụt, sầu riêng, bưởi trụ lông quanh năm xanh mướt.",
+      "Bên cạnh cảnh quan, Nông Sơn còn lưu giữ nhiều giá trị văn hóa như Dinh Bà Thu Bồn, giếng Bà và suối nước nóng Tây Viên. Du lịch cộng đồng Đại Bình đã hình thành nhiều năm, mỗi năm thu hút hàng nghìn lượt khách, cùng làng nghề trái cây và thủ công mỹ nghệ trầm hương tạo việc làm cho hàng trăm lao động địa phương.",
+      "Địa phương đặt mục tiêu phát triển du lịch sinh thái gắn với nông nghiệp, làng nghề và văn hóa bản địa, trên ba trụ cột nông nghiệp công nghệ cao, dịch vụ du lịch và công nghiệp - tiểu thủ công nghiệp. Đến năm 2030, Nông Sơn phấn đấu hoàn thành xã nông thôn mới nâng cao, với thu nhập bình quân đầu người khoảng 75 triệu đồng mỗi năm."
+    ],
+    "caption": "Mùa ngọt làng Đại Bình, xã Nông Sơn.",
+    "category": "Văn hóa - Đời sống",
+    "date": "2026-09-13",
+    "dateDisplay": "13/09/2026",
+    "excerpt": "Không có khu nghỉ dưỡng hào nhoáng, Nông Sơn hấp dẫn du khách bằng vẻ đẹp nguyên sơ của dòng Thu Bồn, những vườn cây trái trĩu quả và nhịp sống bình yên của miền quê trung du.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "mien-xanh-nong-son",
+    "image": "images/mien-xanh-nong-son.webp",
+    "place": "Nông Sơn",
+    "region": "mien-nui",
+    "regionLabel": "Qua miền núi",
+    "related": [
+      {
+        "href": "#bai-tien-phuoc",
+        "text": "Một vùng quê khác của Đà Nẵng cũng đang nâng giá trị từ những khu vườn xanh.",
+        "title": "Qua những khu vườn ở Tiên Phước"
+      },
+      {
+        "href": "#bai-phuoc-tra",
+        "text": "Phước Trà cũng đang đánh thức tiềm năng du lịch vùng cao của mình.",
+        "title": "Đà Nẵng: Phước Trà đánh thức tiềm năng du lịch vùng cao"
+      },
+      {
+        "href": "#bai-sinh-ke-vung-cao",
+        "text": "Du lịch sinh thái là một trong những hướng sinh kế mới của vùng cao Đà Nẵng.",
+        "title": "Đà Nẵng mở hướng sinh kế mới từ lợi thế vùng cao"
+      }
+    ],
+    "slug": "bai-mien-xanh-nong-son",
+    "sources": [
+      {
+        "name": "Nông nghiệp Hữu cơ VN",
+        "url": "https://nongnghiephuuco.vn/da-nang-co-mot-mien-xanh-mang-ten-nong-son-17087.html"
+      }
+    ],
+    "title": "Đà Nẵng có một “miền xanh” mang tên Nông Sơn",
+    "topic": "van-hoa-doi-song"
+  },
+  {
+    "body": [
+      "Từ vùng núi cao Nam Trà My, những củ sâm Ngọc Linh cùng nhiều sản vật đặc trưng của đồng bào miền núi đang từng bước tìm được chỗ đứng trên thị trường. Trong hành trình đó, các cơ sở kinh doanh địa phương như Huỳnh Sâm đã trở thành một mắt xích kết nối sản phẩm bản địa với người tiêu dùng trong và ngoài nước.",
+      "Hộ kinh doanh Huỳnh Sâm là một trong những cơ sở giới thiệu và kinh doanh sâm Ngọc Linh Nam Trà My. Không chỉ cung cấp sâm củ tươi, đơn vị còn phát triển nhiều dòng sản phẩm chế biến từ sâm như sâm ngâm mật ong, rượu sâm, trà sâm cùng các nông sản, đặc sản đặc trưng của vùng núi. Việc đa dạng hóa sản phẩm giúp khách hàng có thêm lựa chọn phù hợp với nhu cầu và khả năng chi trả, thay vì chỉ biết đến sâm dưới dạng củ nguyên liệu giá trị cao.",
+      "Thông qua hoạt động kinh doanh, giới thiệu sản phẩm và tham gia các chương trình quảng bá, Huỳnh Sâm góp phần đưa hình ảnh sâm Ngọc Linh Nam Trà My đến gần hơn với thị trường. Đây không chỉ là câu chuyện tiêu thụ một sản phẩm dược liệu mà còn gắn với quảng bá vùng đất, văn hóa và sinh kế của đồng bào miền núi.",
+      "Trong bối cảnh thương mại điện tử ngày càng phát triển, việc ứng dụng nền tảng số đang mở ra thêm cơ hội cho các sản phẩm đặc sản vùng miền tiếp cận thị trường rộng lớn hơn. Thông qua website, các nền tảng trực tuyến, hoạt động tại các phiên chợ và chương trình xúc tiến thương mại, Huỳnh Sâm từng bước mở rộng kênh tiếp cận khách hàng, đồng thời cung cấp thông tin về nguồn gốc, vùng trồng để người mua có thêm cơ sở lựa chọn."
+    ],
+    "caption": "Đại diện Hộ kinh doanh Huỳnh Sâm giới thiệu cây và củ sâm Ngọc Linh đến khách tham quan, góp phần quảng bá giá trị dược liệu quý của vùng núi Nam Trà My.",
+    "category": "Văn hóa - Đời sống",
+    "date": "2026-09-13",
+    "dateDisplay": "13/09/2026",
+    "excerpt": "Từ vùng núi cao Nam Trà My, những củ sâm Ngọc Linh cùng nhiều sản vật đặc trưng của đồng bào miền núi đang từng bước tìm được chỗ đứng trên thị trường, với các cơ sở kinh doanh địa phương như Huỳnh Sâm làm mắt xích kết nối.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "huynh-sam-ngoc-linh",
+    "image": "images/huynh-sam-ngoc-linh.webp",
+    "place": "Nam Trà My",
+    "region": "mien-nui",
+    "regionLabel": "Qua miền núi",
+    "related": [
+      {
+        "href": "#bai-duoc-lieu-vung-cao",
+        "text": "Đọc thêm về dược liệu vùng cao tìm đường ra thị trường.",
+        "title": "Dược liệu vùng cao Đà Nẵng tìm đường ra thị trường, mở sinh kế cho người dân"
+      },
+      {
+        "href": "#bai-sinh-ke-vung-cao",
+        "text": "Đọc thêm về hướng sinh kế mới từ lợi thế vùng cao của Đà Nẵng.",
+        "title": "Đà Nẵng mở hướng sinh kế mới từ lợi thế vùng cao"
+      },
+      {
+        "href": "#bai-phuoc-nang-lam-giau",
+        "text": "Đọc thêm về người dân Phước Năng đổi tư duy làm giàu từ nông sản địa phương.",
+        "title": "Đà Nẵng: Người dân Phước Năng đổi tư duy, mở hướng làm giàu"
+      }
+    ],
+    "slug": "bai-huynh-sam-ngoc-linh",
+    "sources": [
+      {
+        "name": "Nông nghiệp Hữu cơ VN",
+        "url": "https://nongnghiephuuco.vn/huynh-sam-chap-canh-dua-sam-ngoc-linh-vuon-xa-17086.html"
+      }
+    ],
+    "title": "Huỳnh Sâm “chắp cánh” đưa sâm Ngọc Linh vươn xa",
+    "topic": "van-hoa-doi-song"
+  },
+  {
+    "body": [
+      "Sau thời gian dài đình trệ do vướng mặt bằng, dự án cầu Nghĩa Tự bắc qua sông Cổ Cò, TP. Đà Nẵng, đã được tái khởi động. Hàng chục công nhân cùng máy móc đang được huy động thi công phần đường dẫn, hướng đến mục tiêu thông xe kỹ thuật vào tháng 11/2026.",
+      "Ngày 9/9, ghi nhận tại khu vực dự án, không khí thi công đã trở lại sau thời gian công trình gần như đình trệ. Một số phần việc đã được thực hiện liên tục trong hơn một tháng qua như vận chuyển, tập kết vật liệu, đắp đất, san nền và lu lèn. Trước đó, phần cầu đã được hợp long vào tháng 12/2024, tuy nhiên việc thi công hai đầu đường dẫn không thể triển khai đồng bộ do còn vướng công tác giải phóng mặt bằng.",
+      "Đến cuối tháng 7/2026, mặt bằng của 13 hộ dân phục vụ thi công phần cầu đã được bàn giao. Tại khu vực đường dẫn vẫn còn 17 hộ bị ảnh hưởng, gồm 15 hộ giải tỏa trắng và 2 hộ bị ảnh hưởng một phần. Một số hộ dân đã nhận tiền bồi thường, chủ động tháo dỡ nhà cửa, công trình để bàn giao mặt bằng; một số trường hợp chưa hoàn tất thủ tục nhận tiền nhưng đã tự nguyện di dời.",
+      "Dự án đầu tư xây dựng công trình cầu Nghĩa Tự được UBND tỉnh Quảng Nam cũ phê duyệt vào tháng 3/2022, nay thuộc TP. Đà Nẵng; là một hạng mục của Dự án nạo vét, thoát lũ khẩn cấp và chống xâm nhập mặn sông Cổ Cò. Cầu nằm trên địa bàn phường Điện Bàn Đông, bắc qua sông Cổ Cò, có tổng mức đầu tư 315 tỷ đồng, trong đó riêng kinh phí giải phóng mặt bằng hơn 131 tỷ đồng; toàn tuyến dài hơn 1.072 m, riêng phần cầu dài 189,2 m. Công trình đặt mục tiêu nghiệm thu, đưa vào sử dụng chậm nhất vào tháng 6/2027."
+    ],
+    "caption": "Toàn cảnh cầu Nghĩa Tự bắc qua sông Cổ Cò, TP. Đà Nẵng, đang được tái khởi động thi công sau thời gian đình trệ do vướng giải phóng mặt bằng. (Ảnh: VN)",
+    "category": "Giao thông - Hạ tầng",
+    "date": "2026-09-11",
+    "dateDisplay": "11/09/2026",
+    "excerpt": "Sau thời gian dài đình trệ do vướng mặt bằng, dự án cầu Nghĩa Tự bắc qua sông Cổ Cò được tái khởi động, hướng đến thông xe kỹ thuật vào tháng 11/2026.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "cau-nghia-tu-tai-khoi-dong",
+    "image": "images/cau-nghia-tu-tai-khoi-dong.webp",
+    "place": "Điện Bàn",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "related": [
+      {
+        "href": "#bai-nut-giao-tri-binh-dung-quat",
+        "text": "Một công trình giao thông khác cũng từng dang dở nhiều năm trước khi sẵn sàng thông xe.",
+        "title": "Nút giao Trì Bình - Dung Quất sẵn sàng thông xe sau 8 năm dang dở"
+      },
+      {
+        "href": "#bai-quoc-lo-14d",
+        "text": "Một tuyến huyết mạch khác của Đà Nẵng cũng đang được tổ chức lại luồng xe để phục vụ thi công.",
+        "title": "Đà Nẵng thống nhất lộ trình phân luồng xe trên Quốc lộ 14D"
+      },
+      {
+        "href": "#bai-chan-chinh-via-he",
+        "text": "Hạ tầng đô thị Đà Nẵng cũng đang được rà soát, chấn chỉnh trong quá trình thi công.",
+        "title": "Đà Nẵng chấn chỉnh thi công vỉa hè, rà soát nguy cơ ảnh hưởng cây xanh"
+      }
+    ],
+    "slug": "bai-cau-nghia-tu-tai-khoi-dong",
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Da-Nang-diem-mat-loat-cau-se-khoi-cong-trong-thang-8-cau-Nghia-Tu-d28379.html"
+      }
+    ],
+    "title": "Đà Nẵng: Tái khởi động cầu Nghĩa Tự bắc qua sông Cổ Cò trị giá 315 tỷ đồng",
+    "topic": "giao-thong-ha-tang"
+  },
+  {
+    "body": [
+      "Từ ngày 9 đến 11/9, Phiên chợ đưa hàng Việt về miền núi, vùng đồng bào dân tộc thiểu số năm 2026 diễn ra tại Trung tâm xã Tây Giang. Chương trình quy tụ khoảng 34 gian hàng, mang đến lương thực, thực phẩm, đồ gia dụng cùng các sản phẩm OCOP, nông sản đặc trưng và hàng chế biến.",
+      "Điểm nhấn là sự hiện diện của nhiều sản vật gắn với đời sống, văn hóa của đồng bào Cơ Tu, được giới thiệu trực tiếp đến người dân và du khách. Hàng hóa tham gia chương trình được kiểm soát nguồn gốc, xuất xứ, an toàn thực phẩm và niêm yết giá công khai, nhiều đơn vị giảm giá 5-10% hoặc tặng quà kích cầu.",
+      "Phiên chợ còn là điểm kết nối giữa doanh nghiệp, hợp tác xã, cơ sở sản xuất với người tiêu dùng và đối tác phân phối. Qua đó, hàng Việt đến gần hơn với người dân vùng cao, còn sản phẩm OCOP và đặc sản địa phương có thêm cơ hội mở rộng thị trường."
+    ],
+    "caption": "Chiều 9/9, Sở Công Thương thành phố Đà Nẵng phối hợp với UBND xã Tây Giang tổ chức phiên chợ tại Quảng trường Trung tâm xã.",
+    "category": "Nông nghiệp - Môi trường",
+    "date": "2026-09-10",
+    "dateDisplay": "10/09/2026",
+    "excerpt": "Phiên chợ đưa hàng Việt về miền núi tại Tây Giang quy tụ 34 gian hàng, vừa đưa hàng hóa chất lượng đến người dân vùng cao, vừa mở thêm đầu ra cho sản phẩm OCOP và đặc sản địa phương.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "hang-viet-tay-giang",
+    "image": "images/hang-viet-tay-giang.webp",
+    "place": "Tây Giang",
+    "region": "mien-nui",
+    "regionLabel": "Qua miền núi",
+    "related": [
+      {
+        "href": "#bai-ket-noi-giao-thuong-ocop",
+        "text": "Kết nối giao thương đang mở rộng đầu ra cho nông sản và sản phẩm OCOP của Đà Nẵng.",
+        "title": "Đà Nẵng kết nối giao thương, mở rộng đầu ra cho nông sản và sản phẩm OCOP"
+      },
+      {
+        "href": "#bai-sinh-ke-vung-cao",
+        "text": "Đưa hàng về miền núi cũng là một cách mở sinh kế cho vùng cao.",
+        "title": "Đà Nẵng mở hướng sinh kế mới từ lợi thế vùng cao"
+      },
+      {
+        "href": "#bai-phuoc-nang-lam-giau",
+        "text": "Người dân vùng cao đang đổi tư duy để mở hướng làm giàu từ sản vật địa phương.",
+        "title": "Đà Nẵng: Người dân Phước Năng đổi tư duy, mở hướng làm giàu"
+      }
+    ],
+    "slug": "bai-hang-viet-tay-giang",
+    "sources": [
+      {
+        "name": "Nông nghiệp Hữu cơ VN",
+        "url": "https://nongnghiephuuco.vn/da-nang-dua-hang-viet-den-gan-hon-voi-dong-bao-vung-cao-tay-giang-17056.html"
+      }
+    ],
+    "title": "Đà Nẵng đưa hàng Việt đến gần hơn với đồng bào vùng cao Tây Giang",
+    "topic": "nong-nghiep-moi-truong"
+  },
+  {
+    "body": [
+      "Trước áp lực giao thông ngày càng gia tăng tại khu vực trung tâm thành phố, Đà Nẵng đang khẩn trương triển khai công tác chuẩn bị đầu tư một số công trình hạ tầng trọng điểm, trong đó có Dự án nút giao thông phía Tây cầu Rồng nhằm từng bước tháo gỡ tình trạng ùn tắc tại các tuyến đường có lưu lượng phương tiện lớn.",
+      "Nút giao phía Tây cầu Rồng được xác định là một trong những công trình cần sớm nghiên cứu, đầu tư nhằm cải thiện năng lực lưu thông và giảm áp lực cho khu vực cửa ngõ kết nối trung tâm thành phố với các quận phía Đông. Ban Quản lý các dự án đầu tư cơ sở hạ tầng ưu tiên thành phố Đà Nẵng được giao thực hiện các nhiệm vụ chuẩn bị đầu tư đối với dự án tại khu vực này.",
+      "Cùng với việc nghiên cứu phương án đầu tư nút giao, thành phố cũng đang xem xét tổ chức thi tuyển phương án kiến trúc đối với một số công trình, dự án tại khu vực trung tâm nhằm bảo đảm yêu cầu về quy hoạch, cảnh quan và kiến trúc đô thị. Thành phố cũng rà soát, nghiên cứu phương án đầu tư nhiều công trình giao thông nội đô khác, trong đó có phương án xây dựng cầu qua sông Hàn nhằm tăng thêm năng lực kết nối giữa hai bờ sông.",
+      "Thành phố yêu cầu các đơn vị liên quan rà soát hiện trạng, nghiên cứu phương án xử lý tại một số nút giao thường xuyên có mật độ phương tiện cao như Hoàng Diệu – Nguyễn Văn Linh, Nguyễn Văn Linh – Nguyễn Tri Phương và Nguyễn Hữu Thọ – Duy Tân. Việc nghiên cứu đầu tư đồng bộ các nút giao được kỳ vọng hạn chế tình trạng xung đột dòng phương tiện và nâng cao khả năng lưu thông trong bối cảnh thành phố tiếp tục phát triển nhanh về dân số, du lịch và hoạt động dịch vụ."
+    ],
+    "caption": "Nút giao phía Tây cầu Rồng thường xuyên chịu áp lực giao thông lớn, nhất là vào các khung giờ cao điểm. (Ảnh: ĐC)",
+    "category": "Giao thông - Hạ tầng",
+    "date": "2026-09-09",
+    "dateDisplay": "09/09/2026",
+    "excerpt": "Đà Nẵng đẩy nhanh chuẩn bị đầu tư nút giao phía Tây cầu Rồng cùng loạt dự án hạ tầng trung tâm, nhằm tháo gỡ ùn tắc tại các tuyến có lưu lượng phương tiện lớn.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "nut-giao-tay-cau-rong",
+    "image": "images/nut-giao-tay-cau-rong.webp",
+    "place": "Đà Nẵng",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "related": [
+      {
+        "href": "#bai-chan-chinh-via-he",
+        "text": "Hạ tầng đô thị Đà Nẵng cũng đang được rà soát, chấn chỉnh trong quá trình thi công.",
+        "title": "Đà Nẵng chấn chỉnh thi công vỉa hè, rà soát nguy cơ ảnh hưởng cây xanh"
+      },
+      {
+        "href": "#bai-quoc-lo-14d",
+        "text": "Một tuyến huyết mạch khác của Đà Nẵng cũng đang được tổ chức lại luồng xe để phục vụ thi công.",
+        "title": "Đà Nẵng thống nhất lộ trình phân luồng xe trên Quốc lộ 14D"
+      },
+      {
+        "href": "#bai-nut-giao-tri-binh-dung-quat",
+        "text": "Một nút giao quan trọng khác trên trục giao thông miền Trung vừa sẵn sàng thông xe.",
+        "title": "Nút giao Trì Bình - Dung Quất sẵn sàng thông xe sau 8 năm dang dở"
+      }
+    ],
+    "slug": "bai-nut-giao-tay-cau-rong",
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Da-Nang-diem-mat-loat-cau-se-khoi-cong-trong-thang-8-nut-giao-phia-Tay-cau-Rong-d27378.html"
+      }
+    ],
+    "title": "Đà Nẵng khẩn trương chuẩn bị dự án nút giao phía Tây cầu Rồng",
+    "topic": "giao-thong-ha-tang"
+  },
+  {
+    "body": [
+      "Xã Nông Sơn, thành phố Đà Nẵng bố trí 800 triệu đồng thực hiện chương trình Mỗi xã một sản phẩm (OCOP) cuối năm 2026, với trọng tâm nâng chất lượng sản phẩm, mở rộng hoạt động xúc tiến thương mại và xây dựng các điểm giới thiệu, tiêu thụ hàng hóa đặc trưng của địa phương.",
+      "Trong đó, 200 triệu đồng được dành để hỗ trợ hoàn thiện hồ sơ, phát triển 2 sản phẩm OCOP mới và gia hạn 2 sản phẩm đã được công nhận. Địa phương cũng dự kiến chi hơn 256 triệu đồng tổ chức không gian trưng bày, giới thiệu sản phẩm công nghiệp nông thôn, OCOP, sản phẩm khởi nghiệp, làng nghề và hàng thủ công mỹ nghệ trong khuôn khổ Lễ hội Văn hóa - Du lịch Đại Bình năm 2026.",
+      "Một nội dung đáng chú ý là việc đầu tư hơn 343,6 triệu đồng xây dựng 2 điểm bán và giới thiệu sản phẩm OCOP trên địa bàn. Các điểm này được kỳ vọng trở thành nơi quảng bá đặc sản, đồng thời tạo thêm đầu mối kết nối giữa các chủ thể sản xuất với người tiêu dùng và thị trường.",
+      "Bên cạnh nguồn lực đầu tư trực tiếp, xã Nông Sơn sẽ tiếp tục rà soát các sản phẩm có tiềm năng, gắn với vùng nguyên liệu và nhu cầu thị trường. Các chủ thể OCOP được hướng dẫn nâng cấp mẫu mã, bao bì, xây dựng câu chuyện sản phẩm, hoàn thiện truy xuất nguồn gốc và đẩy mạnh bán hàng trực tuyến, thương mại điện tử."
+    ],
+    "caption": "Các sản phẩm OCOP và đặc sản địa phương được giới thiệu, kết nối với người tiêu dùng tại các hoạt động xúc tiến thương mại ở Nông Sơn. (Ảnh: Cổng TTĐT thành phố Đà Nẵng)",
+    "category": "Nông nghiệp - Môi trường",
+    "date": "2026-09-08",
+    "dateDisplay": "08/09/2026",
+    "excerpt": "Xã Nông Sơn bố trí 800 triệu đồng thực hiện chương trình OCOP cuối năm 2026, tập trung nâng chất lượng sản phẩm, mở rộng xúc tiến thương mại và xây dựng các điểm giới thiệu, tiêu thụ đặc sản địa phương.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "nong-son-ocop-800-trieu",
+    "image": "images/nong-son-ocop-800-trieu.webp",
+    "place": "Nông Sơn",
+    "region": "mien-nui",
+    "regionLabel": "Qua miền núi",
+    "related": [
+      {
+        "href": "#bai-ket-noi-giao-thuong-ocop",
+        "text": "Đọc thêm về cách Đà Nẵng mở rộng đầu ra cho nông sản và sản phẩm OCOP.",
+        "title": "Đà Nẵng kết nối giao thương, mở rộng đầu ra cho nông sản và sản phẩm OCOP"
+      },
+      {
+        "href": "#bai-sinh-ke-vung-cao",
+        "text": "Đọc thêm về hướng sinh kế mới từ lợi thế vùng cao của Đà Nẵng.",
+        "title": "Đà Nẵng mở hướng sinh kế mới từ lợi thế vùng cao"
+      },
+      {
+        "href": "#bai-phuoc-nang-lam-giau",
+        "text": "Đọc thêm về người dân Phước Năng đổi tư duy làm giàu từ nông sản địa phương.",
+        "title": "Đà Nẵng: Người dân Phước Năng đổi tư duy, mở hướng làm giàu"
+      }
+    ],
+    "slug": "bai-nong-son-ocop-800-trieu",
+    "sources": [
+      {
+        "name": "Nông nghiệp Hữu cơ VN",
+        "url": "https://nongnghiephuuco.vn/da-nang-xa-nong-son-dau-tu-800-trieu-dong-phat-trien-san-pham-ocop-17005.html"
+      }
+    ],
+    "title": "Đà Nẵng: Xã Nông Sơn đầu tư 800 triệu đồng phát triển sản phẩm OCOP",
+    "topic": "nong-nghiep-moi-truong"
+  },
+  {
+    "body": [
+      "Từ những chân ruộng kém hiệu quả, vùng đất trũng thường ngập nước và ao hồ bỏ trống, nông dân xã Thăng Bình đang tìm cách khai thác lợi thế sẵn có để tạo thêm nguồn thu. Tùy từng khu vực, người dân trồng dưa gang trên đất lúa, phát triển sen ở vùng trũng hoặc tận dụng ao hồ nuôi ốc bươu đen.",
+      "Tại thôn Quý Hương, hơn 40 hộ trồng dưa gang trên tổng diện tích hơn 100 sào, mỗi sào cho doanh thu hơn 10 triệu đồng một vụ. Tại thôn Quý Phước, mô hình nuôi ốc bươu đen trên 3.000 m² mặt nước cho thu hoạch thường xuyên với giá khoảng 80.000 đồng/kg. Nhóm hộ ở thôn Tất Viên cải tạo 4 ha đất trũng thành hồ sen, thu khoảng 3 tạ hạt sen vụ đầu tiên.",
+      "Theo Hội Nông dân xã, việc chọn đúng cây trồng, vật nuôi theo điều kiện từng vùng là yếu tố quan trọng để nâng cao hiệu quả kinh tế. Những mô hình hiệu quả đang được nhân rộng, mở ra hướng phát triển nông nghiệp đa dạng hơn cho khu vực phía nam thành phố."
+    ],
+    "caption": "Dưa gang trở thành cây trồng mang lại hiệu quả kinh tế cho nhiều hộ dân ở thôn Quý Hương. (Ảnh: Cổng TTĐT xã Thăng Bình)",
+    "category": "Nông nghiệp - Môi trường",
+    "date": "2026-09-07",
+    "dateDisplay": "07/09/2026",
+    "excerpt": "Từ ruộng dưa gang ở Quý Hương, ao nuôi ốc ở Quý Phước đến những hồ sen ở Tất Viên, nông dân Thăng Bình đang biến đất khó, đất trũng thành nguồn thu mới.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "thang-binh-dat-kho-lam-giau",
+    "image": "images/thang-binh-dat-kho-lam-giau.webp",
+    "place": "Thăng Bình",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "related": [
+      {
+        "href": "#bai-sinh-ke-vung-cao",
+        "text": "Những mô hình sinh kế mới cũng đang mở ra ở vùng cao Đà Nẵng.",
+        "title": "Đà Nẵng mở hướng sinh kế mới từ lợi thế vùng cao"
+      },
+      {
+        "href": "#bai-phuoc-nang-lam-giau",
+        "text": "Đổi tư duy sản xuất, người dân Phước Năng cũng tìm được hướng làm giàu mới.",
+        "title": "Đà Nẵng: Người dân Phước Năng đổi tư duy, mở hướng làm giàu"
+      },
+      {
+        "href": "#bai-doi-keo-trong-oi",
+        "text": "Chuyển đổi cây trồng giúp vùng đồi keo thay đổi diện mạo và tăng thu nhập.",
+        "title": "Vùng đồi keo “lột xác” nhờ chuyển hướng trồng ổi"
+      }
+    ],
+    "slug": "bai-thang-binh-dat-kho-lam-giau",
+    "sources": [
+      {
+        "name": "Nông nghiệp Hữu cơ VN",
+        "url": "https://nongnghiephuuco.vn/da-nang-dat-kho-hoa-co-hoi-nong-dan-thang-binh-tim-huong-lam-giau-moi-16977.html"
+      }
+    ],
+    "title": "Đà Nẵng: Đất khó hóa cơ hội, nông dân Thăng Bình tìm hướng làm giàu mới",
+    "topic": "nong-nghiep-moi-truong"
+  },
+  {
+    "body": [
+      "Sáng 5/9, hòa cùng không khí tựu trường của học sinh cả nước, thầy và trò tại 4 trường tiểu học trên địa bàn Đặc khu Trường Sa, tỉnh Khánh Hòa tổ chức lễ khai giảng năm học 2026 - 2027 trong không khí trang nghiêm, ấm áp và đầy phấn khởi. Từ sáng sớm, không khí tại các đảo Song Tử Tây, Sinh Tồn, Trường Sa và Đá Tây đã rộn ràng hơn thường ngày khi các điểm trường được cán bộ, chiến sĩ, giáo viên, phụ huynh cùng học sinh vệ sinh, chỉnh trang để chào đón năm học mới.",
+      "Lễ khai giảng tại các điểm trường được tổ chức với quy mô phù hợp, bảo đảm trang nghiêm nhưng vẫn gần gũi, vui tươi. Sau nghi thức chào cờ, hát Quốc ca và nghe thư chúc mừng năm học mới, các nhà trường triển khai những nhiệm vụ trọng tâm của năm học 2026 - 2027. Giữa không gian mênh mông của biển đảo, tiếng trống khai trường vang lên đánh dấu thời khắc bắt đầu một hành trình mới của thầy và trò nơi tuyến đầu Tổ quốc.",
+      "Không khí ngày khai giảng cũng lan tỏa tại đảo Đá Tây và đảo Trường Sa, nơi cán bộ, chiến sĩ cùng giáo viên và phụ huynh chung tay dọn dẹp, chỉnh trang trường lớp, tổ chức giao lưu, văn nghệ và tặng quà cho học sinh. Các tiết mục do cán bộ, chiến sĩ, giáo viên và học sinh cùng biểu diễn mang đến không khí vui tươi cho ngày đầu năm học giữa tiếng sóng biển.",
+      "Điều kiện xa đất liền cùng thời tiết khắc nghiệt khiến công tác giảng dạy tại các đảo có những đặc thù riêng, song các thầy cô vẫn chủ động chuẩn bị giáo án, đồ dùng dạy học và đổi mới phương pháp để phù hợp với học sinh. Năm học 2026 - 2027, các trường tiểu học trên địa bàn Đặc khu Trường Sa tiếp tục tập trung nâng cao chất lượng dạy và học, chú trọng giáo dục đạo đức, kỹ năng sống, truyền thống yêu nước và tình yêu biển, đảo cho học sinh."
+    ],
+    "caption": "Cán bộ, chiến sĩ, giáo viên, học sinh cùng nhân dân và các lực lượng trên đảo chung vui, chào đón năm học mới 2026 - 2027.",
+    "category": "Văn hóa - Đời sống",
+    "date": "2026-09-07",
+    "dateDisplay": "07/09/2026",
+    "excerpt": "Sáng 5/9, hòa cùng không khí tựu trường của học sinh cả nước, thầy và trò tại 4 trường tiểu học trên địa bàn Đặc khu Trường Sa, tỉnh Khánh Hòa tổ chức lễ khai giảng năm học 2026 - 2027 trong không khí trang nghiêm, ấm áp và đầy phấn khởi.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "khai-truong-truong-sa",
+    "image": "images/khai-truong-truong-sa.webp",
+    "place": "Trường Sa",
+    "region": "mien-bien",
+    "regionLabel": "Ra phía biển",
+    "related": [
+      {
+        "href": "#bai-ly-son",
+        "text": "Đọc thêm về chả cá Lý Sơn, từ sản vật biển đến nguồn sinh kế mới.",
+        "title": "Chả cá Lý Sơn, chuyện từ mẻ cá tươi"
+      },
+      {
+        "href": "#bai-hoi-an-den-long",
+        "text": "Đọc thêm về Lễ hội Đèn lồng Hội An với 12 thành phố quốc tế cùng hội tụ.",
+        "title": "Hội An thắp đèn bên sông Hoài"
+      },
+      {
+        "href": "#bai-que-phuoc",
+        "text": "Đọc thêm về đàn voi 9 cá thể được phát hiện giữa đại ngàn Quế Phước.",
+        "title": "Dấu chân của đàn voi Quế Phước"
+      }
+    ],
+    "slug": "bai-khai-truong-truong-sa",
+    "sources": [
+      {
+        "name": "Nông nghiệp Hữu cơ VN",
+        "url": "https://nongnghiephuuco.vn/tieng-trong-khai-truong-giua-trung-khoi-truong-sa-16957.html"
+      }
+    ],
+    "title": "Tiếng trống khai trường giữa trùng khơi Trường Sa",
+    "topic": "van-hoa-doi-song"
+  },
+  {
+    "body": [
+      "Dự án mở rộng tuyến cao tốc Bắc – Nam phía Đông đoạn Cam Lộ – La Sơn đang được triển khai nhằm nâng cấp tuyến đường hiện hữu từ 2 làn xe lên quy mô 4 làn xe hoàn chỉnh. Đến ngày 28/8, tổng sản lượng thực hiện của dự án đạt hơn 45% giá trị các hợp đồng, chậm khoảng 10% so với kế hoạch đề ra.",
+      "Quá trình thi công gặp không ít khó khăn do địa chất phức tạp, phải xử lý nền đất yếu; công tác giải phóng và bàn giao mặt bằng tại một số khu vực chưa hoàn tất; giá vật liệu xây dựng chưa giảm tương ứng với biến động của giá nhiên liệu. Mưa dông thường xuyên vào buổi chiều khiến nhiều mũi thi công ngoài hiện trường phải tạm dừng. Một số nhà thầu chưa huy động đầy đủ nhân lực, máy móc, thiết bị và nguồn tài chính.",
+      "Bộ Xây dựng yêu cầu Ban Quản lý dự án đường Hồ Chí Minh khẩn trương có giải pháp đưa dự án trở lại tiến độ, bảo đảm chất lượng công trình và kế hoạch giải ngân vốn đầu tư công. Các nhà thầu không thực hiện đúng cam kết sẽ bị xử lý theo quy định của hợp đồng; trường hợp tiến độ không cải thiện sau khi đã nhắc nhở và cảnh báo, chủ đầu tư có thể xem xét cắt giảm hoặc điều chuyển khối lượng cho các đơn vị có năng lực tốt hơn.",
+      "Để kiểm soát tiến độ, chủ đầu tư đã giao mốc hoàn thành cụ thể cho hàng loạt nhà thầu: nhiều hạng mục móng, mặt đường phải xong trước 30/10–30/11/2026, hệ thống an toàn giao thông hoàn tất trước 5–13/12/2026, cầu số 4 và cầu vượt TL12B hoàn thành trước 19/12/2026. Dự án có tổng chiều dài gần 99 km, trong đó đoạn qua thành phố Huế dài gần 63 km, phần còn lại hơn 36 km thuộc tỉnh Quảng Trị, tổng mức đầu tư gần 6.500 tỷ đồng."
+    ],
+    "caption": "Dự án mở rộng cao tốc Cam Lộ - La Sơn dài gần 99km đang được các nhà thầu tăng tốc thi công để bảo đảm tiến độ đề ra.",
+    "category": "Giao thông - Hạ tầng",
+    "date": "2026-09-05",
+    "dateDisplay": "05/09/2026",
+    "excerpt": "Dự án mở rộng cao tốc Cam Lộ – La Sơn mới đạt hơn 45% khối lượng, chậm khoảng 10% so với kế hoạch; chủ đầu tư ấn định loạt mốc hoàn thành trong những tháng cuối năm 2026.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "cao-toc-cam-lo-la-son-tien-do",
+    "image": "images/cao-toc-cam-lo-la-son-tien-do.webp",
+    "place": "Huế",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "related": [
+      {
+        "href": "#bai-quoc-lo-14d",
+        "text": "Một tuyến huyết mạch khác của miền Trung cũng đang được tổ chức lại luồng xe để phục vụ thi công.",
+        "title": "Đà Nẵng thống nhất lộ trình phân luồng xe trên Quốc lộ 14D"
+      },
+      {
+        "href": "#bai-nut-tuong-chan-24c",
+        "text": "Địa chất phức tạp và sạt lở cũng đang đe dọa an toàn trên Quốc lộ 24C ở Quảng Ngãi.",
+        "title": "Quảng Ngãi: Nguy cơ mất an toàn giao thông do nứt tường chắn, sạt lở Quốc lộ 24C"
+      },
+      {
+        "href": "#bai-duong-vung-cao",
+        "text": "Hư hỏng trên các tuyến đường miền núi sau mùa mưa và cách địa phương ưu tiên sửa chữa.",
+        "title": "Đường lên vùng cao sau mùa mưa"
+      }
+    ],
+    "slug": "bai-cao-toc-cam-lo-la-son-tien-do",
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Cao-toc-Cam-Lo---La-Son-cham-tien-do-phan-luong-giao-thong-d26354.html"
+      }
+    ],
+    "title": "Cao tốc Cam Lộ - La Sơn ấn định loạt mốc tiến độ cuối năm",
+    "topic": "giao-thong-ha-tang"
+  },
+  {
+    "id": "cao-toc-la-son-hoa-lien",
+    "slug": "bai-cao-toc-la-son-hoa-lien",
+    "title": "Cao tốc xuyên rừng Huế - Đà Nẵng hoàn tất mở rộng trước ngày 2/9",
+    "category": "Giao thông - Hạ tầng",
+    "topic": "giao-thong-ha-tang",
+    "region": "mien-nui",
+    "regionLabel": "Qua miền núi",
+    "place": "Huế – Đà Nẵng",
+    "date": "2026-08-29",
+    "dateDisplay": "29/08/2026",
+    "excerpt": "Sau hơn một năm thi công, cao tốc La Sơn - Hòa Liên đã cơ bản hoàn thành các hạng mục chính, sẵn sàng khai thác với quy mô 4 làn xe từ dịp Quốc khánh 2/9.",
+    "image": "images/cao-toc-la-son-hoa-lien.webp",
+    "caption": "Cao tốc La Sơn - Hòa Liên đi qua Vườn quốc gia Bạch Mã, kết nối TP Huế và TP Đà Nẵng. (Ảnh: HG)",
+    "featured": false,
+    "body": [
+      "Dự án mở rộng cao tốc La Sơn - Hòa Liên dài khoảng 66 km, tổng mức đầu tư hơn 3.200 tỷ đồng, nâng tuyến đường từ 2 làn lên 4 làn xe hoàn chỉnh. Tuyến có điểm đầu nối cao tốc Cam Lộ - La Sơn tại xã Hưng Lộc, TP Huế và điểm cuối nối cao tốc Hòa Liên - Túy Loan tại phường Liên Chiểu, TP Đà Nẵng; phần lớn tuyến đi qua địa hình đồi núi, trong đó có khu vực Vườn quốc gia Bạch Mã.",
+      "Ghi nhận ngày 27/8, công tác thi công đang bước vào giai đoạn hoàn thiện cuối cùng: mặt đường mở rộng đã được thảm bê tông nhựa, nhiều đoạn hoàn thành sơn kẻ đường, dải phân cách giữa, lưới chống chói và hệ thống hộ lan. Khoảng 50 cầu trên tuyến được xây dựng đơn nguyên mới hoặc mở rộng để đáp ứng yêu cầu khai thác 4 làn xe. Theo Ban Quản lý dự án đường Hồ Chí Minh, đến ngày 21/8 dự án đạt khoảng 98% khối lượng, dự kiến đến 31/8 sẽ hoàn thành toàn bộ các hạng mục phục vụ đưa tuyến vào khai thác.",
+      "Bên cạnh tuyến chính, các đơn vị vẫn đang xử lý hơn 20 vị trí sạt trượt do mưa bão cuối năm 2025, trong đó điểm lớn tại Km50+700 phải thi công cầu cạn giữa địa hình đồi núi hiểm trở. Một số hạng mục bổ sung như trạm dừng nghỉ tại Km54 dự kiến hoàn thiện vào tháng 12/2026; trong giai đoạn này tốc độ khai thác giới hạn 60 km/h, xe tải trên 6 trục và xe khách trên 9 chỗ chưa được phép lưu thông.",
+      "Việc đưa cao tốc vào khai thác 4 làn xe được kỳ vọng cải thiện đáng kể năng lực lưu thông giữa Huế và Đà Nẵng, góp phần hoàn thiện mạng lưới cao tốc Bắc - Nam phía Đông, nâng cao an toàn giao thông và tạo điều kiện phát triển kinh tế - xã hội, du lịch của khu vực."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [
+      {
+        "title": "Đà Nẵng thống nhất lộ trình phân luồng xe trên Quốc lộ 14D",
+        "href": "#bai-quoc-lo-14d",
+        "text": "Đọc thêm về tuyến Quốc lộ 14D nối vùng cao phía Tây Đà Nẵng với cửa khẩu Nam Giang."
+      },
+      {
+        "title": "Nút giao Trì Bình - Dung Quất sẵn sàng thông xe sau 8 năm dang dở",
+        "href": "#bai-nut-giao-tri-binh-dung-quat",
+        "text": "Một nút giao khác trên trục cao tốc Đà Nẵng - Quảng Ngãi cũng vừa sẵn sàng thông xe."
+      },
+      {
+        "title": "Đà Nẵng cấm xe tải nặng trên Quốc lộ 14D từ ngày 10/10",
+        "href": "#bai-cam-xe-tai-14d",
+        "text": "Phương án phân luồng xe tải nặng trên Quốc lộ 14D trong thời gian tuyến đường được cải tạo, nâng cấp."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Da-Nang-mo-rong-cau-Vinh-Cuu-d26312.html"
+      }
+    ]
+  },
+  {
+    "body": [
+      "Những ngày cuối tháng 8/2026, các bãi biển của Đà Nẵng trở nên sôi động với hàng loạt cuộc tranh tài thể thao nước quy mô lớn. Điểm nhấn lớn nhất là Giải Đua thuyền Sailing vô địch trẻ quốc gia, Giải Ván chèo đứng vô địch trẻ quốc gia, Giải Ván chèo đứng vô địch các Câu lạc bộ và Giải Đua thuyền Rowing biển vô địch quốc gia năm 2026, do Liên đoàn Đua thuyền Việt Nam phối hợp với Sở Văn hóa, Thể thao và Du lịch TP. Đà Nẵng tổ chức.",
+      "Trong các ngày từ 27/8 đến 30/8, không khí thi đấu sôi nổi đã bao trùm khắp các bãi biển nổi tiếng của Đà Nẵng, từ bãi biển Thanh Khê dọc đường Nguyễn Tất Thành đến bãi biển Thọ Quang trên tuyến đường Hoàng Sa. Sự kiện hội tụ hơn 230 vận động viên đến từ các đoàn mạnh trên cả nước, tranh tài ở 12 nội dung thuyền Sailing, 24 nội dung Ván chèo đứng và 15 nội dung Rowing biển ở các lứa tuổi U19, U23 lẫn hệ vô địch.",
+      "Bên cạnh việc vươn tầm với các giải đấu quốc gia, công tác phát triển thể thao quần chúng cũng được chú trọng. Ngay trước thềm các giải đua thuyền biển, từ ngày 27/8 đến 29/8, Giải Bơi Đại hội Thể dục Thể thao thành phố Đà Nẵng lần thứ X năm 2026 diễn ra tại Câu lạc bộ Bơi Lặn thành phố, quy tụ 192 vận động viên đến từ 19 xã, phường, cạnh tranh ở 13 nội dung thi đấu cá nhân và tiếp sức.",
+      "Việc đưa các môn thể thao biển mới mẻ, mang tính hội nhập cao như Sailing hay Rowing biển về địa phương không chỉ giúp đánh giá, kiểm tra năng lực các vận động viên trẻ cho đội tuyển quốc gia mà còn cho thấy tư duy bứt phá của ngành thể thao Đà Nẵng: kết hợp hài hòa giữa thể thao thành tích cao với kinh tế du lịch biển, dùng thể thao làm “đòn bẩy” kích cầu du lịch và định hình thương hiệu đô thị."
+    ],
+    "caption": "Đà Nẵng nỗ lực đăng cai các môn thể thao biển mang tầm vóc quốc tế. (Ảnh: Quốc Phi).",
+    "category": "Văn hóa - Đời sống",
+    "date": "2026-08-29",
+    "dateDisplay": "29/08/2026",
+    "excerpt": "Không dừng lại ở vị thế của một đô thị du lịch quen thuộc, Đà Nẵng đang cho thấy bước chuyển mình mạnh mẽ trong việc định hình phong trào thể thao toàn diện, từ các môn thi đấu trong nhà truyền thống đến những bộ môn thể thao biển mang tầm vóc quốc tế.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "the-thao-bien-da-nang",
+    "image": "images/the-thao-bien-da-nang.webp",
+    "place": "Đà Nẵng",
+    "region": "mien-bien",
+    "regionLabel": "Ra phía biển",
+    "related": [
+      {
+        "href": "#bai-ly-son",
+        "text": "Đọc thêm về chả cá Lý Sơn, từ sản vật biển đến nguồn sinh kế mới.",
+        "title": "Chả cá Lý Sơn, chuyện từ mẻ cá tươi"
+      },
+      {
+        "href": "#bai-hoi-an-den-long",
+        "text": "Đọc thêm về Lễ hội Đèn lồng Hội An với 12 thành phố quốc tế cùng hội tụ.",
+        "title": "Hội An thắp đèn bên sông Hoài"
+      },
+      {
+        "href": "#bai-que-phuoc",
+        "text": "Đọc thêm về đàn voi 9 cá thể được phát hiện giữa đại ngàn Quế Phước.",
+        "title": "Dấu chân của đàn voi Quế Phước"
+      }
+    ],
+    "slug": "bai-the-thao-bien-da-nang",
+    "sources": [
+      {
+        "name": "Nông nghiệp Hữu cơ VN",
+        "url": "https://nongnghiephuuco.vn/nang-tam-the-thao-bien-da-nang-khang-dinh-dang-cap-do-thi-nang-dong-16855.html"
+      }
+    ],
+    "title": "Nâng tầm thể thao biển: Đà Nẵng khẳng định đẳng cấp đô thị năng động",
+    "topic": "van-hoa-doi-song"
+  },
+  {
+    "body": [
+      "Tại hội nghị xúc tiến đầu tư, Phó Chủ tịch UBND TP. Đà Nẵng Trần Nam Hưng cho rằng thành phố đang có không gian phát triển mới để đưa nông nghiệp, nông thôn trở thành khu vực kinh tế đa giá trị. Nông nghiệp không chỉ cung cấp nguyên liệu và bảo đảm an sinh mà cần gắn với chế biến sâu, thương mại, logistics, du lịch sinh thái và văn hóa bản địa. Sau sắp xếp đơn vị hành chính, Đà Nẵng rộng gần 11.860 km² với hơn 3 triệu dân, không gian sản xuất trải dài từ biển, đồng bằng đến trung du và miền núi.",
+      "Theo Danh mục thu hút đầu tư giai đoạn 2026–2030, thành phố có 16 dự án nông nghiệp, nông thôn thuộc 5 nhóm: trồng trọt, dược liệu, chăn nuôi, thủy sản và du lịch nông nghiệp. Ngoài ra, các cơ quan, đơn vị và địa phương đã đề xuất thêm 128 dự án, cơ hội đầu tư trong các lĩnh vực chăn nuôi, trồng trọt, lâm nghiệp – dược liệu, thủy sản, chế biến nông lâm sản, du lịch nông nghiệp – làng nghề, công nghệ cao, hữu cơ, sinh thái và kinh tế tuần hoàn.",
+      "Một hướng được ưu tiên là nông nghiệp công nghệ cao gắn với chế biến sâu và chuỗi giá trị. Các loại dược liệu bản địa như Sâm Ngọc Linh, quế Trà My, sa nhân tím, giảo cổ lam được đánh giá có thể tạo ra sản phẩm giá trị cao nếu chuyển từ bán nguyên liệu thô sang chuỗi khép kín, từ bảo tồn nguồn gen, chọn tạo giống đến chiết xuất, chế biến dược phẩm, thực phẩm bảo vệ sức khỏe và mỹ phẩm. Doanh nghiệp cũng đề nghị thành phố hỗ trợ quy hoạch vùng sản xuất, quỹ đất, hạ tầng và liên kết với nông dân, hợp tác xã.",
+      "Lãnh đạo thành phố cho biết Đà Nẵng ưu tiên các dự án ứng dụng công nghệ cao, chế biến sâu, kinh tế tuần hoàn, chuyển đổi số và logistics nông nghiệp, đồng thời cam kết đồng hành với doanh nghiệp từ khảo sát, thủ tục đến triển khai. Trong khuôn khổ hội nghị, nhiều biên bản ghi nhớ hợp tác đã được ký kết giữa doanh nghiệp, hiệp hội du lịch với các địa phương, mở ra cơ hội đưa cam kết thành dự án cụ thể, tạo việc làm và nâng thu nhập cho người dân nông thôn."
+    ],
+    "caption": "Đại diện các đơn vị, doanh nghiệp ký kết biên bản ghi nhớ hợp tác mở ra cơ hội đầu tư, liên kết phát triển nông nghiệp, nông thôn trên địa bàn TP. Đà Nẵng.",
+    "category": "Khoa học công nghệ",
+    "date": "2026-08-27",
+    "dateDisplay": "27/08/2026",
+    "excerpt": "Đà Nẵng giới thiệu danh mục 16 dự án nông nghiệp, nông thôn giai đoạn 2026–2030 và 128 cơ hội đầu tư, ưu tiên các dự án công nghệ cao, chế biến sâu và kinh tế tuần hoàn.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "da-nang-dau-tu-nong-nghiep-cong-nghe-cao",
+    "image": "images/da-nang-dau-tu-nong-nghiep-cong-nghe-cao.webp",
+    "place": "Đà Nẵng",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "related": [
+      {
+        "href": "#bai-nong-nghiep-tuan-hoan",
+        "text": "Đọc thêm về hướng phát triển nông nghiệp tuần hoàn gắn nghiên cứu với thị trường ở Đà Nẵng.",
+        "title": "Nông nghiệp tuần hoàn: Kết nối nghiên cứu với thị trường"
+      },
+      {
+        "href": "#bai-ket-noi-giao-thuong-ocop",
+        "text": "Đọc thêm về cách Đà Nẵng mở rộng đầu ra cho nông sản và sản phẩm OCOP.",
+        "title": "Đà Nẵng kết nối giao thương, mở rộng đầu ra cho nông sản và sản phẩm OCOP"
+      },
+      {
+        "href": "#bai-duoc-lieu-vung-cao",
+        "text": "Đọc thêm về hành trình đưa dược liệu vùng cao ra thị trường.",
+        "title": "Dược liệu vùng cao Đà Nẵng: Tìm đường ra thị trường, mở sinh kế cho người dân"
+      }
+    ],
+    "slug": "bai-da-nang-dau-tu-nong-nghiep-cong-nghe-cao",
+    "sources": [
+      {
+        "name": "Nông nghiệp Hữu cơ VN",
+        "url": "https://nongnghiephuuco.vn/da-nang-mo-rong-cua-don-dau-tu-vao-nong-nghiep-cong-nghe-cao-16767.html"
+      }
+    ],
+    "title": "Đà Nẵng mở rộng cửa đón đầu tư vào nông nghiệp công nghệ cao",
+    "topic": "khoa-hoc-cong-nghe"
+  },
+  {
+    "body": [
+      "Đà Nẵng hiện có 477 sản phẩm OCOP còn hiệu lực, trong đó có 4 sản phẩm đạt 5 sao, 80 sản phẩm 4 sao và 393 sản phẩm 3 sao. Nhóm thực phẩm chiếm tỷ trọng lớn nhất, khoảng 71,7%, tiếp đến là thủ công mỹ nghệ với 13,63%, cùng các nhóm dược liệu, dịch vụ và sản phẩm khác. Thành phố đã hình thành 28 điểm giới thiệu và bán sản phẩm OCOP, trong đó một số điểm bước đầu thu hút khách như các điểm trưng bày “Tinh hoa Đà Nẵng”, Trung tâm OCOP Hội An, Xanh Xanh Shop Market hay Hợp tác xã Nông nghiệp xanh Trường Xuân.",
+      "Tuy nhiên, theo đánh giá tại hội thảo, việc tiêu thụ sản phẩm OCOP thông qua du lịch vẫn chưa tương xứng với tiềm năng. Các điểm bán còn hoạt động tương đối riêng lẻ, trong khi mối liên kết giữa chủ thể OCOP với khách sạn, doanh nghiệp lữ hành, khu, điểm du lịch, sân bay và hệ thống phân phối chưa hình thành một mạng lưới ổn định. Phát biểu tại hội thảo, Phó Chủ tịch UBND TP. Đà Nẵng Trần Nam Hưng cho rằng kết nối OCOP với du lịch không đơn thuần là mở thêm nơi trưng bày hay bán hàng, mà là tạo được sự gặp nhau giữa nhu cầu của thị trường du lịch và năng lực cung ứng của các chủ thể.",
+      "Để tham gia sâu vào hệ thống khách sạn, khu nghỉ dưỡng và các kênh phân phối hiện đại, sản phẩm cần đáp ứng đồng thời nhiều yêu cầu, từ chất lượng, an toàn, nguồn gốc đến mẫu mã, bao bì, kích thước, trọng lượng, giá bán và câu chuyện sản phẩm. Thực tế, không ít chủ thể vẫn gặp khó trong việc bảo đảm sản lượng khi tiếp cận đơn hàng lớn. Chuyển đổi số cũng được xem là một mắt xích quan trọng: thông qua mã QR, truy xuất nguồn gốc và thương mại điện tử, du khách có thể tìm hiểu câu chuyện sản phẩm và đặt mua ngay tại điểm đến hoặc sau khi trở về nhà.",
+      "Theo định hướng được đưa ra, Đà Nẵng cần chuyển từ tư duy “đưa sản phẩm đi xúc tiến” sang “đưa sản phẩm vào hành trình của du khách”; từ kết nối đơn lẻ sang hình thành chuỗi cung ứng; từ quảng bá sang tiêu thụ. Hội thảo được xem là điểm khởi đầu cho những mối liên kết thực chất, với khoảng 10 gian hàng của 20 chủ thể OCOP được bố trí để doanh nghiệp du lịch trực tiếp tìm hiểu chất lượng, mẫu mã, giá bán và khả năng cung ứng của từng sản phẩm."
+    ],
+    "caption": "Toàn cảnh hội thảo kết nối sản phẩm OCOP với chuỗi cung ứng du lịch Đà Nẵng.",
+    "category": "Nông nghiệp - Môi trường",
+    "date": "2026-08-27",
+    "dateDisplay": "27/08/2026",
+    "excerpt": "Tại hội thảo kết nối sản phẩm OCOP với chuỗi cung ứng du lịch, Đà Nẵng đặt mục tiêu đưa sản phẩm đặc trưng vào tour, khách sạn và khu nghỉ dưỡng thay vì chỉ trưng bày, bán lẻ riêng lẻ.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "ocop-vao-hanh-trinh-du-khach",
+    "image": "images/ocop-vao-hanh-trinh-du-khach.webp",
+    "place": "Đà Nẵng",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "related": [
+      {
+        "href": "#bai-ket-noi-giao-thuong-ocop",
+        "text": "Đọc thêm về cách Đà Nẵng mở rộng đầu ra cho nông sản và sản phẩm OCOP.",
+        "title": "Đà Nẵng kết nối giao thương, mở rộng đầu ra cho nông sản và sản phẩm OCOP"
+      },
+      {
+        "href": "#bai-nong-nghiep-tuan-hoan",
+        "text": "Đọc thêm về hướng phát triển nông nghiệp tuần hoàn gắn nghiên cứu với thị trường ở Đà Nẵng.",
+        "title": "Nông nghiệp tuần hoàn: Kết nối nghiên cứu với thị trường"
+      },
+      {
+        "href": "#bai-so-hoa-kinh-te-vuon",
+        "text": "Đọc thêm về số hóa kinh tế vườn và chuyển đổi số trong nông nghiệp Đà Nẵng.",
+        "title": "Số hóa kinh tế vườn mở dư địa tăng trưởng mới cho Đà Nẵng"
+      }
+    ],
+    "slug": "bai-ocop-vao-hanh-trinh-du-khach",
+    "sources": [
+      {
+        "name": "Nông nghiệp Hữu cơ VN",
+        "url": "https://nongnghiephuuco.vn/da-nang-tim-cach-dua-san-pham-ocop-vao-hanh-trinh-cua-du-khach-16768.html"
+      }
+    ],
+    "title": "Đà Nẵng tìm cách đưa sản phẩm OCOP vào hành trình của du khách",
+    "topic": "nong-nghiep-moi-truong"
+  },
+  {
+    "body": [
+      "Theo kế hoạch triển khai Chương trình OCOP giai đoạn 2026 - 2030, định hướng đến năm 2035 vừa được UBND tỉnh Quảng Ngãi ban hành, chương trình được xác định là một trong những giải pháp quan trọng để khai thác tiềm năng khu vực nông thôn, nâng cao thu nhập cho người dân và thúc đẩy phát triển kinh tế theo hướng bền vững.",
+      "Trong giai đoạn 2026 - 2030, Quảng Ngãi phấn đấu duy trì các sản phẩm đã được công nhận từ 3 sao trở lên, đồng thời nâng hạng khoảng 50% sản phẩm đạt 4 sao trở lên. Tỉnh đặt mục tiêu công nhận thêm ít nhất 300 sản phẩm OCOP mới từ 3 sao trở lên, trong đó có ít nhất 7 sản phẩm tiềm năng đạt chuẩn 5 sao quốc gia và 50 sản phẩm đạt 4 sao. Đến năm 2035, mục tiêu tiếp tục được nâng lên với ít nhất 400 sản phẩm OCOP mới.",
+      "Một điểm nhấn trong định hướng OCOP của Quảng Ngãi giai đoạn mới là tăng cường liên kết giữa sản phẩm đặc trưng với du lịch nông thôn, du lịch cộng đồng và bảo tồn làng nghề. Các chủ thể được định hướng khai thác giá trị văn hóa, lịch sử, phong tục và tri thức bản địa để xây dựng câu chuyện cho từng sản phẩm, qua đó sản phẩm OCOP trở thành một phần của trải nghiệm du lịch.",
+      "Bên cạnh du lịch, chuyển đổi số được Quảng Ngãi xác định là giải pháp quan trọng để nâng cao năng lực cạnh tranh của sản phẩm OCOP. Tỉnh định hướng số hóa hồ sơ sản phẩm, xây dựng cơ sở dữ liệu OCOP, tăng cường truy xuất nguồn gốc bằng mã QR, ứng dụng công nghệ trong quản lý sản xuất và đẩy mạnh quảng bá trên môi trường số, đưa sản phẩm lên sàn thương mại điện tử, khai thác mạng xã hội và livestream bán hàng."
+    ],
+    "caption": "Sản phẩm OCOP của Quảng Ngãi được trưng bày, giới thiệu, góp phần quảng bá đặc sản địa phương và nâng cao giá trị sản phẩm.",
+    "category": "Khoa học công nghệ",
+    "date": "2026-08-27",
+    "dateDisplay": "27/08/2026",
+    "excerpt": "Quảng Ngãi đặt mục tiêu giai đoạn 2026-2030 công nhận thêm 300 sản phẩm OCOP từ 3 sao, gắn với du lịch nông thôn, bảo tồn văn hóa và mở rộng thị trường số.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "quang-ngai-ocop-chuyen-doi-so",
+    "image": "images/quang-ngai-ocop-chuyen-doi-so.webp",
+    "place": "Quảng Ngãi",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "related": [
+      {
+        "href": "#bai-ket-noi-giao-thuong-ocop",
+        "text": "Đọc thêm về cách Đà Nẵng mở rộng đầu ra cho nông sản và sản phẩm OCOP.",
+        "title": "Đà Nẵng kết nối giao thương, mở rộng đầu ra cho nông sản và sản phẩm OCOP"
+      },
+      {
+        "href": "#bai-so-hoa-kinh-te-vuon",
+        "text": "Đọc thêm về số hóa kinh tế vườn mở dư địa tăng trưởng mới cho Đà Nẵng.",
+        "title": "Số hóa kinh tế vườn, mở dư địa tăng trưởng mới cho Đà Nẵng"
+      },
+      {
+        "href": "#bai-nong-nghiep-tuan-hoan",
+        "text": "Đọc thêm về nông nghiệp tuần hoàn kết nối nghiên cứu với thị trường.",
+        "title": "Nông nghiệp tuần hoàn: Kết nối nghiên cứu với thị trường"
+      }
+    ],
+    "slug": "bai-quang-ngai-ocop-chuyen-doi-so",
+    "sources": [
+      {
+        "name": "Nông nghiệp Hữu cơ VN",
+        "url": "https://nongnghiephuuco.vn/quang-ngai-phat-trien-ocop-gan-voi-du-lich-va-chuyen-doi-so-16769.html"
+      }
+    ],
+    "title": "Quảng Ngãi phát triển OCOP gắn với du lịch và chuyển đổi số",
+    "topic": "khoa-hoc-cong-nghe"
+  },
+  {
+    "body": [
+      "UBND TP. Đà Nẵng vừa phê duyệt chủ trương đầu tư dự án Đường giao thông kết nối vùng sản xuất nguyên liệu khu vực Tây Nam, nhằm từng bước hoàn thiện mạng lưới giao thông, tăng khả năng vận chuyển hàng hóa và mở rộng không gian phát triển kinh tế khu vực phía Tây Nam thành phố. Tuyến đường dài khoảng 19,3 km, tổng vốn đầu tư gần 600 tỷ đồng, triển khai trong giai đoạn 2026–2029.",
+      "Theo Quyết định số 3660/QĐ-UBND ngày 15/8/2026, dự án xây dựng mới khoảng 15,9 km và tận dụng khoảng 3,4 km tuyến đường hiện hữu. Điểm đầu tại Km0+00, kết nối Quốc lộ 40B tại Km34+049, thuộc địa bàn xã Tiên Phước; điểm cuối tại Km19+300, giao Quốc lộ 14E mới tại Km33+00, thuộc xã Việt An. Tuyến đường đi qua địa bàn các xã Tiên Phước, Sơn Cẩm Hà và Việt An, tạo thêm một trục giao thông kết nối khu vực sản xuất nguyên liệu với các tuyến quốc lộ quan trọng.",
+      "Đối với phần tuyến ngoài đô thị dài khoảng 15,5 km, công trình được thiết kế theo tiêu chuẩn đường cấp IV, tốc độ thiết kế 40 km/giờ; nền đường rộng 9 m, mặt đường rộng 7 m, bố trí hai làn xe và lề đường hai bên. Các cầu trên tuyến được đầu tư theo quy mô vĩnh cửu, sử dụng kết cấu bê tông cốt thép và bê tông cốt thép dự ứng lực, với khổ cầu rộng 9 m.",
+      "Dự án được tổ chức thành 2 dự án thành phần: bồi thường, hỗ trợ, tái định cư, giải phóng mặt bằng (khoảng 68,388 tỷ đồng) và đầu tư xây dựng (khoảng 531,612 tỷ đồng). Theo kế hoạch, giai đoạn 2026–2027 tập trung hoàn tất thủ tục chuẩn bị đầu tư; giai đoạn 2027–2029 triển khai thi công các hạng mục, hướng tới hoàn thành toàn tuyến trong năm 2029."
+    ],
+    "caption": "Một góc vùng núi và ruộng đồng xanh mướt ở Tiên Phước, nơi tuyến đường kết nối vùng sản xuất nguyên liệu khu vực Tây Nam Đà Nẵng dự kiến đi qua.",
+    "category": "Giao thông - Hạ tầng",
+    "date": "2026-08-25",
+    "dateDisplay": "25/08/2026",
+    "excerpt": "Đà Nẵng phê duyệt chủ trương đầu tư tuyến đường gần 20 km, vốn gần 600 tỷ đồng, kết nối vùng sản xuất nguyên liệu phía Tây Nam với Quốc lộ 40B và Quốc lộ 14E.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "duong-ket-noi-tay-nam",
+    "image": "images/duong-ket-noi-tay-nam.webp",
+    "place": "Tiên Phước",
+    "region": "mien-nui",
+    "regionLabel": "Qua miền núi",
+    "related": [
+      {
+        "href": "#bai-duong-vung-cao",
+        "text": "Hư hỏng trên các tuyến đường miền núi sau mùa mưa và cách địa phương ưu tiên sửa chữa.",
+        "title": "Đường lên vùng cao sau mùa mưa"
+      },
+      {
+        "href": "#bai-sinh-ke-vung-cao",
+        "text": "Hạ tầng giao thông tốt hơn đang mở ra hướng sinh kế mới cho người dân vùng cao.",
+        "title": "Đà Nẵng mở hướng sinh kế mới từ lợi thế vùng cao"
+      },
+      {
+        "href": "#bai-tien-phuoc",
+        "text": "Tiên Phước, nơi tuyến đường mới đi qua, cũng là vùng đất của những khu vườn xanh.",
+        "title": "Qua những khu vườn ở Tiên Phước"
+      }
+    ],
+    "slug": "bai-duong-ket-noi-tay-nam",
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Da-Nang-chay-nuoc-rut-thi-cong-cau-Quang-Da-d26262.html"
+      }
+    ],
+    "title": "Đà Nẵng đầu tư tuyến đường gần 20 km kết nối vùng nguyên liệu phía Tây Nam",
+    "topic": "giao-thong-ha-tang"
+  },
+  {
+    "id": "duong-tranh-lu-nam-phuoc",
+    "slug": "bai-duong-tranh-lu-nam-phuoc",
+    "title": "Đà Nẵng tăng tốc dự án đường tránh lũ Nam Phước",
+    "category": "Giao thông - Hạ tầng",
+    "topic": "giao-thong-ha-tang",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "place": "Nam Phước, Đà Nẵng",
+    "date": "2026-08-25",
+    "dateDisplay": "25/08/2026",
+    "excerpt": "Sau thời gian dài đình trệ vì nhiều vướng mắc, dự án đường tránh lũ kết hợp phát triển đô thị Nam Phước đang được tái khởi động mạnh mẽ, với mục tiêu hoàn thành vào cuối tháng 11/2026.",
+    "image": "images/duong-tranh-lu-nam-phuoc.webp",
+    "caption": "Thi công nền đường dự án đường tránh lũ kết hợp phát triển đô thị Nam Phước. (Ảnh: CT – PT)",
+    "featured": false,
+    "body": [
+      "Dự án có vai trò kết nối khu vực trung tâm Nam Phước với Quốc lộ 1 và Quốc lộ 14H, đồng thời tạo tuyến giao thông phục vụ công tác phòng chống ngập lũ và mở rộng không gian đô thị. Dự án được khởi công từ tháng 4/2020, với thời gian thực hiện dự kiến 1.080 ngày; tuyến đường dài khoảng 4,44 km, bắt đầu từ đường Lê Thiện Trị tại khu vực Nam Phước và kết nối với tuyến ĐH7.DX, gần cụm công nghiệp Tây An.",
+      "Trong quá trình triển khai, dự án liên tục gặp khó khăn: dịch COVID-19 khiến việc huy động nhân công, máy móc và vật liệu bị ảnh hưởng; sau đó, tình trạng thiếu nguồn đất đắp cùng những vướng mắc trong giải phóng mặt bằng tiếp tục khiến công trường nhiều lần gián đoạn. Một số hạng mục quan trọng như cầu Tây An 1 và Tây An 2 cơ bản hoàn thành, nhưng phần đường dẫn với chiều dài hơn 3,3 km chưa thể triển khai do chưa có mặt bằng sạch.",
+      "Bước ngoặt đến trong quý II/2026, khi UBND thành phố Đà Nẵng điều chuyển nhiệm vụ chủ đầu tư về Ban Quản lý dự án đầu tư xây dựng các công trình giao thông và nông nghiệp Đà Nẵng. Thành phố thống nhất bố trí tái định cư cho các hộ dân tại khu tái định cư Châu Hiệp với mức giá phù hợp và hỗ trợ tiền thuê nhà đối với các trường hợp giải tỏa trắng; đến ngày 17/7/2026, toàn bộ 13 hộ dân bị ảnh hưởng đã đồng thuận nhận tiền và cam kết bàn giao mặt bằng. Phụ lục hợp đồng giữa chủ đầu tư mới và liên danh nhà thầu được ký ngày 14/5/2026, xác định thời hạn hoàn thành dự án vào ngày 24/11/2026.",
+      "Từ cuối tháng 5, công trường bắt đầu hoạt động trở lại với nhiều mũi thi công; phần lớn tuyến đường đã được đắp nền đến cao độ K95, trong đó khoảng 500 m đạt lớp K98. Liên danh nhà thầu bố trí khoảng 70 cán bộ kỹ thuật, công nhân và lái máy làm việc trên công trường, tổ chức thi công tăng ca, có thời điểm kéo dài đến 23 giờ. Hiện các nhà thầu đã tập kết khoảng 8.000 m³ đá cấp phối phục vụ thi công, song nhu cầu còn lại khoảng 25.000 m³. Nếu các điều kiện về mặt bằng, vật liệu và thời tiết thuận lợi, công trình được kỳ vọng hoàn thành vào cuối tháng 11/2026."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [
+      {
+        "title": "Đường lên vùng cao sau mùa mưa",
+        "href": "#bai-duong-vung-cao",
+        "text": "Hư hỏng trên một số tuyến đường lên vùng cao sau mùa mưa và cách địa phương ưu tiên sửa chữa."
+      },
+      {
+        "title": "Đà Nẵng mở hướng sinh kế mới từ lợi thế vùng cao",
+        "href": "#bai-sinh-ke-vung-cao",
+        "text": "Vùng cao Đà Nẵng mở hướng sinh kế mới từ lợi thế sẵn có của địa phương."
+      },
+      {
+        "title": "Quảng Ngãi: Nguy cơ mất an toàn giao thông do nứt tường chắn, sạt lở Quốc lộ 24C",
+        "href": "#bai-nut-tuong-chan-24c",
+        "text": "Một điểm mất an toàn khác trên Quốc lộ 24C do nứt tường chắn và sạt lở."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Quoc-lo-24C-sua-chua-khong-dong-bo-do-sut-lun-d26274.html"
+      }
+    ]
+  },
+  {
+    "body": [
+      "Chiều 24/8, tại Công viên Hội An, Sở Nông nghiệp và Môi trường tổ chức khai mạc Không gian trưng bày, giới thiệu sản phẩm nông nghiệp, nông thôn và ẩm thực Đà Nẵng năm 2026. Sự kiện diễn ra từ ngày 24 đến 26/8, quy tụ 120 gian hàng giới thiệu các sản phẩm nông nghiệp đặc trưng, sản phẩm OCOP từ 3 sao trở lên, sản phẩm nghề truyền thống, làng nghề và đặc sản tiêu biểu.",
+      "Bên cạnh khu trưng bày, chương trình giới thiệu tiềm năng, cơ chế, chính sách và các dự án kêu gọi đầu tư trong lĩnh vực nông nghiệp, nông thôn. Đây cũng là dịp để doanh nghiệp, hợp tác xã và các chủ thể OCOP quảng bá sản phẩm, kết nối khách hàng, đối tác và tìm kiếm cơ hội mở rộng thị trường.",
+      "Theo lãnh đạo Sở Nông nghiệp và Môi trường, chương trình không chỉ dừng ở trưng bày mà hướng đến tạo dựng không gian kết nối sản phẩm với thị trường, người sản xuất với người tiêu dùng, đồng thời gắn nông nghiệp với du lịch, văn hóa và dịch vụ."
+    ],
+    "caption": "Lễ khai mạc Không gian trưng bày, giới thiệu sản phẩm nông nghiệp, nông thôn và ẩm thực Đà Nẵng năm 2026. (Ảnh: Quóc Tuấn)",
+    "category": "Nông nghiệp - Môi trường",
+    "date": "2026-08-25",
+    "dateDisplay": "25/08/2026",
+    "excerpt": "Không gian trưng bày tại Công viên Hội An quy tụ 120 gian hàng giới thiệu sản phẩm nông nghiệp đặc trưng, sản phẩm OCOP từ 3 sao trở lên, nghề truyền thống và đặc sản Đà Nẵng.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "trung-bay-nong-nghiep-ocop-2026",
+    "image": "images/trung-bay-nong-nghiep-ocop-2026.webp",
+    "place": "Hội An",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "related": [
+      {
+        "href": "#bai-ket-noi-giao-thuong-ocop",
+        "text": "Trưng bày đi cùng với kết nối giao thương để mở rộng đầu ra cho nông sản.",
+        "title": "Đà Nẵng kết nối giao thương, mở rộng đầu ra cho nông sản và sản phẩm OCOP"
+      },
+      {
+        "href": "#bai-nong-nghiep-tuan-hoan",
+        "text": "Đưa sản phẩm ra thị trường là khâu quan trọng của nông nghiệp tuần hoàn.",
+        "title": "Nông nghiệp tuần hoàn: Kết nối nghiên cứu với thị trường"
+      },
+      {
+        "href": "#bai-hoi-an-den-long",
+        "text": "Hội An cũng là nơi hội tụ nhiều sự kiện văn hóa, du lịch của thành phố.",
+        "title": "12 thành phố quốc tế hội tụ tại Lễ hội Đèn lồng Hội An"
+      }
+    ],
+    "slug": "bai-trung-bay-nong-nghiep-ocop-2026",
+    "sources": [
+      {
+        "name": "Nông nghiệp Hữu cơ VN",
+        "url": "https://nongnghiephuuco.vn/da-nang-khai-mac-khong-gian-trung-bay-san-pham-nong-nghiep-ocop-nam-2026-16736.html"
+      }
+    ],
+    "title": "Đà Nẵng khai mạc không gian trưng bày sản phẩm nông nghiệp, OCOP năm 2026",
+    "topic": "nong-nghiep-moi-truong"
+  },
+  {
+    "id": "phuong-an-giao-thong-le-2-9",
+    "slug": "bai-phuong-an-giao-thong-le-2-9",
+    "title": "Đà Nẵng chuẩn bị phương án giao thông dịp nghỉ lễ 2/9",
+    "category": "Giao thông - Hạ tầng",
+    "topic": "giao-thong-ha-tang",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "place": "Đà Nẵng",
+    "date": "2026-08-24",
+    "dateDisplay": "24/08/2026",
+    "excerpt": "Dự báo lượng hành khách đi và đến Đà Nẵng sẽ tăng cao trong dịp nghỉ lễ Quốc khánh 2/9, ngành chức năng yêu cầu các đơn vị vận tải chủ động phương tiện, tăng cường kiểm tra an toàn và tổ chức giao thông tại các khu vực trọng điểm.",
+    "image": "images/phuong-an-giao-thong-le-2-9.webp",
+    "caption": "Lực lượng Cảnh sát giao thông kiểm tra nồng độ cồn tài xế tại Bến xe Trung tâm Đà Nẵng dịp nghỉ lễ 30/4 và 1/5. (Ảnh: Công Tú)",
+    "featured": false,
+    "body": [
+      "Kỳ nghỉ lễ Quốc khánh năm nay kéo dài 5 ngày, từ ngày 29/8 đến hết ngày 2/9. Lượng hành khách từ Đà Nẵng đi các tỉnh, thành phố và chiều ngược lại được dự báo tăng so với ngày thường; lượng người tập trung tại các bến xe, nhà ga, cảng, bến tàu cũng sẽ tăng cao.",
+      "Ngành chức năng yêu cầu các doanh nghiệp vận tải hành khách đường bộ, đường thủy nội địa chuẩn bị đủ phương tiện, sẵn sàng huy động khi nhu cầu tăng đột biến, phối hợp với bến xe để bổ sung phương tiện cho những tuyến đông khách, niêm yết công khai và bán đúng giá vé, đẩy mạnh bán vé điện tử. Các đơn vị vận tải phải kiểm tra điều kiện an toàn của phương tiện trước khi đưa vào khai thác, chú trọng phòng ngừa tai nạn tại các tuyến đèo dốc, đường ngang đường sắt và bến đò.",
+      "Đối với vận tải thủy, yêu cầu an toàn được lưu ý tại tuyến Hội An - Cù Lao Chàm, đặc biệt đối với tàu cao tốc vận chuyển hành khách từ đất liền ra đảo. Trong dịp lễ, lực lượng chức năng tăng cường tuần tra, kiểm soát, xử lý vi phạm đối với phương tiện vận chuyển hành khách, hàng hóa; công an địa phương bố trí lực lượng điều tiết, phân luồng tại các khu vực có nguy cơ ùn tắc và các cửa ngõ quan trọng như sân bay quốc tế Đà Nẵng, sân bay Chu Lai, Bến xe Trung tâm Đà Nẵng, ga Đà Nẵng.",
+      "Các địa phương được yêu cầu tăng cường kiểm tra, xử lý tình trạng xe dù, bến cóc, xe trá hình tuyến cố định, xe ghép, xe tiện chuyến và xe khách đón, trả khách không đúng nơi quy định. Cùng với phục vụ đi lại trong kỳ nghỉ lễ, ngành chức năng cũng triển khai các giải pháp bảo đảm an toàn giao thông trong tháng cao điểm học sinh đến trường."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [
+      {
+        "title": "Đà Nẵng cấm xe tải nặng trên Quốc lộ 14D từ ngày 10/10",
+        "href": "#bai-cam-xe-tai-14d",
+        "text": "Phương án phân luồng xe tải nặng trên Quốc lộ 14D trong thời gian tuyến đường được cải tạo, nâng cấp."
+      },
+      {
+        "title": "Quảng Ngãi: Nguy cơ mất an toàn giao thông do nứt tường chắn, sạt lở Quốc lộ 24C",
+        "href": "#bai-nut-tuong-chan-24c",
+        "text": "Một điểm mất an toàn khác trên Quốc lộ 24C do nứt tường chắn và sạt lở."
+      },
+      {
+        "title": "Đà Nẵng thống nhất lộ trình phân luồng xe trên Quốc lộ 14D",
+        "href": "#bai-quoc-lo-14d",
+        "text": "Đọc thêm về tuyến Quốc lộ 14D nối vùng cao phía Tây Đà Nẵng với cửa khẩu Nam Giang."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Da-Nang-phuong-an-giao-thong-dip-le-29-d26256.html"
+      }
+    ]
+  },
+  {
+    "body": [
+      "Sau sáp nhập, Đà Nẵng có khoảng 745.000 ha rừng, trong đó rừng trồng chiếm hơn 241.000 ha. Phần lớn diện tích này hiện vẫn khai thác sau 4-5 năm để làm dăm gỗ, cho giá trị thấp và gây áp lực lên đất, nguồn nước. Thành phố vì thế chuyển hướng sang phát triển rừng gỗ lớn, nuôi cây lâu hơn để nâng chất lượng gỗ và hướng đến chế biến sâu.",
+      "Theo định hướng đến năm 2030, Đà Nẵng phấn đấu có ít nhất 45.000 ha rừng trồng gỗ lớn, duy trì 30.000 ha rừng có chứng chỉ quản lý bền vững và đưa hơn 70% sản lượng gỗ vào chế biến sâu. Năm 2026, thành phố bố trí khoảng 13,5 tỷ đồng hỗ trợ người dân chuyển đổi, với mức 55 triệu đồng/ha/chu kỳ cho giống, phân bón và nhân công.",
+      "Nhiều hộ dân ở Đông Giang, Sông Kôn đã chuyển keo sang trồng quế, lim, dổi và cây bản địa. Các hợp tác xã liên kết hộ dân để hỗ trợ giống, kỹ thuật, chứng chỉ FSC và bao tiêu sản phẩm với giá cao hơn thị trường. Rừng gỗ lớn còn giúp giữ đất, giữ nước và tăng khả năng chống chịu thiên tai ở khu vực miền núi."
+    ],
+    "caption": "Năm 2026, Đà Nẵng dành khoảng 13,5 tỷ đồng triển khai chính sách hỗ trợ phát triển rừng sản xuất gỗ lớn.",
+    "category": "Nông nghiệp - Môi trường",
+    "date": "2026-08-20",
+    "dateDisplay": "20/08/2026",
+    "excerpt": "Đà Nẵng chuyển hướng từ rừng keo khai thác sau 4-5 năm sang phát triển rừng gỗ lớn, nuôi cây lâu hơn để nâng giá trị gỗ, cải thiện sinh kế và giữ đất, giữ nước ở khu vực miền núi.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "rung-go-lon",
+    "image": "images/rung-go-lon.webp",
+    "place": "Đông Giang",
+    "region": "mien-nui",
+    "regionLabel": "Qua miền núi",
+    "related": [
+      {
+        "href": "#bai-tin-chi-cac-bon-rung",
+        "text": "Rừng gỗ lớn còn góp phần hấp thụ các-bon, mở ra hướng phát triển tín chỉ các-bon cho lâm nghiệp Đà Nẵng.",
+        "title": "Tín chỉ các-bon rừng: hướng đến kinh tế xanh"
+      },
+      {
+        "href": "#bai-sinh-ke-vung-cao",
+        "text": "Cùng xem những hướng sinh kế mới đang mở ra cho người dân vùng cao Đà Nẵng.",
+        "title": "Đà Nẵng mở hướng sinh kế mới từ lợi thế vùng cao"
+      },
+      {
+        "href": "#bai-duoc-lieu-vung-cao",
+        "text": "Sinh kế dưới tán rừng cũng là hướng đi gắn với cây dược liệu ở vùng cao.",
+        "title": "Dược liệu vùng cao Đà Nẵng: Tìm đường ra thị trường"
+      }
+    ],
+    "slug": "bai-rung-go-lon",
+    "sources": [
+      {
+        "name": "Nông nghiệp Hữu cơ VN",
+        "url": "https://nongnghiephuuco.vn/chuyen-tu-trong-keo-chu-ky-ngan-sang-phat-trien-rung-go-lon-huong-di-moi-cho-lam-nghiep-da-nang-16624.html"
+      }
+    ],
+    "title": "Chuyển từ trồng keo chu kỳ ngắn sang phát triển rừng gỗ lớn: Hướng đi mới cho lâm nghiệp Đà Nẵng",
+    "topic": "nong-nghiep-moi-truong"
+  },
+  {
+    "body": [
+      "Sau hơn một năm triển khai, dự án mở rộng cao tốc Bắc – Nam phía Đông đoạn La Sơn – Hòa Liên, kết nối Huế với Đà Nẵng, đã cơ bản hoàn thành các hạng mục chính. Ngày 17/8, Ban Quản lý dự án đường Hồ Chí Minh cho biết tổng khối lượng thực hiện toàn dự án đạt hơn 97%, tuyến chính dự kiến được đưa vào khai thác với quy mô 4 làn xe từ ngày 31/8/2026.",
+      "Phần mặt đường mở rộng đã cơ bản hoàn tất, toàn tuyến đã được thảm bê tông nhựa, nhiều đoạn hoàn thành hệ thống vạch sơn, dải phân cách giữa, lưới chống chói và hộ lan. Các đơn vị thi công đang tập trung hoàn thiện hệ thống an toàn giao thông và các hạng mục phục vụ khai thác tuyến, gồm lắp đặt dải phân cách giữa, lưới chống chói, biển báo, hệ thống ITS; sửa chữa một số vị trí mặt đường hư hỏng, thay thế tôn hộ lan cũ và hoàn thiện sơn kẻ đường.",
+      "Cùng với phần đường, dự án triển khai xây dựng đơn nguyên mới và mở rộng 50 cầu trên tuyến nhằm đáp ứng yêu cầu khai thác theo quy mô 4 làn xe hoàn chỉnh. Tuyến có chiều dài khoảng 66 km, điểm đầu kết nối với cao tốc Cam Lộ – La Sơn và điểm cuối nối với cao tốc Hòa Liên – Túy Loan; mặt đường sau mở rộng đạt khoảng 22 m, vận tốc thiết kế từ 60–80 km/h.",
+      "Công trình được khởi công ngày 29/5/2025, tổng mức đầu tư theo hồ sơ dự án hơn 3.217 tỷ đồng. Một số hạng mục xử lý điểm sạt trượt phát sinh do ảnh hưởng của mưa bão năm 2025 vẫn đang được triển khai, phấn đấu hoàn thành trong tháng 12/2026; toàn bộ dự án dự kiến hoàn thành theo kế hoạch vào tháng 12/2026."
+    ],
+    "caption": "Dự án cao tốc La Sơn - Hòa Liên đang hoàn thiện những hạng mục cuối, sẵn sàng thông xe ngày 31/8. (Ảnh: Phương Uyên)",
+    "category": "Giao thông - Hạ tầng",
+    "date": "2026-08-18",
+    "dateDisplay": "18/08/2026",
+    "excerpt": "Dự án mở rộng cao tốc La Sơn – Hòa Liên đạt hơn 97% khối lượng; tuyến chính dự kiến được đưa vào khai thác với quy mô 4 làn xe từ ngày 31/8/2026.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "cao-toc-la-son-hoa-lien-4-lan",
+    "image": "images/cao-toc-la-son-hoa-lien-4-lan.webp",
+    "place": "Huế",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "related": [
+      {
+        "href": "#bai-quoc-lo-14d",
+        "text": "Một tuyến huyết mạch khác của miền Trung cũng đang được tổ chức lại luồng xe để phục vụ thi công.",
+        "title": "Đà Nẵng thống nhất lộ trình phân luồng xe trên Quốc lộ 14D"
+      },
+      {
+        "href": "#bai-nut-tuong-chan-24c",
+        "text": "Địa chất phức tạp và sạt lở cũng đang đe dọa an toàn trên Quốc lộ 24C ở Quảng Ngãi.",
+        "title": "Quảng Ngãi: Nguy cơ mất an toàn giao thông do nứt tường chắn, sạt lở Quốc lộ 24C"
+      },
+      {
+        "href": "#bai-thao-nut-that-mat-bang",
+        "text": "Mặt bằng cũng là điểm nghẽn lớn với các dự án giao thông phía Nam Đà Nẵng.",
+        "title": "Đà Nẵng: Tháo \"nút thắt\" mặt bằng cho 3 dự án giao thông phía Nam"
+      }
+    ],
+    "slug": "bai-cao-toc-la-son-hoa-lien-4-lan",
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Cao-toc-Da-Nang---Quang-Ngai-thong-xe-toan-tuyen-d26214.html"
+      }
+    ],
+    "title": "Cao tốc La Sơn - Hòa Liên sẵn sàng thông tuyến 4 làn vào cuối tháng 8",
+    "topic": "giao-thong-ha-tang"
+  },
+  {
+    "body": [
+      "Muốn hình thành không gian liên kết Chu Lai – Dung Quất – Nam Giang – Hành lang kinh tế Đông Tây 2, Đà Nẵng và Quảng Ngãi xác định giao thông phải đi trước một bước, tạo kết nối thông suốt giữa biển, đồng bằng và miền núi.",
+      "Hiện hai địa phương có nhiều tuyến giao thông Bắc – Nam và Đông – Tây như quốc lộ 1, cao tốc Đà Nẵng – Quảng Ngãi, đường ven biển, đường Hồ Chí Minh, Trường Sơn Đông, quốc lộ 24C, 40B, 14B và 14D. Quốc lộ 40B được kỳ vọng trở thành trục kết nối ven biển với khu vực miền núi phía Tây, đưa hàng hóa từ Tây Nguyên và hàng quá cảnh từ Lào, Campuchia về Chu Lai, Dung Quất; trong khi quốc lộ 14B, 14D cùng đường Hồ Chí Minh kết nối khu vực ven biển với Cửa khẩu quốc tế Nam Giang.",
+      "Tuy nhiên, mạng lưới giao thông vẫn còn những điểm nghẽn: một số đoạn quốc lộ 1 qua tuyến tránh Vĩnh Điện, Bà Rén còn nhỏ hẹp; đoạn từ xã Xuân Phú đến xã Thăng Điền thiếu làn dành cho xe máy, xe thô sơ và người đi bộ. Đáng chú ý, tuyến mới dài khoảng 3 km nối cao tốc Đà Nẵng – Quảng Ngãi với quốc lộ 1 và ĐT620, cùng nút giao liên thông tại khu vực Núi Thành, được kỳ vọng tăng khả năng kết nối cao tốc với sân bay Chu Lai, quốc lộ 1 và hệ thống cảng biển.",
+      "Về dài hạn, hai địa phương hướng đến phát triển mạng lưới logistics đa phương thức, kết nối đường bộ, đường sắt và đường biển; đồng thời hoàn thiện hạ tầng các khu kinh tế, khu công nghiệp. Khi giao thông được kết nối đồng bộ, lợi thế biển, đồng bằng và miền núi sẽ được phát huy, tạo nền tảng hình thành chuỗi liên kết công nghiệp, logistics, thương mại, nông nghiệp và du lịch."
+    ],
+    "caption": "Đường ven biển Việt Nam (đường Võ Chí Công) đoạn qua vịnh An Hòa đã hoàn thành mở rộng.",
+    "category": "Giao thông - Hạ tầng",
+    "date": "2026-08-17",
+    "dateDisplay": "17/08/2026",
+    "excerpt": "Đà Nẵng và Quảng Ngãi xác định giao thông phải đi trước một bước để hình thành không gian liên kết Chu Lai – Dung Quất – Nam Giang, kết nối thông suốt giữa biển, đồng bằng và miền núi.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "lien-ket-da-nang-quang-ngai",
+    "image": "images/lien-ket-da-nang-quang-ngai.webp",
+    "place": "Đà Nẵng",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "related": [
+      {
+        "href": "#bai-chu-lai-tang-truong",
+        "text": "Đọc thêm về cực tăng trưởng mới ở phía Nam Đà Nẵng gắn với cảng biển và logistics.",
+        "title": "Chu Lai mở rộng dư địa tăng trưởng, tạo động lực mới cho kinh tế phía Nam Đà Nẵng"
+      },
+      {
+        "href": "#bai-nut-giao-tri-binh-dung-quat",
+        "text": "Một nút giao quan trọng khác trên trục giao thông miền Trung vừa sẵn sàng thông xe.",
+        "title": "Nút giao Trì Bình - Dung Quất sẵn sàng thông xe sau 8 năm dang dở"
+      },
+      {
+        "href": "#bai-vinh-an-hoa-city",
+        "text": "Đô thị trung tâm kinh tế mới ở cực Nam Đà Nẵng, hưởng lợi từ hạ tầng giao thông và cảng biển.",
+        "title": "Vịnh An Hòa City: Đô thị trung tâm kinh tế mới cực Nam Đà Nẵng"
+      }
+    ],
+    "slug": "bai-lien-ket-da-nang-quang-ngai",
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Da-Nang-khan-truong-trien-khai-Du-an-cang-Hoi-An-d26208.html"
+      }
+    ],
+    "title": "Giao thông đi trước mở đường, tạo liên kết Đà Nẵng - Quảng Ngãi",
+    "topic": "giao-thong-ha-tang"
+  },
+  {
+    "body": [
+      "Sáng 17/8, Giải Taekwondo Đại hội Thể dục Thể thao (TDTT) thành phố Đà Nẵng lần thứ X chính thức khai mạc tại Cung Thể thao Tiên Sơn. Giải được tổ chức trong ba ngày, lễ bế mạc và trao giải dự kiến diễn ra lúc 11h30 ngày 19/8.",
+      "Giải đấu quy tụ 190 vận động viên đến từ 17 đơn vị, địa phương trên địa bàn toàn thành phố, tranh tài ở 22 nội dung thuộc hai phân môn Quyền và Đối kháng. Ở nội dung Đối kháng, các võ sĩ cạnh tranh 17 hạng cân cá nhân cùng 2 nội dung đồng đội nam, nữ; nội dung Quyền gồm Cá nhân Nam, Cá nhân Nữ và Đôi Nam - Nữ.",
+      "Kết thúc giải, Ban Tổ chức trao Huy chương Vàng, Bạc, Đồng kèm giấy chứng nhận và tiền thưởng cho các cá nhân, tập thể đạt thành tích Nhất, Nhì và Ba, cùng Cờ thưởng và tiền thưởng toàn đoàn cho các đoàn thể thao xuất sắc nhất.",
+      "Thông qua giải đấu, thành phố hướng đến thúc đẩy phong trào tập luyện Taekwondo ngày càng phát triển rộng khắp, đồng thời tạo điều kiện để các địa phương giao lưu, nâng cao trình độ chuyên môn và giúp ban huấn luyện tuyển chọn lực lượng vận động viên chất lượng chuẩn bị cho các giải đấu quốc gia. Giải diễn ra ngay sau chuỗi thành tích rực rỡ của Taekwondo Đà Nẵng ở các sân chơi quốc gia năm 2026, trong đó có 16 huy chương tại Giải vô địch các Câu lạc bộ quốc gia và 17 huy chương tại Giải vô địch thanh thiếu niên quốc gia."
+    ],
+    "caption": "Ông Tào Viết Hải – Phó Giám đốc Sở Văn hoá, Thể thao và Du lịch Đà Nẵng phát biểu khai mạc giải. (Ảnh: Quốc Phi)",
+    "category": "Văn hóa - Đời sống",
+    "date": "2026-08-17",
+    "dateDisplay": "17/08/2026",
+    "excerpt": "Sáng 17/8, Giải Taekwondo Đại hội Thể dục Thể thao thành phố Đà Nẵng lần thứ X khai mạc tại Cung Thể thao Tiên Sơn, quy tụ 190 vận động viên đến từ 17 đơn vị, địa phương trên toàn thành phố.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "taekwondo-da-nang-mo-rong",
+    "image": "images/taekwondo-da-nang-mo-rong.webp",
+    "place": "Đà Nẵng",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "related": [
+      {
+        "href": "#bai-hoi-an-den-long",
+        "text": "Đọc thêm về Lễ hội Đèn lồng Hội An với 12 thành phố quốc tế cùng hội tụ.",
+        "title": "Hội An thắp đèn bên sông Hoài"
+      },
+      {
+        "href": "#bai-huynh-thuc-khang-150-nam",
+        "text": "Đọc thêm về lễ tưởng niệm 150 năm ngày sinh cụ Huỳnh Thúc Kháng tại Đà Nẵng.",
+        "title": "Đà Nẵng tưởng niệm 150 năm ngày sinh cụ Huỳnh Thúc Kháng"
+      },
+      {
+        "href": "#bai-que-phuoc",
+        "text": "Đọc thêm về đàn voi 9 cá thể được phát hiện giữa đại ngàn Quế Phước.",
+        "title": "Dấu chân của đàn voi Quế Phước"
+      }
+    ],
+    "slug": "bai-taekwondo-da-nang-mo-rong",
+    "sources": [
+      {
+        "name": "Nông nghiệp Hữu cơ VN",
+        "url": "https://nongnghiephuuco.vn/gan-200-vo-si-tranh-tai-tai-giai-taekwondo-da-nang-mo-rong-lan-thu-nhat-16565.html"
+      }
+    ],
+    "title": "Gần 200 võ sĩ tranh tài tại giải Taekwondo Đà Nẵng: Sẵn sàng cho những kỷ lục mới",
+    "topic": "van-hoa-doi-song"
+  },
+  {
+    "id": "nang-cap-quoc-lo-14d",
+    "slug": "bai-nang-cap-quoc-lo-14d",
+    "title": "Đà Nẵng đẩy nhanh tiến độ nâng cấp Quốc lộ 14D",
+    "category": "Giao thông - Hạ tầng",
+    "topic": "giao-thong-ha-tang",
+    "region": "mien-nui",
+    "regionLabel": "Qua miền núi",
+    "place": "Bến Giằng, Đà Nẵng",
+    "date": "2026-08-16",
+    "dateDisplay": "16/08/2026",
+    "excerpt": "Phó Bí thư Thành ủy, Chủ tịch UBND TP Đà Nẵng Nguyễn Mạnh Hùng vừa kiểm tra thực tế tình hình triển khai Dự án Cải tạo, nâng cấp Quốc lộ 14D qua xã Bến Giằng và xã La Dêê.",
+    "image": "images/nang-cap-quoc-lo-14d.webp",
+    "caption": "Chủ tịch UBND thành phố Nguyễn Mạnh Hùng yêu cầu các đơn vị tập trung triển khai, quyết liệt đẩy nhanh tiến độ, bảo đảm dự án thực hiện đúng yêu cầu và kế hoạch đề ra.",
+    "featured": false,
+    "body": [
+      "Tại đoạn tuyến qua xã Bến Giằng, Chủ tịch UBND thành phố trực tiếp kiểm tra công trường, thăm hỏi và động viên công nhân đang thi công. Sau đó, đoàn công tác kiểm tra đoạn tuyến qua xã La Dêê và làm việc với chủ đầu tư, các nhà thầu cùng các đơn vị liên quan. Dự án Cải tạo, nâng cấp Quốc lộ 14D được khởi công ngày 26/6/2026, có tổng mức đầu tư 4.518 tỷ đồng, thời gian thực hiện giai đoạn 2025–2027. Tuyến đường dài 65,37 km, điểm đầu giao với đường Hồ Chí Minh tại Km1332+610 thuộc xã Bến Giằng, điểm cuối tại Km72+700/QL14D, giáp phạm vi Cửa khẩu quốc tế Nam Giang thuộc xã La Dêê.",
+      "Theo Ban Quản lý dự án đầu tư xây dựng các công trình giao thông và nông nghiệp Đà Nẵng, dự án được triển khai theo hợp đồng EC, trong đó nhà thầu thực hiện cả thiết kế và thi công. Sau 50 ngày kể từ thời điểm khởi công, chủ đầu tư đã tập trung hoàn thiện các thủ tục lập, thẩm định và phê duyệt hồ sơ thiết kế bản vẽ thi công. Theo kế hoạch, tổng giá trị thực hiện dự án đến ngày 31/1/2027 đạt khoảng 250 tỷ đồng; chủ đầu tư dự kiến hoàn thành giải phóng mặt bằng toàn tuyến trong quý I-2027.",
+      "Qua kiểm tra thực tế, Chủ tịch UBND thành phố đánh giá Quốc lộ 14D là dự án quy mô lớn, có vai trò quan trọng đối với khu vực miền núi phía Tây thành phố: dự án không chỉ cải thiện điều kiện đi lại của người dân mà còn tăng khả năng vận chuyển hàng hóa, kết nối với Lào qua Cửa khẩu quốc tế Nam Giang. Lãnh đạo thành phố yêu cầu Ban Quản lý dự án thường xuyên bám sát công trường, chủ động phối hợp với các sở, ngành, địa phương để xử lý ngay những khó khăn phát sinh; các vấn đề liên quan đến vật liệu xây dựng, mặt bằng và tổ chức thi công phải được báo cáo sớm.",
+      "Trước thời điểm bước vào mùa mưa, Chủ tịch UBND thành phố đề nghị các nhà thầu chủ động chuẩn bị đầy đủ nhân lực, máy móc, thiết bị và tổ chức thi công hợp lý, tranh thủ tối đa thời tiết thuận lợi để tăng khối lượng thực hiện. Cùng với đẩy nhanh thi công, thành phố yêu cầu bảo đảm an toàn giao thông trên toàn tuyến, tăng cường kiểm soát tải trọng phương tiện, không để xe chở quá tải tiếp tục gây hư hỏng mặt đường. Sau khi hoàn thành, dự án được kỳ vọng tạo thêm động lực phát triển kinh tế - xã hội khu vực miền núi phía Tây Đà Nẵng, đồng thời củng cố quốc phòng, an ninh và hoàn thiện mạng lưới giao thông kết nối với nước bạn Lào."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [
+      {
+        "title": "Đà Nẵng thống nhất lộ trình phân luồng xe trên Quốc lộ 14D",
+        "href": "#bai-quoc-lo-14d",
+        "text": "Đọc thêm về lộ trình phân luồng xe trên Quốc lộ 14D trong thời gian thi công."
+      },
+      {
+        "title": "Đà Nẵng cấm xe tải nặng trên Quốc lộ 14D từ ngày 10/10",
+        "href": "#bai-cam-xe-tai-14d",
+        "text": "Phương án phân luồng xe tải nặng trên Quốc lộ 14D trong thời gian tuyến đường được cải tạo, nâng cấp."
+      },
+      {
+        "title": "Đường lên vùng cao sau mùa mưa",
+        "href": "#bai-duong-vung-cao",
+        "text": "Hư hỏng trên một số tuyến đường lên vùng cao sau mùa mưa và cách địa phương ưu tiên sửa chữa."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Quoc-lo-24B-doan-qua-Quang-Ngai-do-cao-qua-nhieu-d26196.html"
+      }
+    ]
+  },
+  {
+    "body": [
+      "Đà Nẵng định hướng đưa Sâm Ngọc Linh trở thành cây chủ lực, giữ vai trò hạt nhân trong quá trình hình thành Trung tâm công nghiệp dược liệu. Thành phố đặt mục tiêu đến năm 2030 hình thành khoảng 100.000 ha vùng trồng sâm và dược liệu, trong đó riêng Sâm Ngọc Linh khoảng 17.000 ha.",
+      "Hiện thành phố có 18 tổ chức thuê môi trường rừng trồng sâm với tổng diện tích gần 344 ha, cùng 40 nhóm hộ với 533 hộ thuê hơn 464 ha để phát triển cây dược liệu. Trung tâm Phát triển Sâm Ngọc Linh và Dược liệu sản xuất khoảng 120.000 cây giống mỗi năm, dự kiến nâng lên 500.000 cây giống/năm vào năm 2030.",
+      "Chuỗi giá trị được định hướng xuyên suốt từ bảo tồn nguồn gen, vùng nguyên liệu, sản xuất giống đến chế biến sâu, thương mại và xuất khẩu. Hai dự án chế biến dược liệu tại Khu kinh tế mở Chu Lai với tổng vốn 334 tỷ đồng đã được thu hút, cùng với việc áp dụng tiêu chuẩn GACP-WHO và truy xuất nguồn gốc."
+    ],
+    "caption": "Các đại biểu tham dự cuộc họp về phát triển Sâm Ngọc Linh và hình thành Trung tâm công nghiệp dược liệu.",
+    "category": "Nông nghiệp - Môi trường",
+    "date": "2026-08-15",
+    "dateDisplay": "15/08/2026",
+    "excerpt": "Sâm Ngọc Linh được xác định là cây chủ lực, giữ vai trò hạt nhân trong quá trình hình thành Trung tâm công nghiệp dược liệu của Đà Nẵng, với mục tiêu 100.000 ha vùng trồng sâm và dược liệu đến năm 2030.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "sam-ngoc-linh-cay-chu-luc",
+    "image": "images/sam-ngoc-linh-cay-chu-luc.webp",
+    "place": "Trà Linh",
+    "region": "mien-nui",
+    "regionLabel": "Qua miền núi",
+    "related": [
+      {
+        "href": "#bai-duoc-lieu-vung-cao",
+        "text": "Dược liệu vùng cao đang tìm đường ra thị trường, mở sinh kế cho người dân.",
+        "title": "Dược liệu vùng cao Đà Nẵng: Tìm đường ra thị trường"
+      },
+      {
+        "href": "#bai-sinh-ke-vung-cao",
+        "text": "Sâm Ngọc Linh là một trong những lợi thế sinh kế của vùng cao.",
+        "title": "Đà Nẵng mở hướng sinh kế mới từ lợi thế vùng cao"
+      },
+      {
+        "href": "#bai-chu-lai-tang-truong",
+        "text": "Các dự án chế biến dược liệu đang góp phần tạo động lực cho kinh tế phía Nam Đà Nẵng.",
+        "title": "Chu Lai mở rộng dư địa tăng trưởng"
+      }
+    ],
+    "slug": "bai-sam-ngoc-linh-cay-chu-luc",
+    "sources": [
+      {
+        "name": "Nông nghiệp Hữu cơ VN",
+        "url": "https://nongnghiephuuco.vn/da-nang-dinh-huong-dua-sam-ngoc-linh-tro-thanh-cay-chu-luc-16522.html"
+      }
+    ],
+    "title": "Đà Nẵng định hướng đưa Sâm Ngọc Linh trở thành cây chủ lực",
+    "topic": "nong-nghiep-moi-truong"
+  },
+  {
+    "body": [
+      "Chủ tịch UBND thành phố Nguyễn Mạnh Hùng vừa yêu cầu các địa phương, đơn vị liên quan tập trung xử lý dứt điểm các vướng mắc công tác bồi thường, giải phóng mặt bằng, nhất là tại những dự án giao thông động lực, có vai trò kết nối liên vùng.",
+      "Một trong những dự án được yêu cầu tập trung tháo gỡ là Dự án thành phần 2 thuộc Dự án hoàn thiện đường ven biển 129 (Võ Chí Công), tổng mức đầu tư hơn 2.056 tỷ đồng, chiều dài khoảng 26,5 km, hướng tới nâng cấp tuyến đường lên quy mô 6 làn xe. Tại Thăng Điền và Thăng An, việc chi trả và bàn giao mặt bằng phải hoàn thành trước ngày 30/8/2026; tại xã Thăng Bình, mục tiêu hoàn thành bàn giao mặt bằng chậm nhất trước ngày 30/9/2026.",
+      "Cùng với đường Võ Chí Công, UBND TP. Đà Nẵng cũng yêu cầu xử lý dứt điểm các tồn tại trong công tác giải phóng mặt bằng Dự án cải tạo, nâng cấp Quốc lộ 14E, đoạn Km15+270 – Km89+700. Trung tâm Phát triển quỹ đất thành phố được giao chủ trì, phối hợp với UBND các xã Thăng Bình, Hiệp Đức và Phước Trà rà soát cụ thể từng trường hợp còn vướng mắc, hoàn thiện hồ sơ, tăng cường tuyên truyền, vận động để chi trả và bàn giao mặt bằng cho chủ đầu tư trước ngày 20/8.",
+      "UBND thành phố yêu cầu nguyên tắc mặt bằng được bàn giao đến đâu phải tổ chức thi công đến đó, tránh tình trạng chờ hoàn tất toàn bộ mặt bằng mới triển khai xây dựng. Từ nay đến cuối năm, công tác giải phóng mặt bằng sẽ tiếp tục được đẩy mạnh tại hàng loạt công trình động lực, trọng điểm cấp quốc gia và địa phương, trong đó có đường sắt tốc độ cao Bắc – Nam, Khu thương mại tự do, các tuyến giao thông kết nối cảng Liên Chiểu và các tuyến quốc lộ 14B, 14D, 14E."
+    ],
+    "caption": "Dự án đường ven biển 129 (Võ Chí Công) giữ vai trò quan trọng trong kết nối giao thông liên vùng của TP. Đà Nẵng. (Ảnh: VN)",
+    "category": "Giao thông - Hạ tầng",
+    "date": "2026-08-13",
+    "dateDisplay": "13/08/2026",
+    "excerpt": "Chủ tịch UBND TP. Đà Nẵng yêu cầu xử lý dứt điểm vướng mắc bồi thường, giải phóng mặt bằng tại các dự án giao thông động lực, nhất là đường ven biển 129 và Quốc lộ 14E.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "go-diem-nghen-mat-bang",
+    "image": "images/go-diem-nghen-mat-bang.webp",
+    "place": "Đà Nẵng",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "related": [
+      {
+        "href": "#bai-thao-nut-that-mat-bang",
+        "text": "Mặt bằng cũng là điểm nghẽn lớn với các dự án giao thông phía Nam Đà Nẵng.",
+        "title": "Đà Nẵng: Tháo \"nút thắt\" mặt bằng cho 3 dự án giao thông phía Nam"
+      },
+      {
+        "href": "#bai-quoc-lo-14d",
+        "text": "Một tuyến huyết mạch khác của Đà Nẵng cũng đang được tổ chức lại luồng xe để phục vụ thi công.",
+        "title": "Đà Nẵng thống nhất lộ trình phân luồng xe trên Quốc lộ 14D"
+      },
+      {
+        "href": "#bai-duong-vung-cao",
+        "text": "Hư hỏng trên các tuyến đường miền núi sau mùa mưa và cách địa phương ưu tiên sửa chữa.",
+        "title": "Đường lên vùng cao sau mùa mưa"
+      }
+    ],
+    "slug": "bai-go-diem-nghen-mat-bang",
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Da-Nang-dong-dinh-an-toan-giao-thong-cho-hon-400-truong-hoc-d26180.html"
+      }
+    ],
+    "title": "Đà Nẵng quyết liệt tháo gỡ từng điểm nghẽn về mặt bằng các dự án giao thông trọng điểm",
+    "topic": "giao-thong-ha-tang"
+  },
+  {
+    "body": [
+      "UBND thành phố Đà Nẵng vừa ban hành Quy chế quản lý và sử dụng chỉ dẫn địa lý “Ngọc Linh” đối với sản phẩm sâm củ. Theo quy định mới, chỉ những sản phẩm đáp ứng đầy đủ yêu cầu về độ tuổi, nguồn gốc vùng trồng, giống, chất lượng và quy trình sản xuất mới được ghi nhận quyền sử dụng chỉ dẫn địa lý này.",
+      "Theo Quy chế ban hành kèm Quyết định số 3558/QĐ-UBND, sản phẩm sâm củ được sử dụng chỉ dẫn địa lý “Ngọc Linh” phải là cây Sâm Ngọc Linh (Panax vietnamensis Ha et Grushv.) có độ tuổi từ 4 năm trở lên, được sản xuất trong khu vực địa lý được bảo hộ và đáp ứng các đặc tính, chất lượng đặc thù đã được xác lập. Khu vực sản xuất thuộc các xã Trà Linh, Nam Trà My, Trà Leng và Trà Tập.",
+      "Tổ chức, cá nhân muốn sử dụng chỉ dẫn địa lý phải có hoạt động sản xuất sâm củ trong khu vực được bảo hộ, đáp ứng các yêu cầu về sản phẩm và tuân thủ quy trình kỹ thuật. Trước khi sử dụng, tổ chức, cá nhân phải gửi văn bản đề nghị đến Sở Khoa học và Công nghệ để được xem xét, ghi nhận vào danh sách sử dụng. Việc kiểm tra được thực hiện thông qua Tổ công tác do Sở Nông nghiệp và Môi trường thành lập, với sự tham gia của các cơ quan chuyên môn, Chi cục Kiểm lâm, Trung tâm Phát triển Sâm Ngọc Linh và Dược liệu cùng UBND xã nơi có cơ sở sản xuất.",
+      "Sản phẩm đủ điều kiện được quản lý bằng tem chỉ dẫn địa lý và mã QR truy xuất nguồn gốc, theo nguyên tắc một tem cho một củ sâm. Chỉ dẫn địa lý “Ngọc Linh” thuộc sở hữu Nhà nước; UBND thành phố Đà Nẵng giao Sở Khoa học và Công nghệ làm cơ quan quản lý. Việc siết chặt điều kiện về độ tuổi, vùng trồng, giống, chất lượng và quy trình sản xuất nhằm kiểm soát nguồn gốc sản phẩm, hạn chế giả mạo chỉ dẫn địa lý, bảo vệ giá trị sâm Ngọc Linh và quyền lợi người tiêu dùng."
+    ],
+    "caption": "Sâm củ Panax vietnamensis Ha et Grushv từ 4 năm tuổi trở lên mới đủ điều kiện mang chỉ dẫn địa lý “Ngọc Linh”.",
+    "category": "Nông nghiệp - Môi trường",
+    "date": "2026-08-12",
+    "dateDisplay": "12/08/2026",
+    "excerpt": "UBND thành phố Đà Nẵng vừa ban hành Quy chế quản lý và sử dụng chỉ dẫn địa lý “Ngọc Linh” đối với sản phẩm sâm củ. Theo quy định mới, chỉ những sản phẩm đáp ứng đầy đủ yêu cầu về độ tuổi, nguồn gốc vùng trồng, giống, chất lượng và quy trình sản xuất mới được ghi nhận quyền sử dụng.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "ngoc-linh-chi-dan-dia-ly",
+    "image": "images/ngoc-linh-chi-dan-dia-ly.webp",
+    "place": "Nam Trà My",
+    "region": "mien-nui",
+    "regionLabel": "Qua miền núi",
+    "related": [
+      {
+        "href": "#bai-duoc-lieu-vung-cao",
+        "text": "Đọc thêm về dược liệu vùng cao tìm đường ra thị trường.",
+        "title": "Dược liệu vùng cao Đà Nẵng tìm đường ra thị trường, mở sinh kế cho người dân"
+      },
+      {
+        "href": "#bai-sinh-ke-vung-cao",
+        "text": "Đọc thêm về hướng sinh kế mới từ lợi thế vùng cao của Đà Nẵng.",
+        "title": "Đà Nẵng mở hướng sinh kế mới từ lợi thế vùng cao"
+      },
+      {
+        "href": "#bai-phuoc-nang-lam-giau",
+        "text": "Đọc thêm về người dân Phước Năng đổi tư duy làm giàu từ nông sản địa phương.",
+        "title": "Đà Nẵng: Người dân Phước Năng đổi tư duy, mở hướng làm giàu"
+      }
+    ],
+    "slug": "bai-ngoc-linh-chi-dan-dia-ly",
+    "sources": [
+      {
+        "name": "Nông nghiệp Hữu cơ VN",
+        "url": "https://nongnghiephuuco.vn/ngoc-linh-tu-4-nam-tuoi-moi-duoc-mang-chi-dan-dia-ly-ngoc-linh-16470.html"
+      }
+    ],
+    "title": "Sâm Ngọc Linh từ 4 năm tuổi mới được mang chỉ dẫn địa lý “Ngọc Linh”",
+    "topic": "nong-nghiep-moi-truong"
+  },
+  {
+    "id": "tang-toc-du-an-giai-ngan-dau-tu-cong",
+    "slug": "bai-tang-toc-du-an-giai-ngan-dau-tu-cong",
+    "title": "Đà Nẵng tăng tốc loạt dự án, tạo lực đẩy giải ngân đầu tư công",
+    "category": "Giao thông - Hạ tầng",
+    "topic": "giao-thong-ha-tang",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "place": "Đà Nẵng",
+    "date": "2026-08-10",
+    "dateDisplay": "10/08/2026",
+    "excerpt": "Hàng loạt công trình giao thông, hạ tầng kỹ thuật và công trình xã hội tại Đà Nẵng đang được đẩy nhanh tiến độ, trong bối cảnh thành phố tập trung tháo gỡ vướng mắc để nâng tỷ lệ giải ngân vốn đầu tư công năm 2026.",
+    "image": "images/tang-toc-du-an-giai-ngan-dau-tu-cong.webp",
+    "caption": "Chủ tịch UBND thành phố Nguyễn Mạnh Hùng phát biểu tại phên họp, yêu cầu đẩy nhanh giải ngân vốn đầu tư công.",
+    "featured": false,
+    "body": [
+      "Trong tháng 7/2026, vốn đầu tư thực hiện từ nguồn ngân sách nhà nước do địa phương quản lý tại Đà Nẵng đạt khoảng 1.413 tỷ đồng, tăng 2,7% so với tháng trước và tăng 9,5% so với cùng kỳ năm 2025. Lũy kế 7 tháng đầu năm, nguồn vốn này ước đạt 7.817,2 tỷ đồng, tương đương 48,4% kế hoạch năm. Tại nhiều công trường, các đơn vị đang tập trung xử lý những vấn đề ảnh hưởng đến tiến độ, từ giải phóng mặt bằng, nguồn cung vật liệu đến thủ tục nghiệm thu, thanh quyết toán.",
+      "Một trong những dự án đang được tập trung nguồn lực là dự án hoàn thiện tuyến đường ven biển 129, nay là đường Võ Chí Công, với tổng mức đầu tư hơn 2.056 tỷ đồng; giá trị thực hiện lũy kế đến nay ước đạt 1.096 tỷ đồng. Tại phía Tây thành phố, tuyến đường kết nối đường vành đai phía Tây với cao tốc La Sơn - Túy Loan có tổng mức đầu tư 1.654,5 tỷ đồng cũng đang duy trì thi công. Một công trình khác là dự án Chống xói lở và bảo vệ bền vững bờ biển Hội An, tổng mức đầu tư 982 tỷ đồng, đang thi công hệ thống kè bảo vệ bờ biển dài hơn 3,3 km.",
+      "Tại phiên họp UBND thành phố thường kỳ 6 tháng đầu năm 2026, Chủ tịch UBND thành phố Nguyễn Mạnh Hùng nhấn mạnh nhiệm vụ tăng tốc giải ngân đầu tư công, thúc đẩy các dự án trọng điểm. Đối với nhóm công trình giao thông, thành phố yêu cầu hoàn thành nhánh xuyên tâm kết nối cao tốc Đà Nẵng - Quảng Ngãi với tuyến Hòa Liên - Túy Loan trước ngày 31/12/2026; Sở Xây dựng được giao hoàn thiện hồ sơ liên quan vị trí ga đường sắt tốc độ cao để trình Bộ Xây dựng trước ngày 16/7.",
+      "Cùng với vốn ngân sách, hoạt động thu hút đầu tư tại Đà Nẵng cũng ghi nhận mức tăng khá trong 7 tháng đầu năm: tổng vốn đầu tư trong nước đăng ký mới và tăng thêm đạt khoảng 117.300 tỷ đồng, tăng 80,7% so với cùng kỳ; tổng vốn FDI thu hút đạt khoảng 403 triệu USD, tăng 75,1%. Trong thời gian tới, thành phố tiếp tục ưu tiên nguồn lực cho các công trình có tính kết nối như hạ tầng cảng Liên Chiểu, hệ thống logistics gắn với sân bay Chu Lai, các tuyến đường sắt đô thị và tuyến giao thông tốc độ cao kết nối Đà Nẵng - Hội An - Chu Lai."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [
+      {
+        "title": "Chu Lai mở rộng dư địa tăng trưởng, tạo động lực mới cho kinh tế phía Nam Đà Nẵng",
+        "href": "#bai-chu-lai-tang-truong",
+        "text": "Chu Lai mở rộng dư địa tăng trưởng, tạo động lực mới cho kinh tế phía Nam Đà Nẵng."
+      },
+      {
+        "title": "Nút giao Trì Bình - Dung Quất sẵn sàng thông xe sau 8 năm dang dở",
+        "href": "#bai-nut-giao-tri-binh-dung-quat",
+        "text": "Một nút giao khác trên trục cao tốc Đà Nẵng - Quảng Ngãi cũng vừa sẵn sàng thông xe."
+      },
+      {
+        "title": "Vịnh An Hòa City: Đô thị trung tâm kinh tế mới cực Nam Đà Nẵng",
+        "href": "#bai-vinh-an-hoa-city",
+        "text": "Khu đô thị sinh thái Vịnh An Hòa City, một ví dụ về định hướng tổ chức không gian đô thị phía Nam."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Da-Nang-tang-toc-loat-du-an-chien-luoc-d26156.html"
+      }
+    ]
+  },
+  {
+    "body": [
+      "Nắng nóng kéo dài cùng lượng mưa thiếu hụt khiến hàng loạt hồ chứa tại khu vực phía Đông tỉnh Quảng Ngãi rơi xuống mực nước chết, nhiều hồ cạn trơ đáy. Trong khi đó, lúa Hè Thu đang bước vào giai đoạn trổ bông, làm hạt — thời điểm quyết định năng suất — khiến nguy cơ thiệt hại ngày càng hiện hữu nếu khô hạn còn tiếp tục.",
+      "Tại xã Đông Sơn, hồ An Hội rộng khoảng 14 ha, nguồn cấp nước cho khoảng 55 ha lúa Hè Thu, đã gần như cạn kiệt. Hợp tác xã Nông nghiệp Bình Thanh Đông đặt máy bơm ngay giữa lòng hồ để cứu khoảng 25 ha lúa đang thiếu nước, nhưng chỉ sau bốn ngày vận hành, mực nước xuống chạm đáy khiến máy bơm buộc phải dừng. Toàn xã có 14 hồ chứa phục vụ vụ Hè Thu thì 7 hồ đã xuống mực nước chết.",
+      "Không chỉ Đông Sơn, hồ Hóc Sầm ở xã Mộ Đức — tưới cho hơn 93 ha lúa — chỉ còn khoảng 3,8% dung tích, còn hồ Liệt Sơn, một trong những hồ thủy lợi lớn của khu vực phía Đông, cũng chỉ còn khoảng 10% dung tích. Theo Chi cục Thủy lợi tỉnh Quảng Ngãi, khu vực phía Đông có 127 hồ chứa, dung tích bình quân chỉ còn khoảng 35% thiết kế.",
+      "Trước nguy cơ thiếu nước, các địa phương và đơn vị quản lý thủy lợi đang triển khai nhiều giải pháp chống hạn: nạo vét kênh mương, bố trí máy bơm đưa nước từ hệ thống thủy lợi Thạch Nham, khai thác phần dung tích chết tại một số hồ và vận hành trạm bơm bổ sung nguồn nước. Sở Nông nghiệp và Môi trường tỉnh yêu cầu các địa phương rà soát diện tích có khả năng bảo đảm tưới, ưu tiên nguồn nước cho diện tích lúa đang trổ bông, làm hạt."
+    ],
+    "caption": "Hồ chứa nước Liệt Sơn, một trong những hồ thủy lợi lớn nhất khu vực phía Đông tỉnh Quảng Ngãi, hiện chỉ còn khoảng 10% dung tích do nắng nóng kéo dài. (Ảnh: Trần Mai)",
+    "category": "Nông nghiệp - Môi trường",
+    "date": "2026-08-08",
+    "dateDisplay": "08/08/2026",
+    "excerpt": "Nắng nóng kéo dài cùng lượng mưa thiếu hụt khiến hàng loạt hồ chứa tại khu vực phía Đông tỉnh Quảng Ngãi rơi xuống mực nước chết, nhiều hồ cạn trơ đáy, trong khi lúa Hè Thu đang bước vào giai đoạn trổ bông, làm hạt.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "ho-chua-quang-ngai-can-day",
+    "image": "images/ho-chua-quang-ngai-can-day.webp",
+    "place": "Quảng Ngãi",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "related": [
+      {
+        "href": "#bai-doi-keo-trong-oi",
+        "text": "Đọc thêm về vùng đồi keo chuyển hướng trồng ổi, ứng dụng công nghệ cao.",
+        "title": "Vùng đồi keo “lột xác” nhờ chuyển hướng trồng ổi ứng dụng công nghệ cao"
+      },
+      {
+        "href": "#bai-sinh-ke-vung-cao",
+        "text": "Đọc thêm về hướng sinh kế mới từ lợi thế vùng cao của Đà Nẵng.",
+        "title": "Đà Nẵng mở hướng sinh kế mới từ lợi thế vùng cao"
+      },
+      {
+        "href": "#bai-duoc-lieu-vung-cao",
+        "text": "Đọc thêm về dược liệu vùng cao tìm đường ra thị trường.",
+        "title": "Dược liệu vùng cao Đà Nẵng tìm đường ra thị trường, mở sinh kế cho người dân"
+      }
+    ],
+    "slug": "bai-ho-chua-quang-ngai-can-day",
+    "sources": [
+      {
+        "name": "Nông nghiệp Hữu cơ VN",
+        "url": "https://nongnghiephuuco.vn/ho-chua-can-tro-day-nong-dan-quang-ngai-chay-dua-cuu-lua-he-thu-16386.html"
+      }
+    ],
+    "title": "Hồ chứa cạn trơ đáy, nông dân Quảng Ngãi “chạy đua” cứu lúa Hè Thu",
+    "topic": "nong-nghiep-moi-truong"
+  },
+  {
+    "body": [
+      "Từ ngày 28/8 đến 2/9/2026, Tuần lễ Sáng tạo Hội An 2026 với chủ đề “Hành trình chạm Di sản, chạm Sáng tạo” sẽ diễn ra tại nhiều không gian văn hóa đặc trưng của Hội An, Đà Nẵng. Sự kiện do UBND thành phố Đà Nẵng chỉ đạo, Sở Văn hóa, Thể thao và Du lịch chủ trì, phối hợp cùng Văn phòng UNESCO tại Hà Nội, UN-Habitat và nhiều đơn vị, nghệ nhân, nghệ sĩ, cộng đồng sáng tạo.",
+      "Tuần lễ hướng đến kết nối di sản, nghề thủ công và nghệ thuật dân gian với thiết kế, công nghệ, giáo dục và thị trường, góp phần hiện thực hóa định hướng phát triển Hội An trở thành Đô thị Di sản Sáng tạo bền vững. Đây là một trong những hoạt động trọng điểm triển khai các nhiệm vụ của Đô thị Di sản Sáng tạo Hội An giai đoạn 2026 - 2027, định hướng đến năm 2030, đồng thời chào mừng kỷ niệm 81 năm Quốc khánh 2/9.",
+      "Các hoạt động diễn ra tại Quảng trường Sông Hoài, Vườn tượng An Hội, khu phố cổ Hội An, Rạp Hội An, hệ thống bảo tàng, các làng nghề và không gian sáng tạo. Lễ khai mạc diễn ra lúc 19 giờ 30 ngày 28/8 với chương trình nghệ thuật tái hiện câu chuyện về làng nghề, nghệ thuật dân gian và các giá trị di sản, cùng công bố Bản đồ các không gian nghệ thuật và sáng tạo Hội An.",
+      "Điểm nhấn là chuỗi tọa đàm “Nghệ cả Làng”, chương trình đào tạo “Làng nghề lên số”, các không gian “Chạm truyền thống”, “Chạm sáng tạo”, “Xưởng tái sinh”, cùng chuỗi workshop thủ công, triển lãm, trò chơi dân gian và biểu diễn nghệ thuật. Ban tổ chức cũng ứng dụng GPS, mã QR và trí tuệ nhân tạo để xây dựng các hành trình khám phá di sản, kết nối các làng nghề và không gian sáng tạo."
+    ],
+    "caption": "Biểu diễn nghệ thuật truyền thống tái hiện những giá trị văn hóa đặc trưng của Hội An, góp phần lan tỏa bản sắc di sản đến công chúng.",
+    "category": "Văn hóa - Đời sống",
+    "date": "2026-08-08",
+    "dateDisplay": "08/08/2026",
+    "excerpt": "Từ ngày 28/8 đến 2/9/2026, Tuần lễ Sáng tạo Hội An 2026 với chủ đề “Hành trình chạm Di sản, chạm Sáng tạo” sẽ diễn ra tại nhiều không gian văn hóa đặc trưng của Hội An, Đà Nẵng.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "tuan-le-sang-tao-hoi-an-2026",
+    "image": "images/tuan-le-sang-tao-hoi-an-2026.webp",
+    "place": "Hội An",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "related": [
+      {
+        "href": "#bai-hoi-an-den-long",
+        "text": "Đọc thêm về Lễ hội Đèn lồng Hội An với 12 thành phố quốc tế cùng hội tụ.",
+        "title": "Hội An thắp đèn bên sông Hoài"
+      },
+      {
+        "href": "#bai-hoi-an-vi-han",
+        "text": "Đọc thêm về không gian trải nghiệm ẩm thực và văn hóa Hàn Quốc tại Hội An.",
+        "title": "Một cuối tuần vị Hàn ở Hội An"
+      },
+      {
+        "href": "#bai-que-phuoc",
+        "text": "Đọc thêm về đàn voi 9 cá thể được phát hiện giữa đại ngàn Quế Phước.",
+        "title": "Dấu chân của đàn voi Quế Phước"
+      }
+    ],
+    "slug": "bai-tuan-le-sang-tao-hoi-an-2026",
+    "sources": [
+      {
+        "name": "Nông nghiệp Hữu cơ VN",
+        "url": "https://nongnghiephuuco.vn/hoi-an-khoi-dong-tuan-le-sang-tao-nam-2026-16385.html"
+      }
+    ],
+    "title": "Hội An khởi động Tuần lễ Sáng tạo năm 2026",
+    "topic": "van-hoa-doi-song"
+  },
+  {
+    "body": [
+      "Sáng 6/8, tại Kỳ họp thứ 5 (kỳ họp chuyên đề), HĐND TP. Đà Nẵng khóa XI đã thông qua nghị quyết đầu tư Dự án xây dựng Bến cảng Liên Chiểu - phần hạ tầng dùng chung còn lại, với tổng mức đầu tư hơn 6.209 tỷ đồng. Dự án do Ban Quản lý các dự án đầu tư cơ sở hạ tầng ưu tiên thành phố làm chủ đầu tư, triển khai tại phường Hải Vân trong giai đoạn 2026–2030, nguồn vốn từ ngân sách Trung ương và ngân sách thành phố.",
+      "Dự án nhằm tiếp tục hoàn thiện hệ thống hạ tầng dùng chung của Khu bến Liên Chiểu, tạo nền tảng thu hút nhà đầu tư vào các bến cảng thành phần, đồng thời bảo đảm kết nối đồng bộ giữa cảng biển, giao thông và logistics. Đây cũng là bước đi quan trọng để từng bước hình thành cảng cửa ngõ quốc tế khu vực duyên hải miền Trung, giảm tải cho Cảng Tiên Sa và tạo điều kiện chuyển Tiên Sa thành cảng du lịch theo quy hoạch.",
+      "Một trong những nhiệm vụ trọng tâm của dự án là di dời các bến xăng dầu, hàng lỏng hiện hữu trong vịnh Đà Nẵng nhằm bảo đảm an toàn môi trường, an toàn hàng hải. Dự án sẽ bồi thường, giải phóng mặt bằng để xây dựng tuyến đường sắt chuyên dùng kết nối từ ga Kim Liên đến Khu bến Liên Chiểu, đồng thời di dời 3 cầu cảng xăng dầu của PV OIL Miền Trung, Petec Hòa Hiệp, Công ty Xăng dầu Quân đội Khu vực 2 và cầu cảng của Công ty CP Xi măng Vicem Hải Vân.",
+      "Về hạ tầng kỹ thuật, dự án đầu tư xây dựng thêm 920 m đê chắn sóng, nối tiếp tuyến đê và kè chắn sóng dài 1.170 m đã hoàn thành trước đó; xây mới 2 bến hàng lỏng gồm 3 cầu cảng; đầu tư khoảng 5,73 km đường giao thông dùng chung và hoàn thiện đồng bộ hệ thống hạ tầng kỹ thuật phục vụ khai thác cảng. Giai đoạn 2026–2027 thực hiện thủ tục chuẩn bị đầu tư, giải phóng mặt bằng và hoàn thiện hồ sơ; giai đoạn 2027–2030 triển khai xây dựng các hạng mục."
+    ],
+    "caption": "Tại Kỳ họp thứ 5, HĐND TP. Đà Nẵng thông qua chủ trương đầu tư hơn 6.209 tỷ đồng cho hạ tầng dùng chung Bến cảng Liên Chiểu.",
+    "category": "Giao thông - Hạ tầng",
+    "date": "2026-08-07",
+    "dateDisplay": "07/08/2026",
+    "excerpt": "HĐND TP. Đà Nẵng thông qua chủ trương đầu tư hơn 6.209 tỷ đồng hoàn thiện hạ tầng dùng chung Bến cảng Liên Chiểu, triển khai giai đoạn 2026–2030.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "cang-lien-chieu-6200-ty",
+    "image": "images/cang-lien-chieu-6200-ty.webp",
+    "place": "Đà Nẵng",
+    "region": "mien-bien",
+    "regionLabel": "Ra phía biển",
+    "related": [
+      {
+        "href": "#bai-chu-lai-tang-truong",
+        "text": "Đọc thêm về cực tăng trưởng mới ở phía Nam Đà Nẵng gắn với cảng biển và logistics.",
+        "title": "Chu Lai mở rộng dư địa tăng trưởng, tạo động lực mới cho kinh tế phía Nam Đà Nẵng"
+      },
+      {
+        "href": "#bai-nut-giao-tri-binh-dung-quat",
+        "text": "Một nút giao quan trọng khác trên trục giao thông miền Trung vừa sẵn sàng thông xe.",
+        "title": "Nút giao Trì Bình - Dung Quất sẵn sàng thông xe sau 8 năm dang dở"
+      },
+      {
+        "href": "#bai-vinh-an-hoa-city",
+        "text": "Đô thị trung tâm kinh tế mới ở cực Nam Đà Nẵng, hưởng lợi từ hạ tầng giao thông và cảng biển.",
+        "title": "Vịnh An Hòa City: Đô thị trung tâm kinh tế mới cực Nam Đà Nẵng"
+      }
+    ],
+    "slug": "bai-cang-lien-chieu-6200-ty",
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Cang-Lien-Chieu-day-nhanh-tien-do-tang-toc-ve-dich-d26138.html"
+      }
+    ],
+    "title": "Đà Nẵng thông qua dự án hơn 6.200 tỷ đồng hoàn thiện hạ tầng Cảng Liên Chiểu",
+    "topic": "giao-thong-ha-tang"
+  },
+  {
+    "body": [
+      "UBND thành phố Đà Nẵng ban hành kế hoạch triển khai Sàn giao dịch “OCOP và đặc sản Đà Nẵng” trên nền tảng Grab, mở thêm kênh tiêu thụ cho sản phẩm đặc trưng địa phương và thúc đẩy chuyển đổi số trong thương mại. Người dân và du khách có thể tìm kiếm, đặt mua, thanh toán và nhận hàng nhanh qua hệ sinh thái vận chuyển của Grab.",
+      "Khác với các sàn thương mại điện tử thông thường, sàn giao dịch giới thiệu đầy đủ thông tin về nguồn gốc, câu chuyện hình thành và giá trị văn hóa của từng sản phẩm. Thành phố đặt mục tiêu doanh thu của các chủ thể OCOP tham gia tăng tối thiểu 10% mỗi năm kể từ năm 2026.",
+      "Grab chịu trách nhiệm xây dựng, vận hành sàn, hỗ trợ các chủ thể chuẩn hóa dữ liệu và gian hàng trực tuyến. Trong năm đầu, các chủ thể được miễn phí tham gia và đào tạo kỹ năng kinh doanh số. Chợ Cồn được chọn làm mô hình chợ truyền thống chuyển đổi số thí điểm trước khi nhân rộng."
+    ],
+    "caption": "Sản phẩm gạo ST25 Hòa Phong đạt chuẩn OCOP 3 sao được bày bán trên thị trường, góp phần mở rộng kênh tiêu thụ nông sản địa phương.",
+    "category": "Khoa học công nghệ",
+    "date": "2026-08-06",
+    "dateDisplay": "06/08/2026",
+    "excerpt": "Sàn giao dịch “OCOP và đặc sản Đà Nẵng” trên nền tảng Grab mở thêm kênh tiêu thụ cho sản phẩm đặc trưng địa phương, với mục tiêu doanh thu của các chủ thể OCOP tăng tối thiểu 10% mỗi năm.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "ocop-len-grab",
+    "image": "images/ocop-len-grab.webp",
+    "place": "Đà Nẵng",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "related": [
+      {
+        "href": "#bai-ket-noi-giao-thuong-ocop",
+        "text": "Kết nối giao thương đang mở rộng đầu ra cho nông sản và sản phẩm OCOP.",
+        "title": "Đà Nẵng kết nối giao thương, mở rộng đầu ra cho nông sản và sản phẩm OCOP"
+      },
+      {
+        "href": "#bai-so-hoa-kinh-te-vuon",
+        "text": "Chuyển đổi số cũng đang mở dư địa cho kinh tế vườn ở Đà Nẵng.",
+        "title": "Số hóa kinh tế vườn mở dư địa tăng trưởng mới cho Đà Nẵng"
+      },
+      {
+        "href": "#bai-nong-nghiep-tuan-hoan",
+        "text": "Đưa nông sản ra thị trường là khâu quan trọng của nông nghiệp tuần hoàn.",
+        "title": "Nông nghiệp tuần hoàn: Kết nối nghiên cứu với thị trường"
+      }
+    ],
+    "slug": "bai-ocop-len-grab",
+    "sources": [
+      {
+        "name": "Nông nghiệp Hữu cơ VN",
+        "url": "https://nongnghiephuuco.vn/da-nang-dua-san-pham-ocop-len-grab-huong-den-tang-doanh-thu-toi-thieu-10-moi-nam-16340.html"
+      }
+    ],
+    "title": "Đà Nẵng đưa sản phẩm OCOP lên Grab, hướng đến tăng doanh thu tối thiểu 10% mỗi năm",
+    "topic": "khoa-hoc-cong-nghe"
+  },
+  {
+    "body": [
+      "UBND TP. Đà Nẵng vừa chỉ đạo triển khai nhiều giải pháp nhằm bảo đảm kết nối giao thông giữa đất liền và xã đảo Tân Hiệp (Cù Lao Chàm) trong điều kiện thời tiết bất lợi, đặc biệt khi gió trên biển từ cấp 5 trở lên.",
+      "Theo chỉ đạo của Chủ tịch UBND TP. Đà Nẵng, các sở, ngành, địa phương và lực lượng chức năng phải xây dựng cơ chế phối hợp chặt chẽ trong công tác dự báo, điều hành và tổ chức vận tải trên tuyến đường thủy nội địa quốc gia Cửa Đại – Cù Lao Chàm. Cảng vụ Hàng hải Đà Nẵng được giao tiếp nhận các bản tin dự báo hải văn từ Đài Khí tượng Thủy văn Trung Bộ và chuyển đến UBND xã Tân Hiệp, các đơn vị quản lý cảng, bến thủy nội địa, đồn biên phòng cùng doanh nghiệp vận tải trong thời gian không quá 30 phút kể từ khi nhận được thông tin.",
+      "Khi xuất hiện dự báo thời tiết xấu, Cảng vụ chủ động yêu cầu các đơn vị vận tải đưa hành khách về đất liền trước thời điểm biển động, đồng thời thường xuyên cập nhật diễn biến thời tiết để làm căn cứ cấp phép cho tàu, thuyền rời cảng. Ban Chỉ huy Bộ đội Biên phòng TP. Đà Nẵng có trách nhiệm bố trí phương tiện hỗ trợ trong các tình huống khẩn cấp như cấp cứu người bệnh, vận chuyển hàng hóa thiết yếu hoặc đưa khách du lịch vào đất liền khi cần thiết.",
+      "Đáng chú ý, Sở Xây dựng TP. Đà Nẵng được giao nghiên cứu, tham mưu cơ chế khuyến khích doanh nghiệp đầu tư các loại tàu biển có kích thước lớn, hiện đại và có khả năng khai thác trong điều kiện gió mạnh nhằm phục vụ tuyến vận tải ra Cù Lao Chàm. Song song với đó, thành phố sẽ triển khai nâng cấp Bến thủy nội địa Cù Lao Chàm thành Cảng Cù Lao Chàm, qua đó tăng năng lực tiếp nhận phương tiện, nâng cao chất lượng phục vụ hành khách và hàng hóa."
+    ],
+    "caption": "Đà Nẵng nâng cấp Bến thủy nội địa Cù Lao Chàm thành cảng nhằm bảo đảm kết nối an toàn với xã đảo du lịch Cù Lao Chàm khi biển động. (Ảnh: Đình Thiên)",
+    "category": "Giao thông - Hạ tầng",
+    "date": "2026-08-05",
+    "dateDisplay": "05/08/2026",
+    "excerpt": "Đà Nẵng triển khai nhiều giải pháp bảo đảm kết nối giao thông giữa đất liền và xã đảo Tân Hiệp (Cù Lao Chàm) khi thời tiết bất lợi, đồng thời nâng cấp bến thủy nội địa thành cảng.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "ket-noi-cu-lao-cham",
+    "image": "images/ket-noi-cu-lao-cham.webp",
+    "place": "Cù Lao Chàm",
+    "region": "mien-bien",
+    "regionLabel": "Ra phía biển",
+    "related": [
+      {
+        "href": "#bai-ly-son",
+        "text": "Một xã đảo khác của miền Trung, nơi biển vừa là sinh kế vừa là thách thức giao thông.",
+        "title": "Chả cá Lý Sơn, chuyện từ mẻ cá tươi"
+      },
+      {
+        "href": "#bai-nut-giao-tri-binh-dung-quat",
+        "text": "Một nút giao quan trọng khác trên trục giao thông miền Trung vừa sẵn sàng thông xe.",
+        "title": "Nút giao Trì Bình - Dung Quất sẵn sàng thông xe sau 8 năm dang dở"
+      },
+      {
+        "href": "#bai-chu-lai-tang-truong",
+        "text": "Đọc thêm về cực tăng trưởng mới ở phía Nam Đà Nẵng gắn với cảng biển và logistics.",
+        "title": "Chu Lai mở rộng dư địa tăng trưởng, tạo động lực mới cho kinh tế phía Nam Đà Nẵng"
+      }
+    ],
+    "slug": "bai-ket-noi-cu-lao-cham",
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Da-Nang-hoan-thanh-tuyen-duong-bao-quanh-dao-Cu-Lao-Cham---Quang-Ngai-d26123.html"
+      }
+    ],
+    "title": "Đà Nẵng nâng cấp kết nối giao thông đường thuỷ ra Cù Lao Chàm",
+    "topic": "giao-thong-ha-tang"
+  },
+  {
+    "id": "ha-tang-dung-chung-cang-lien-chieu",
+    "slug": "bai-ha-tang-dung-chung-cang-lien-chieu",
+    "title": "Thẩm tra dự án hơn 6.200 tỷ đồng hoàn thiện hạ tầng dùng chung Bến cảng Liên Chiểu",
+    "category": "Giao thông - Hạ tầng",
+    "topic": "giao-thong-ha-tang",
+    "region": "mien-bien",
+    "regionLabel": "Ra phía biển",
+    "place": "Đà Nẵng",
+    "date": "2026-08-04",
+    "dateDisplay": "04/08/2026",
+    "excerpt": "Sáng 4/8, Ban Đô thị HĐND thành phố Đà Nẵng tổ chức phiên họp thẩm tra chủ trương đầu tư Dự án Đầu tư xây dựng Bến cảng Liên Chiểu – phần cơ sở hạ tầng dùng chung còn lại, với tổng mức đầu tư sơ bộ khoảng 6.200 tỷ đồng.",
+    "image": "images/ha-tang-dung-chung-cang-lien-chieu.webp",
+    "caption": "Thẩm tra chủ trương đầu tư dự án hoàn thiện hạ tầng dùng chung Bến cảng Liên Chiểu.",
+    "featured": false,
+    "body": [
+      "Theo tờ trình của Ban Quản lý các dự án đầu tư cơ sở hạ tầng ưu tiên thành phố, dự án gồm hai nhóm hạng mục chính là bồi thường, giải phóng mặt bằng và xây dựng hệ thống hạ tầng dùng chung. Trong đó, các hạng mục trọng điểm gồm đê chắn sóng, bến hàng lỏng phục vụ di dời các bến xăng dầu trong vịnh Đà Nẵng và hệ thống giao thông kết nối giữa các khu bến. Dự án có tổng mức đầu tư sơ bộ khoảng 6.200 tỷ đồng từ nguồn vốn ngân sách Trung ương và ngân sách thành phố, dự kiến triển khai trong giai đoạn 2026–2030.",
+      "Theo cơ quan trình, việc đầu tư dự án nhằm hiện thực hóa các quy hoạch quốc gia, quy hoạch vùng và Quy hoạch thành phố Đà Nẵng thời kỳ 2021–2030, từng bước hình thành cảng cửa ngõ quốc tế của khu vực duyên hải miền Trung. Đây cũng là nền tảng để nâng cao năng lực kết nối logistics, đáp ứng nhu cầu phát triển kinh tế - xã hội của thành phố và vùng phụ cận, đồng thời tăng cường liên kết vùng.",
+      "Khi hoàn thành, dự án được kỳ vọng sẽ tạo sức hút đối với các nhà đầu tư trong và ngoài nước vào lĩnh vực cảng biển, khu công nghiệp và dịch vụ logistics; góp phần thúc đẩy quá trình công nghiệp hóa, hiện đại hóa của thành phố. Việc hoàn thiện hạ tầng dùng chung cũng sẽ tạo điều kiện phát triển đồng bộ khu bến cảng Liên Chiểu theo quy hoạch, giảm áp lực vận chuyển hàng hóa qua khu vực nội đô, nâng cao năng lực tiếp nhận tàu khách tại cảng Tiên Sa và từng bước thực hiện mục tiêu chuyển đổi cảng Tiên Sa thành cảng du lịch quốc tế.",
+      "Tại phiên họp, các thành viên Ban Đô thị HĐND thành phố tập trung thẩm tra hồ sơ, cho ý kiến về các nội dung liên quan đến chủ trương đầu tư; đại diện các sở, ngành và đơn vị liên quan đã giải trình, làm rõ những vấn đề còn vướng mắc. Kết luận phiên họp, Trưởng Ban Đô thị HĐND thành phố Lê Tùng Lâm đề nghị Ban Quản lý các dự án đầu tư cơ sở hạ tầng ưu tiên thành phố khẩn trương hoàn thiện hồ sơ, trong đó làm rõ phạm vi, ranh giới đầu tư, phương án bảo đảm an toàn phòng cháy, chữa cháy cũng như đánh giá đầy đủ tác động của dự án đối với các khu vực lân cận. Ngay sau phiên họp, đoàn thẩm tra đã khảo sát thực địa tại khu vực dự kiến triển khai dự án."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [
+      {
+        "title": "Chu Lai mở rộng dư địa tăng trưởng, tạo động lực mới cho kinh tế phía Nam Đà Nẵng",
+        "href": "#bai-chu-lai-tang-truong",
+        "text": "Chu Lai mở rộng dư địa tăng trưởng, tạo động lực mới cho kinh tế phía Nam Đà Nẵng."
+      },
+      {
+        "title": "Vịnh An Hòa City: Đô thị trung tâm kinh tế mới cực Nam Đà Nẵng",
+        "href": "#bai-vinh-an-hoa-city",
+        "text": "Khu đô thị sinh thái Vịnh An Hòa City, một ví dụ về định hướng tổ chức không gian đô thị phía Nam."
+      },
+      {
+        "title": "Nút giao Trì Bình - Dung Quất sẵn sàng thông xe sau 8 năm dang dở",
+        "href": "#bai-nut-giao-tri-binh-dung-quat",
+        "text": "Một nút giao khác trên trục cao tốc Đà Nẵng - Quảng Ngãi cũng vừa sẵn sàng thông xe."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Da-Nang-trong-them-2-000-cay-xanh-tren-tuyen-duong-bao-bien-d26116.html"
+      }
+    ]
+  },
+  {
+    "body": [
+      "Đêm công diễn đầu tiên diễn ra vào ngày 1/6/2026 tại Nhà hát Trưng Vương, TP. Đà Nẵng, và suất diễn thứ hai được tái diễn lúc 19 giờ ngày 1/8 tại sân khấu An Hải (số 02 Vũ Văn Dũng, phường An Hải). Đây là dấu mốc chính thức giới thiệu Sân khấu kịch Cầu Vồng đến với công chúng thành phố. Vở diễn không chỉ là chương trình giải trí cuối tuần mà còn mở đầu cho hành trình nuôi dưỡng tình yêu sân khấu và bồi đắp những giá trị nhân văn cho trẻ em.",
+      "“Cuộc phiêu lưu kỳ thú” kể câu chuyện về ba người bạn nhỏ Khoai Lang – Cà Chua – Yaua, những đứa trẻ tò mò, yêu khám phá và vô tình bước vào một thế giới cổ tích đầy phép màu. Tại đây, các em đối mặt với nhiều thử thách, gặp gỡ những nhân vật kỳ bí, trải qua những tình huống hài hước xen lẫn cảm động để dần nhận ra giá trị của tình bạn, lòng dũng cảm, sự đoàn kết và tình yêu thương. Vở diễn được đầu tư từ kịch bản, âm nhạc, mỹ thuật sân khấu, phục trang đến hiệu ứng biểu diễn, kết hợp nhiều yếu tố tương tác trực tiếp với khán giả nhỏ tuổi.",
+      "Điểm đặc biệt của vở diễn là sự đồng hành của NSND Trần Ngọc Giàu trong vai trò cố vấn nghệ thuật, góp phần bảo chứng chất lượng chuyên môn và định hướng phát triển lâu dài cho sân khấu. Đạo diễn Nghinh Lộc cho biết ê-kíp mong muốn có một sân khấu kịch sáng đèn thường xuyên ở Đà Nẵng để phục vụ khán giả nhí và để các bạn trẻ đam mê nghệ thuật được thể hiện bản thân, với mục tiêu sáng đèn hằng tháng và duy trì các suất diễn.",
+      "Không dừng lại ở các suất diễn thương mại, Sân khấu kịch Cầu Vồng còn mong muốn lan tỏa nghệ thuật đến trẻ em có hoàn cảnh khó khăn. Ê-kíp đã trao 40 vé cho Làng SOS Đà Nẵng và 30 vé cho Làng Hy Vọng, đồng thời tiếp tục dành vé miễn phí cho các gia đình khó khăn trong suất diễn ngày 8/8. Việc sân khấu ra mắt với định hướng biểu diễn thường xuyên được kỳ vọng sẽ góp phần tạo thêm một sản phẩm văn hóa đặc sắc cho Đà Nẵng."
+    ],
+    "caption": "Sân khấu kịch Cầu Vồng chính thức ra mắt khán giả Đà Nẵng với vở diễn thiếu nhi Cuộc Phiêu Lưu Kỳ Thú, mở đầu hành trình xây dựng sân khấu biểu diễn định kỳ dành cho trẻ em.",
+    "category": "Văn hóa - Đời sống",
+    "date": "2026-08-03",
+    "dateDisplay": "03/08/2026",
+    "excerpt": "Sân khấu kịch Cầu Vồng chính thức ra mắt khán giả Đà Nẵng với vở diễn thiếu nhi “Cuộc phiêu lưu kỳ thú”, mở đầu hành trình xây dựng sân khấu biểu diễn định kỳ dành cho trẻ em.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "san-khau-kich-cau-vong",
+    "image": "images/san-khau-kich-cau-vong.webp",
+    "place": "Đà Nẵng",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "related": [
+      {
+        "href": "#bai-hoi-an-den-long",
+        "text": "Đọc thêm về lễ hội văn hóa thu hút bạn bè quốc tế tại Hội An.",
+        "title": "12 thành phố quốc tế hội tụ tại Lễ hội Đèn lồng Hội An"
+      },
+      {
+        "href": "#bai-hoi-an-vi-han",
+        "text": "Đọc thêm về không gian trải nghiệm văn hóa, ẩm thực tại Hội An.",
+        "title": "Hội An mở không gian trải nghiệm ẩm thực và văn hóa Hàn Quốc"
+      },
+      {
+        "href": "#bai-huynh-thuc-khang-150-nam",
+        "text": "Đọc thêm về hoạt động văn hóa tưởng niệm 150 năm ngày sinh cụ Huỳnh Thúc Kháng ở Đà Nẵng.",
+        "title": "Đà Nẵng tưởng niệm 150 năm ngày sinh cụ Huỳnh Thúc Kháng"
+      }
+    ],
+    "slug": "bai-san-khau-kich-cau-vong",
+    "sources": [
+      {
+        "name": "Nông nghiệp Hữu cơ VN",
+        "url": "https://nongnghiephuuco.vn/da-nang-san-khau-kich-cau-vong-ra-mat-voi-cuoc-phieu-luu-ky-thu-16263.html"
+      }
+    ],
+    "title": "Đà Nẵng: Sân khấu kịch Cầu Vồng ra mắt với “Cuộc phiêu lưu kỳ thú”",
+    "topic": "van-hoa-doi-song"
+  },
+  {
+    "body": [
+      "Dù mưa lớn kéo dài trong suốt chương trình tối 1/8, hàng nghìn người dân và du khách vẫn tập trung kín khu vực Công viên Biển Đông để theo dõi lễ khai mạc Vòng chung kết Hội thao quân sự, võ thuật và thể thao Công an nhân dân (CAND) năm 2026, cùng những màn biểu diễn khí công, võ thuật, thực binh và kỹ thuật tác chiến đặc sắc.",
+      "Lễ khai mạc diễn ra trong không khí trang nghiêm, sôi động với sự tham gia của hơn 4.700 vận động viên thuộc 27 đội tuyển quân sự, võ thuật và 81 đội tuyển thể thao đến từ công an các đơn vị, địa phương trên cả nước. Sau các vòng thi khu vực, các vận động viên tranh tài ở nhiều nội dung như bắn súng, vượt vật cản, võ thuật, chạy ứng dụng, bóng đá, bóng rổ, pickleball, bơi ứng dụng và bơi vũ trang.",
+      "Ngay sau phần nghi thức khai mạc, khu vực ven biển trở thành một “thao trường” ngoài trời với chuỗi chương trình biểu diễn nghiệp vụ quy mô lớn: quân nhạc kết hợp múa súng, múa cờ, ô tô, mô tô đặc chủng, đồng diễn võ thuật và biểu diễn của Đoàn Cảnh sát cơ động kỵ binh. Điểm nhấn là màn “Khí công - Công phá” của Đoàn Cảnh sát đặc nhiệm số 3, cùng tình huống giả định chống khủng bố và bảo vệ nguyên thủ quốc gia.",
+      "Vòng chung kết hội thao diễn ra từ ngày 29/7 đến 7/8 tại Đà Nẵng, gồm 10 nội dung quân sự, 5 nội dung võ thuật và 50 nội dung thể thao. Hội thao là dịp đánh giá chất lượng huấn luyện quân sự, võ thuật tại công an các đơn vị, địa phương, đồng thời tuyển chọn lực lượng tham dự Đại hội Thể dục thể thao toàn quốc lần thứ X vào cuối năm 2026."
+    ],
+    "caption": "Tưởng chừng là bất lợi, cơn mưa lớn càng tôn thêm tinh thần thép và ý chí rèn luyện của lực lượng Công an nhân dân trong lễ khai mạc hội thao.",
+    "category": "Văn hóa - Đời sống",
+    "date": "2026-08-03",
+    "dateDisplay": "03/08/2026",
+    "excerpt": "Dù mưa lớn kéo dài trong suốt chương trình tối 1/8, hàng nghìn người dân và du khách vẫn tập trung kín khu vực Công viên Biển Đông để theo dõi lễ khai mạc Vòng chung kết Hội thao quân sự, võ thuật và thể thao Công an nhân dân năm 2026.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "hoi-thao-cand-da-nang",
+    "image": "images/hoi-thao-cand-da-nang.webp",
+    "place": "Đà Nẵng",
+    "region": "mien-bien",
+    "regionLabel": "Ra phía biển",
+    "related": [
+      {
+        "href": "#bai-ly-son",
+        "text": "Đọc thêm về chả cá Lý Sơn, từ sản vật biển đến nguồn sinh kế mới.",
+        "title": "Chả cá Lý Sơn, chuyện từ mẻ cá tươi"
+      },
+      {
+        "href": "#bai-hoi-an-den-long",
+        "text": "Đọc thêm về Lễ hội Đèn lồng Hội An với 12 thành phố quốc tế cùng hội tụ.",
+        "title": "Hội An thắp đèn bên sông Hoài"
+      },
+      {
+        "href": "#bai-huynh-thuc-khang-150-nam",
+        "text": "Đọc thêm về lễ tưởng niệm 150 năm ngày sinh cụ Huỳnh Thúc Kháng tại Đà Nẵng.",
+        "title": "Đà Nẵng tưởng niệm 150 năm ngày sinh cụ Huỳnh Thúc Kháng"
+      }
+    ],
+    "slug": "bai-hoi-thao-cand-da-nang",
+    "sources": [
+      {
+        "name": "Nông nghiệp Hữu cơ VN",
+        "url": "https://nongnghiephuuco.vn/hang-nghin-nguoi-doi-mua-xem-khai-mac-hoi-thao-cong-an-nhan-dan-tai-da-nang-16273.html"
+      }
+    ],
+    "title": "Hàng nghìn người đội mưa xem khai mạc Hội thao Công an nhân dân tại Đà Nẵng",
+    "topic": "van-hoa-doi-song"
+  },
+  {
+    "body": [
+      "Từ ngày 1 đến 3/8, UBND thành phố Đà Nẵng tổ chức Lễ hội Sâm Ngọc Linh và Dược liệu quốc tế Đà Nẵng 2026 với chủ đề “Sâm Ngọc Linh - Tinh hoa dược liệu thế giới”. Đây là lần đầu tiên lễ hội được tổ chức với quy mô quốc tế sau khi Đà Nẵng mở rộng địa giới hành chính, quy tụ lãnh đạo các bộ, ngành, các nhà khoa học, chuyên gia, doanh nghiệp cùng nhiều đối tác quốc tế.",
+      "Trong khuôn khổ lễ hội, không gian trưng bày quy tụ 80 gian hàng giới thiệu các sản phẩm từ sâm và dược liệu, cùng khu tái hiện hệ sinh thái rừng Sâm Ngọc Linh. Bên cạnh đó là các hoạt động kết nối giao thương quốc tế, tour trải nghiệm vùng trồng sâm, không gian ẩm thực “Hương vị đại ngàn”, chương trình “Một triệu ly trà sâm - Lan tỏa tinh hoa Ngọc Linh” và giải golf Sâm Ngọc Linh.",
+      "Một trong những điểm nhấn là Hội thi Tôn vinh vẻ đẹp Sâm Ngọc Linh tại Công viên APEC. Ban tổ chức trao giải Nhất cho ba nhóm tuổi, trong đó củ Sâm Ngọc Linh hơn 35 năm tuổi của Công ty Cổ phần Trồng trọt, Chế biến Dược liệu Quảng Nam giành giải cao nhất ở nhóm trên 10 năm tuổi, rồi được đấu giá thành công với mức 725 triệu đồng. Toàn bộ số tiền thu được sẽ dành cho các chương trình an sinh xã hội tại khu vực miền núi Đà Nẵng.",
+      "Sáng 2/8, hội thảo khoa học quốc tế “Sâm Ngọc Linh - Từ sản phẩm quốc gia tới thương hiệu toàn cầu” diễn ra với sự tham dự của hơn 60 đại biểu quốc tế và hơn 200 đại biểu trong nước, tập trung thảo luận về bảo tồn nguồn gen, phát triển vùng nguyên liệu, ứng dụng công nghệ sinh học, tiêu chuẩn hóa chất lượng, chế biến sâu, chuyển đổi số và truy xuất nguồn gốc. Trong khuôn khổ lễ hội, UBND xã Trà Linh cũng trao 17.710 cây giống Sâm Ngọc Linh cho 88 hộ dân với tổng trị giá hơn 2,57 tỷ đồng."
+    ],
+    "caption": "Được tổ chức thường niên, Lễ hội Sâm Ngọc Linh ngày càng khẳng định vai trò là điểm hẹn của người trồng sâm, giới khoa học, doanh nghiệp, nhà đầu tư và các tổ chức quan tâm đến phát triển ngành dược liệu Việt Nam.",
+    "category": "Văn hóa - Đời sống",
+    "date": "2026-08-03",
+    "dateDisplay": "03/08/2026",
+    "excerpt": "Lễ hội Sâm Ngọc Linh và Dược liệu quốc tế Đà Nẵng 2026 đánh dấu bước chuyển trong chiến lược phát triển ngành dược liệu của Đà Nẵng, từ quảng bá sản vật đặc hữu sang xây dựng chuỗi giá trị gắn với nghiên cứu khoa học, đầu tư, chế biến và hợp tác quốc tế.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "le-hoi-sam-ngoc-linh-2026",
+    "image": "images/le-hoi-sam-ngoc-linh-2026.webp",
+    "place": "Đà Nẵng",
+    "region": "mien-nui",
+    "regionLabel": "Qua miền núi",
+    "related": [
+      {
+        "href": "#bai-duoc-lieu-vung-cao",
+        "text": "Đọc thêm về dược liệu vùng cao tìm đường ra thị trường.",
+        "title": "Dược liệu vùng cao Đà Nẵng tìm đường ra thị trường, mở sinh kế cho người dân"
+      },
+      {
+        "href": "#bai-sinh-ke-vung-cao",
+        "text": "Đọc thêm về hướng sinh kế mới từ lợi thế vùng cao của Đà Nẵng.",
+        "title": "Đà Nẵng mở hướng sinh kế mới từ lợi thế vùng cao"
+      },
+      {
+        "href": "#bai-phuoc-nang-lam-giau",
+        "text": "Đọc thêm về người dân Phước Năng đổi tư duy làm giàu từ nông sản địa phương.",
+        "title": "Đà Nẵng: Người dân Phước Năng đổi tư duy, mở hướng làm giàu"
+      }
+    ],
+    "slug": "bai-le-hoi-sam-ngoc-linh-2026",
+    "sources": [
+      {
+        "name": "Nông nghiệp Hữu cơ VN",
+        "url": "https://nongnghiephuuco.vn/le-hoi-sam-ngoc-linh-va-duoc-lieu-quoc-te-da-nang-2026-16272.html"
+      }
+    ],
+    "title": "Lễ hội Sâm Ngọc Linh và Dược liệu quốc tế Đà Nẵng 2026",
+    "topic": "van-hoa-doi-song"
+  },
+  {
+    "body": [
+      "Sáng 31/7, tiếp tục chương trình kỳ họp thứ tư HĐND TP. Đà Nẵng khóa XI, nhiệm kỳ 2026–2031, nhiều đại biểu đã tập trung thảo luận các giải pháp giảm ùn tắc giao thông trong bối cảnh thành phố bước vào giai đoạn phát triển mới sau khi hợp nhất với tỉnh Quảng Nam.",
+      "Theo các đại biểu, ùn tắc giao thông đang có xu hướng gia tăng tại nhiều tuyến đường như Điện Biên Phủ, Nguyễn Tri Phương – Nguyễn Văn Linh, Lê Duẩn, Trần Phú, khu vực cầu Sông Hàn, cầu Rồng và các nút giao phía Tây sân bay. Nguyên nhân không chỉ đến từ tốc độ gia tăng phương tiện cá nhân mà còn do hạ tầng giao thông chưa theo kịp quy mô phát triển mới, quỹ đất dành cho giao thông và bãi đỗ xe còn hạn chế, trong khi các cơ quan, trường học, bệnh viện và trung tâm thương mại vẫn tập trung chủ yếu ở khu vực lõi đô thị.",
+      "Đại biểu đề xuất Đà Nẵng sớm điều chỉnh quy hoạch theo mô hình đô thị đa cực, từng bước hình thành các trung tâm mới ở phía Tây, Tây Bắc và phía Nam nhằm phân bổ lại dân cư, việc làm và các hoạt động dịch vụ, qua đó giảm áp lực cho khu vực trung tâm. Cùng với đó, thành phố cần ưu tiên phát triển hệ thống giao thông công cộng chất lượng cao như BRT, đường sắt đô thị, xe buýt trung chuyển, các bãi đỗ xe kết hợp trung chuyển và phát triển đô thị theo định hướng giao thông công cộng.",
+      "Một nội dung được nhiều đại biểu quan tâm là ứng dụng công nghệ trong quản lý giao thông: đẩy mạnh sử dụng AI, Big Data và Digital Twin để điều khiển tín hiệu giao thông theo thời gian thực, dự báo lưu lượng phương tiện, quản lý bãi đỗ xe và cung cấp thông tin giao thông cho người dân. Các đại biểu cũng kiến nghị UBND thành phố sớm xây dựng Đề án tổng thể giảm ùn tắc giao thông giai đoạn 2026–2035, đồng thời rà soát, cập nhật quy hoạch giao thông, quy hoạch sử dụng đất và quy hoạch đô thị phù hợp với không gian phát triển mới sau sáp nhập."
+    ],
+    "caption": "Phó Bí thư Thành ủy, Chủ tịch UBND TP. Đà Nẵng Nguyễn Mạnh Hùng (trái) và Phó Bí thư Thành ủy, Chủ tịch Ủy ban MTTQ Việt Nam TP. Đà Nẵng Nguyễn Đình Vĩnh dự phiên thảo luận về các vấn đề giao thông, xây dựng tại Kỳ họp thứ tư HĐND thành phố. (Ảnh: PV)",
+    "category": "Giao thông - Hạ tầng",
+    "date": "2026-08-01",
+    "dateDisplay": "01/08/2026",
+    "excerpt": "Sau khi hợp nhất với Quảng Nam, áp lực giao thông tại khu vực trung tâm Đà Nẵng gia tăng rõ rệt; nhiều đại biểu HĐND đề xuất giải pháp đồng bộ, từ quy hoạch đô thị đa cực đến giao thông công cộng và công nghệ thông minh.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "giam-ap-luc-giao-thong-do-thi",
+    "image": "images/giam-ap-luc-giao-thong-do-thi.webp",
+    "place": "Đà Nẵng",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "related": [
+      {
+        "href": "#bai-thao-nut-that-mat-bang",
+        "text": "Mặt bằng cũng là điểm nghẽn lớn với các dự án giao thông phía Nam Đà Nẵng.",
+        "title": "Đà Nẵng: Tháo \"nút thắt\" mặt bằng cho 3 dự án giao thông phía Nam"
+      },
+      {
+        "href": "#bai-chan-chinh-via-he",
+        "text": "Hạ tầng đô thị Đà Nẵng cũng đang được rà soát, chấn chỉnh trong quá trình thi công.",
+        "title": "Đà Nẵng chấn chỉnh thi công vỉa hè, rà soát nguy cơ ảnh hưởng cây xanh"
+      },
+      {
+        "href": "#bai-quoc-lo-14d",
+        "text": "Một tuyến huyết mạch khác của Đà Nẵng cũng đang được tổ chức lại luồng xe để phục vụ thi công.",
+        "title": "Đà Nẵng thống nhất lộ trình phân luồng xe trên Quốc lộ 14D"
+      }
+    ],
+    "slug": "bai-giam-ap-luc-giao-thong-do-thi",
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Da-Nang-giam-ap-luc-giao-thong-do-thi-d26101.html"
+      }
+    ],
+    "title": "TP. Đà Nẵng: Đẩy nhanh giải pháp giảm áp lực giao thông đô thị",
+    "topic": "giao-thong-ha-tang"
+  },
+  {
+    "id": "sut-lun-quoc-lo-24-deo-vi-o-lak",
+    "slug": "bai-sut-lun-quoc-lo-24-deo-vi-o-lak",
+    "title": "Quảng Ngãi khắc phục điểm sụt lún trên Quốc lộ 24",
+    "category": "Giao thông - Hạ tầng",
+    "topic": "giao-thong-ha-tang",
+    "region": "mien-nui",
+    "regionLabel": "Qua miền núi",
+    "place": "Quảng Ngãi",
+    "date": "2026-07-29",
+    "dateDisplay": "29/07/2026",
+    "excerpt": "Sau hơn 8 tháng kể từ khi xảy ra sụt lún nghiêm trọng, điểm hư hỏng trên Quốc lộ 24, đoạn qua đèo Vi Ô Lắk (xã Kon Plông, tỉnh Quảng Ngãi) đang được triển khai các thủ tục để sớm thi công khắc phục, đảm bảo an toàn giao thông trên tuyến.",
+    "image": "images/sut-lun-quoc-lo-24-deo-vi-o-lak.webp",
+    "caption": "Điểm sạt lở trên Quốc lộ 24, đoạn qua đèo Vi Ô Lắk (Quảng Ngãi), vẫn chưa được khắc phục dứt điểm sau hơn 8 tháng. (Ảnh: Trần Mai)",
+    "featured": false,
+    "body": [
+      "Thông tin tại Hội nghị giao ban công tác báo chí quý II/2026 diễn ra ngày 28/7, ông Phạm Việt Hà, Phó Giám đốc Sở Xây dựng tỉnh Quảng Ngãi cho biết, dự án khắc phục hư hỏng nền, mặt đường đoạn Km76+800 - Km77+154 trên Quốc lộ 24 đã hoàn tất bước lập, phê duyệt dự án và lựa chọn nhà thầu. Hiện các đơn vị đang phối hợp với địa phương thực hiện bồi thường, rà phá bom mìn và chuẩn bị mặt bằng để triển khai thi công, phấn đấu hoàn thành trong năm 2026.",
+      "Đợt mưa lớn kéo dài từ cuối tháng 10 đến đầu tháng 11/2025 do ảnh hưởng của bão số 12 và 13 đã gây sạt trượt nghiêm trọng tại khu vực đèo Vi Ô Lắk. Ta luy âm bị sụt trượt, kết hợp điều kiện địa chất phức tạp và nước ngầm thấm liên tục khiến nền đường bị phá hủy. Sự cố làm một nửa mặt đường bên trái tuyến bị lún, nứt kéo dài khoảng 70 m, điểm sâu nhất khoảng 1,5 m; mặt đường tại vị trí hư hỏng hiện chỉ còn chưa đầy 4 m, không đủ cho hai xe lưu thông cùng lúc.",
+      "Ngay sau khi xảy ra sự cố, đơn vị quản lý tuyến đã triển khai các giải pháp tạm thời như đổ cấp phối gia cố mặt đường, thu dọn đất đá, lắp đặt biển cảnh báo, rào chắn và căng dây phản quang nhằm bảo đảm giao thông. Đồng thời, Sở Xây dựng đã tham mưu UBND tỉnh công bố tình huống khẩn cấp về thiên tai và đề xuất thực hiện dự án theo cơ chế khẩn cấp. Tuy nhiên, cấp có thẩm quyền thống nhất triển khai dự án theo trình tự đầu tư công; đến ngày 12/6/2026, UBND tỉnh Quảng Ngãi mới phê duyệt chủ trương đầu tư dự án khắc phục với tổng mức đầu tư hơn 18 tỷ đồng.",
+      "Theo ông Phạm Việt Hà, việc thực hiện theo quy trình đầu tư công khiến tiến độ xử lý kéo dài hơn dự kiến. Quốc lộ 24 là tuyến giao thông huyết mạch kết nối khu vực đồng bằng với vùng phía tây tỉnh Quảng Ngãi, đồng thời nối Quảng Ngãi với khu vực Tây Nguyên. Đoạn qua đèo Vi Ô Lắk có địa hình đèo dốc, nhiều khúc cua, thường xuyên xuất hiện sương mù nên việc tồn tại điểm sụt lún trong thời gian dài đã ảnh hưởng lớn đến việc đi lại, vận chuyển hàng hóa và tiềm ẩn nguy cơ mất an toàn giao thông, đặc biệt khi mùa mưa đang đến gần."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [
+      {
+        "title": "Quảng Ngãi: Nguy cơ mất an toàn giao thông do nứt tường chắn, sạt lở Quốc lộ 24C",
+        "href": "#bai-nut-tuong-chan-24c",
+        "text": "Một điểm mất an toàn khác trên Quốc lộ 24C do nứt tường chắn và sạt lở."
+      },
+      {
+        "title": "Đường lên vùng cao sau mùa mưa",
+        "href": "#bai-duong-vung-cao",
+        "text": "Hư hỏng trên một số tuyến đường lên vùng cao sau mùa mưa và cách địa phương ưu tiên sửa chữa."
+      },
+      {
+        "title": "Đà Nẵng thống nhất lộ trình phân luồng xe trên Quốc lộ 14D",
+        "href": "#bai-quoc-lo-14d",
+        "text": "Đọc thêm về tuyến Quốc lộ 14D nối vùng cao phía Tây Đà Nẵng với cửa khẩu Nam Giang."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Da-Nang-xanh-hoa-giao-thong-d24084.html"
+      }
+    ]
+  },
+  {
+    "body": [
+      "Ngày 27/7, UBND TP. Đà Nẵng yêu cầu các sở, ngành, địa phương và đơn vị liên quan tập trung tháo gỡ các vướng mắc, đẩy nhanh tiến độ dự án đường và cầu ĐH7 qua sông Vĩnh Điện (phường Điện Bàn Bắc). Đây là một trong 21 cây cầu trên địa bàn thành phố nhiều năm rơi vào tình trạng “cầu chờ đường” do đường dẫn chưa được hoàn thiện.",
+      "Theo chỉ đạo của Phó Chủ tịch UBND TP. Đà Nẵng Trần Nam Hưng, các nhà thầu phải triển khai thi công ngay tại những vị trí đã được bàn giao mặt bằng, chậm nhất từ ngày 1/8. Đối với các vị trí còn vướng mắc, các đơn vị chức năng được yêu cầu hoàn tất hồ sơ, thủ tục bồi thường, giải phóng mặt bằng đối với 10 trường hợp còn lại, bảo đảm bàn giao toàn bộ mặt bằng trước ngày 20/8; nếu người dân vẫn không chấp hành sau khi đã thực hiện đầy đủ chính sách, địa phương phải triển khai thủ tục cưỡng chế thu hồi đất.",
+      "Theo báo cáo của chủ đầu tư, dự án đường và cầu ĐH7 qua sông Vĩnh Điện hiện đã hoàn thành khoảng 93% khối lượng, nhưng gần 350 m đường dẫn vẫn chưa thể thi công do còn vướng 11 hồ sơ giải phóng mặt bằng. Không chỉ riêng cầu ĐH7, cầu Bình Sa – Bình Hải cũng đang gặp tình trạng tương tự khi phần cầu đã hoàn thành nhưng đường dẫn mới đạt khoảng 39% khối lượng vì còn ba hộ dân chưa bàn giao mặt bằng.",
+      "Theo Sở Xây dựng Đà Nẵng, trên địa bàn hiện có 21 cây cầu đang trong tình trạng “chờ đường” ở nhiều mức độ khác nhau: 2 cầu đã đưa vào khai thác nhưng hệ thống đường kết nối chưa phù hợp quy hoạch; 11 cầu đã hoàn thành phần cầu nhưng đường dẫn chưa hoàn thiện nên chưa thể lưu thông; 8 cầu còn đang thi công, trong đó tiến độ phần đường dẫn chậm hơn phần cầu chính. Thành phố yêu cầu kiểm điểm trách nhiệm người đứng đầu nếu để chậm bàn giao mặt bằng."
+    ],
+    "caption": "Phần đường dẫn cầu ĐH7 vẫn chưa thể hoàn thiện do vướng công tác giải phóng mặt bằng. (Ảnh: Lê Trung)",
+    "category": "Giao thông - Hạ tầng",
+    "date": "2026-07-28",
+    "dateDisplay": "28/07/2026",
+    "excerpt": "Sau nhiều năm chưa thể hoàn thiện do vướng mặt bằng, dự án đường và cầu ĐH7 qua sông Vĩnh Điện được yêu cầu thi công trở lại từ ngày 1/8, hoàn tất giải phóng mặt bằng trước ngày 20/8.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "cau-duong-dh7-vinh-dien",
+    "image": "images/cau-duong-dh7-vinh-dien.webp",
+    "place": "Đà Nẵng",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "related": [
+      {
+        "href": "#bai-nut-giao-tri-binh-dung-quat",
+        "text": "Một công trình giao thông khác cũng từng dang dở nhiều năm trước khi sẵn sàng thông xe.",
+        "title": "Nút giao Trì Bình - Dung Quất sẵn sàng thông xe sau 8 năm dang dở"
+      },
+      {
+        "href": "#bai-quoc-lo-14d",
+        "text": "Một tuyến huyết mạch khác của Đà Nẵng cũng đang được tổ chức lại luồng xe để phục vụ thi công.",
+        "title": "Đà Nẵng thống nhất lộ trình phân luồng xe trên Quốc lộ 14D"
+      },
+      {
+        "href": "#bai-chan-chinh-via-he",
+        "text": "Hạ tầng đô thị Đà Nẵng cũng đang được rà soát, chấn chỉnh trong quá trình thi công.",
+        "title": "Đà Nẵng chấn chỉnh thi công vỉa hè, rà soát nguy cơ ảnh hưởng cây xanh"
+      }
+    ],
+    "slug": "bai-cau-duong-dh7-vinh-dien",
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Da-Nang-an-toan-giao-thong-thang-7-giam-sau-ca-3-tieu-chi-d24071.html"
+      }
+    ],
+    "title": "Đà Nẵng: Đẩy nhanh tiến độ cầu và đường ĐH7 qua sông Vĩnh Điện",
+    "topic": "giao-thong-ha-tang"
+  },
+  {
+    "id": "hoi-doanh-nghiep-khoi-nghiep-doi-moi-sang-tao",
+    "slug": "bai-hoi-doanh-nghiep-khoi-nghiep-doi-moi-sang-tao",
+    "title": "Đà Nẵng: Thành lập Hội Doanh Nghiệp - Khởi nghiệp Đổi mới sáng tạo",
+    "category": "Doanh nghiệp, Doanh nhân",
+    "topic": "doanh-nghiep-doanh-nhan",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "place": "An Thắng, Đà Nẵng",
+    "date": "2026-07-28",
+    "dateDisplay": "28/07/2026",
+    "excerpt": "Ngày 28/7, UBND phường An Thắng, TP Đà Nẵng tổ chức Đại hội và công bố thành lập Hội Doanh Nghiệp - Khởi nghiệp Đổi mới sáng tạo nhằm hỗ trợ doanh nghiệp phát triển bền vững.",
+    "image": "images/hoi-doanh-nghiep-khoi-nghiep-doi-moi-sang-tao.webp",
+    "caption": "Ông Đặng Công Nhiên, Chủ tịch UBND phường An Thắng (trái) trao quyết định thành lập hội.",
+    "featured": false,
+    "body": [
+      "Đến cuối năm 2025, phường An Thắng có 196 doanh nghiệp, chi nhánh và văn phòng đại diện, hơn 1.816 hộ kinh doanh, cá thể, cùng các hợp tác xã, tổ hợp tác và cá nhân đang triển khai các mô hình khởi nghiệp trên nhiều lĩnh vực như thương mại, dịch vụ, sản xuất, công nghiệp, nông nghiệp công nghệ cao và thương mại điện tử.",
+      "Tuy nhiên, phần lớn doanh nghiệp có quy mô nhỏ và siêu nhỏ; năng lực quản trị, ứng dụng khoa học - công nghệ và chuyển đổi số còn hạn chế; khả năng tiếp cận vốn, thị trường, nguồn nhân lực chất lượng cao và các chương trình hỗ trợ của Nhà nước chưa đồng đều. Hoạt động liên kết giữa các doanh nghiệp còn chưa chặt chẽ; việc chia sẻ kinh nghiệm, kết nối cung cầu, xúc tiến thương mại và hỗ trợ khởi nghiệp chưa có một đầu mối đủ mạnh để điều phối.",
+      "Xuất phát từ yêu cầu thực tiễn đó, Hội Doanh nghiệp - Khởi nghiệp sáng tạo phường An Thắng được thành lập với vai trò là tổ chức xã hội - nghề nghiệp tập hợp doanh nghiệp, hợp tác xã, hộ kinh doanh, doanh nhân và các cá nhân khởi nghiệp trên địa bàn; là cầu nối giữa doanh nghiệp với cấp ủy, chính quyền và các cơ quan quản lý nhà nước; đồng thời là diễn đàn để hội viên giao lưu, hợp tác, chia sẻ kinh nghiệm, hỗ trợ lẫn nhau trong sản xuất, kinh doanh và khởi nghiệp.",
+      "Tại đại hội, Đoàn Chủ tịch đã thông qua dự thảo điều lệ, phương hướng, nhiệm vụ hoạt động của Hội; ông Đoàn Công Huy được bầu làm Chủ tịch Hội nhiệm kỳ 2026-2031. Hội còn đóng vai trò đầu mối kết nối với các hiệp hội doanh nghiệp, tổ chức hỗ trợ khởi nghiệp, viện nghiên cứu, trường đại học, ngân hàng, quỹ đầu tư và các đối tác trong và ngoài thành phố nhằm huy động nguồn lực hỗ trợ doanh nghiệp phát triển, thúc đẩy đổi mới sáng tạo và chuyển đổi số."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [
+      {
+        "title": "Chu Lai mở rộng dư địa tăng trưởng, tạo động lực mới cho kinh tế phía Nam Đà Nẵng",
+        "href": "#bai-chu-lai-tang-truong",
+        "text": "Chu Lai mở rộng dư địa tăng trưởng, tạo động lực mới cho kinh tế phía Nam Đà Nẵng."
+      },
+      {
+        "title": "Đà Nẵng kết nối giao thương, mở rộng đầu ra cho nông sản và sản phẩm OCOP",
+        "href": "#bai-ket-noi-giao-thuong-ocop",
+        "text": "Đà Nẵng kết nối giao thương, mở rộng đầu ra cho nông sản và sản phẩm OCOP trên địa bàn."
+      },
+      {
+        "title": "Vịnh An Hòa trở thành tâm điểm của thị trường bất động sản ở Đà Nẵng",
+        "href": "#bai-vinh-an-hoa-bds",
+        "text": "Thị trường bất động sản khu vực Vịnh An Hòa đang ghi nhận nhiều chuyển động mới."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Da-Nang-Thanh-lap-Hoi-Doanh-Nghiep---Khoi-nghiep-Doi-moi-sang-tao-d24074.html"
+      }
+    ]
+  },
+  {
+    "id": "nut-giao-14b-cao-toc",
+    "slug": "bai-nut-giao-14b-cao-toc",
+    "title": "Đà Nẵng tăng tốc thi công nút giao 537 tỷ đồng",
+    "category": "Giao thông - Hạ tầng",
+    "topic": "giao-thong-ha-tang",
+    "region": "mien-nui",
+    "regionLabel": "Qua miền núi",
+    "place": "Bà Nà, Đà Nẵng",
+    "date": "2026-07-27",
+    "dateDisplay": "27/07/2026",
+    "excerpt": "Hàng trăm kỹ sư, công nhân đang tăng tốc thi công nút giao Quốc lộ 14B với cao tốc Đà Nẵng - Quảng Ngãi, phấn đấu hoàn thành các hạng mục trọng điểm trước cuối năm dù thiếu nguồn đá cấp phối.",
+    "image": "images/nut-giao-14b-cao-toc.webp",
+    "caption": "Đẩy nhanh tiến độ tại nút giao. Ảnh: Đông Hà",
+    "featured": false,
+    "body": [
+      "Những ngày cuối tháng 7, công trường dự án nút giao giữa Quốc lộ 14B và cao tốc Đà Nẵng - Quảng Ngãi (xã Bà Nà, TP Đà Nẵng) duy trì thi công liên tục trên nhiều mũi với hàng trăm kỹ sư, công nhân cùng nhiều thiết bị nhằm đẩy nhanh tiến độ.",
+      "Dự án có tổng mức đầu tư hơn 537 tỷ đồng, khởi công tháng 12/2025, thời gian thi công 18 tháng. Theo nhà thầu, khối lượng toàn dự án hiện đạt khoảng 50%, trong đó phần cầu đạt 75%. Mục tiêu là hoàn thành cầu vượt Quốc lộ 14B và tuyến mở rộng nhánh Hòa Liên – Quảng Ngãi trước ngày 31/12 để phục vụ phân luồng giao thông.",
+      "Khó khăn lớn nhất hiện nay là thiếu đá cấp phối do nhiều mỏ đá chưa được gia hạn hoặc cấp phép khai thác trở lại, ảnh hưởng tiến độ các hạng mục đường. Dự án xây dựng cầu vượt Quốc lộ 14B, mở rộng các nhánh kết nối, đường gom dân sinh và hạ tầng kỹ thuật đồng bộ.",
+      "Khi hoàn thành, công trình sẽ góp phần giảm ùn tắc, nâng cao an toàn giao thông và tăng cường kết nối giữa cao tốc Đà Nẵng - Quảng Ngãi với Quốc lộ 14B và khu vực Tây Nguyên."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [
+      {
+        "title": "Nút giao Trì Bình - Dung Quất sẵn sàng thông xe sau 8 năm dang dở",
+        "href": "#bai-nut-giao-tri-binh-dung-quat",
+        "text": "Một nút giao khác trên trục cao tốc Đà Nẵng - Quảng Ngãi cũng vừa sẵn sàng thông xe."
+      },
+      {
+        "title": "Đà Nẵng thống nhất lộ trình phân luồng xe trên Quốc lộ 14D",
+        "href": "#bai-quoc-lo-14d",
+        "text": "Đọc thêm về tuyến Quốc lộ 14D nối vùng cao phía Tây Đà Nẵng với cửa khẩu Nam Giang."
+      },
+      {
+        "title": "Đường lên vùng cao sau mùa mưa",
+        "href": "#bai-duong-vung-cao",
+        "text": "Hư hỏng trên một số tuyến đường lên vùng cao sau mùa mưa và cách địa phương ưu tiên sửa chữa."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Da-Nang-ngan-ngua-un-tac-tren-cac-tuyen-duong-cua-ngo-d24062.html"
+      }
+    ]
+  },
+  {
+    "id": "khoi-cong-duong-tieu-la",
+    "slug": "bai-khoi-cong-duong-tieu-la",
+    "title": "Đà Nẵng khởi công dự án đường Tiểu La sau nhiều năm vướng mắc",
+    "category": "Giao thông - Hạ tầng",
+    "topic": "giao-thong-ha-tang",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "place": "Thăng Bình, Đà Nẵng",
+    "date": "2026-07-24",
+    "dateDisplay": "24/07/2026",
+    "excerpt": "Sau nhiều năm vướng mắc về giải phóng mặt bằng và điều chỉnh quy mô đầu tư, dự án đường Tiểu La (đoạn Tư Thiết – Bình Quý, xã Thăng Bình) chính thức khởi công với tổng vốn gần 26,5 tỷ đồng.",
+    "image": "images/khoi-cong-duong-tieu-la.webp",
+    "caption": "Lãnh đạo TP. Đà Nẵng cùng đại diện các sở, ngành và địa phương thực hiện nghi thức khởi công dự án đường Tiểu La (đoạn Tư Thiết – Bình Quý). (Ảnh: Tấn Việt)",
+    "featured": false,
+    "body": [
+      "Sáng 24/7, UBND xã Thăng Bình tổ chức lễ khởi công dự án đường Tiểu La, đoạn Tư Thiết – Bình Quý, với sự tham dự của lãnh đạo thành phố, các sở, ngành cùng đông đảo người dân địa phương. Dự án dài khoảng 840 m, nền đường rộng 14,5 m, mặt đường bê tông nhựa, kết hợp hệ thống vỉa hè, mương thoát nước và các hạng mục hạ tầng đồng bộ. Tổng mức đầu tư gần 26,5 tỷ đồng từ ngân sách xã Thăng Bình, thi công trong 240 ngày.",
+      "Đây là dự án từng trải qua nhiều lần điều chỉnh. Ban đầu, công trình được phê duyệt chủ trương đầu tư từ năm 2020 với tổng vốn gần 20 tỷ đồng, nhưng quá trình thực hiện gặp nhiều khó khăn, đặc biệt là công tác bồi thường, giải phóng mặt bằng. Đến năm 2025, quy mô dự án từng được điều chỉnh giảm, mặt cắt ngang từ 14,5 m xuống còn 9,5 m, tổng vốn còn hơn 7,4 tỷ đồng.",
+      "Sau khi mô hình chính quyền địa phương hai cấp được triển khai, UBND xã Thăng Bình tổ chức lấy ý kiến người dân trong khu vực dự án. Phần lớn các hộ dân mong muốn giữ nguyên quy mô mặt cắt 14,5 m như phương án ban đầu để bảo đảm tầm nhìn phát triển lâu dài. Trên cơ sở đồng thuận của người dân, địa phương đã điều chỉnh chủ trương đầu tư và phê duyệt lại dự án với quy mô ban đầu, nâng tổng mức đầu tư lên gần 26,5 tỷ đồng.",
+      "Dự án ảnh hưởng đến 165 thửa đất; đến nay địa phương đã phê duyệt phương án bồi thường, hỗ trợ đối với 150 thửa đất, 15 trường hợp còn lại đang hoàn thiện hồ sơ. Khi hoàn thành, tuyến đường được kỳ vọng tạo diện mạo mới cho khu vực, tăng khả năng kết nối giao thông và mở ra dư địa phát triển cho địa phương."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [
+      {
+        "title": "Đường lên vùng cao sau mùa mưa",
+        "href": "#bai-duong-vung-cao",
+        "text": "Hư hỏng trên một số tuyến đường lên vùng cao sau mùa mưa và cách địa phương ưu tiên sửa chữa."
+      },
+      {
+        "title": "Đà Nẵng mở hướng sinh kế mới từ lợi thế vùng cao",
+        "href": "#bai-sinh-ke-vung-cao",
+        "text": "Vùng cao Đà Nẵng mở hướng sinh kế mới từ lợi thế sẵn có của địa phương."
+      },
+      {
+        "title": "Quảng Ngãi: Nguy cơ mất an toàn giao thông do nứt tường chắn, sạt lở Quốc lộ 24C",
+        "href": "#bai-nut-tuong-chan-24c",
+        "text": "Một điểm mất an toàn khác trên Quốc lộ 24C do nứt tường chắn và sạt lở."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Da-Nang-siet-kiem-tra-cho-qua-kho-qua-tai-d24047.html"
+      }
+    ]
+  },
+  {
+    "body": [
+      "Giữa không gian mộc mạc của chợ Túy Loan, Đà Nẵng, Phiên chợ quê Hòa Vang lần thứ 2 mang đến bức tranh đậm chất làng quê với nhiều sản vật địa phương. Được tổ chức vào tối 18/7, phiên chợ quy tụ hàng chục gian hàng giới thiệu sản phẩm OCOP, nông sản, dược liệu, đặc sản và sản phẩm làng nghề của Hòa Vang cùng nhiều địa phương trên địa bàn thành phố Đà Nẵng.",
+      "Khác với mô hình hội chợ thương mại thông thường, phiên chợ mang đến không gian đậm chất quê với những món ăn dân dã được chế biến tại chỗ, các hoạt động trải nghiệm nghề truyền thống và chương trình nghệ thuật mang đậm bản sắc văn hóa địa phương. Tại gian hàng thôn Bồ Bản, những đòn bánh tét, bánh ít lá gai, bánh dừa được liên tục bổ sung để phục vụ khách; gian hàng xã Sông Vàng thu hút khách với chè dây, măng rừng, đậu đen xanh lòng, bánh sừng trâu, mật ong và nhiều dược liệu bản địa.",
+      "Theo ông Lê Phú Nguyện, Chủ tịch UBND xã Hòa Vang, mục tiêu của phiên chợ không dừng ở mua bán mà hướng tới xây dựng không gian giao thương ổn định giữa các địa phương, thúc đẩy liên kết sản xuất - tiêu thụ và từng bước hình thành chuỗi giá trị cho nông sản. Địa phương kỳ vọng Hòa Vang sẽ trở thành cửa ngõ kết nối giữa khu vực đô thị với vùng phía tây thành phố.",
+      "Phiên chợ còn mang đến chuỗi chương trình nghệ thuật, trình diễn múa Tung tung da dá, Liên hoan Tiếng hát Hoa phượng đỏ, trò chơi dân gian và nhiều hoạt động trải nghiệm nghề truyền thống, thu hút cả du khách quốc tế. Theo kế hoạch, Phiên chợ quê Hòa Vang sẽ được tổ chức định kỳ vào tối thứ Bảy tuần đầu tiên hằng tháng, mỗi kỳ mang một chủ đề riêng gắn với sản phẩm đặc trưng của từng địa phương."
+    ],
+    "caption": "Đặc sản quê nhà từ Phiên chợ quê Hòa Vang, Đà Nẵng níu chân du khách.",
+    "category": "Nông nghiệp - Môi trường",
+    "date": "2026-07-23",
+    "dateDisplay": "23/07/2026",
+    "excerpt": "Phiên chợ quê Hòa Vang lần thứ 2 mang đến bức tranh đậm chất làng quê với nhiều sản vật địa phương, không chỉ là hoạt động xúc tiến thương mại mà còn góp phần quảng bá văn hóa bản địa và thúc đẩy phát triển kinh tế nông thôn.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "phien-cho-que-hoa-vang",
+    "image": "images/phien-cho-que-hoa-vang.webp",
+    "place": "Hòa Vang",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "related": [
+      {
+        "href": "#bai-ket-noi-giao-thuong-ocop",
+        "text": "Đọc thêm về cách Đà Nẵng mở rộng đầu ra cho nông sản và sản phẩm OCOP.",
+        "title": "Đà Nẵng kết nối giao thương, mở rộng đầu ra cho nông sản và sản phẩm OCOP"
+      },
+      {
+        "href": "#bai-nong-nghiep-tuan-hoan",
+        "text": "Đọc thêm về nông nghiệp tuần hoàn kết nối nghiên cứu với thị trường.",
+        "title": "Nông nghiệp tuần hoàn: Kết nối nghiên cứu với thị trường"
+      },
+      {
+        "href": "#bai-tien-phuoc",
+        "text": "Đọc thêm về những khu vườn xanh nâng giá trị ở Tiên Phước.",
+        "title": "Qua những khu vườn ở Tiên Phước"
+      }
+    ],
+    "slug": "bai-phien-cho-que-hoa-vang",
+    "sources": [
+      {
+        "name": "Nông nghiệp Hữu cơ VN",
+        "url": "https://nongnghiephuuco.vn/lan-toa-van-hoa-ban-dia-va-gia-tri-nong-san-tu-phien-cho-que-hoa-vang-16037.html"
+      }
+    ],
+    "title": "Lan tỏa văn hóa bản địa và giá trị nông sản từ Phiên chợ quê Hòa Vang",
+    "topic": "nong-nghiep-moi-truong"
+  },
+  {
+    "body": [
+      "Bộ Xây dựng vừa có văn bản gửi Ủy ban Dân nguyện và Giám sát của Quốc hội cùng Đoàn đại biểu Quốc hội TP. Đà Nẵng, trả lời kiến nghị của cử tri sau Kỳ họp thứ Nhất, Quốc hội khóa XVI liên quan đến việc nâng cấp Quốc lộ 14G. Kiến nghị được chuyển đến theo Công văn số 498/UBDNGS16 ngày 12/6/2026.",
+      "Theo nội dung kiến nghị, cử tri đề xuất Bộ Xây dựng và các cơ quan liên quan quan tâm đẩy nhanh việc đầu tư, cải tạo Quốc lộ 14G, đoạn từ Túy Loan đến xã Đông Giang. Đây là tuyến đường giữ vai trò quan trọng trong kết nối khu vực miền núi với trung tâm thành phố, phục vụ nhu cầu đi lại, vận chuyển hàng hóa, phát triển kinh tế – xã hội, du lịch và công tác cứu hộ, cứu nạn trong mùa mưa bão.",
+      "Trả lời kiến nghị, Bộ Xây dựng cho biết thống nhất với chủ trương đầu tư nâng cấp tuyến Quốc lộ 14G. Theo Bộ, việc cải tạo tuyến đường sẽ góp phần tạo điều kiện đi lại thuận lợi, nâng cao an toàn giao thông cho người và phương tiện, đặc biệt trong điều kiện thời tiết cực đoan, đồng thời tăng cường bảo đảm quốc phòng, an ninh trên địa bàn.",
+      "Tuy nhiên, Bộ Xây dựng cũng nhấn mạnh, theo quy định hiện hành, Quốc lộ 14G thuộc thẩm quyền quản lý và đầu tư của chính quyền địa phương. Vì vậy, UBND TP. Đà Nẵng cần chủ động nghiên cứu, cân đối và bố trí nguồn vốn ngân sách địa phương để triển khai dự án theo quy định; trường hợp gặp khó khăn về nguồn lực, thành phố phối hợp với Bộ Tài chính và các cơ quan liên quan để báo cáo cấp có thẩm quyền xem xét, hỗ trợ từ ngân sách Trung ương."
+    ],
+    "caption": "Quốc lộ 14G xuất hiện nhiều điểm sạt lở sau các đợt mưa lớn cuối năm 2025. (Ảnh: X.D)",
+    "category": "Giao thông - Hạ tầng",
+    "date": "2026-07-22",
+    "dateDisplay": "22/07/2026",
+    "excerpt": "Bộ Xây dựng thống nhất chủ trương nâng cấp Quốc lộ 14G đoạn Túy Loan – Đông Giang, đồng thời đề nghị Đà Nẵng chủ động cân đối ngân sách địa phương để triển khai dự án.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "quoc-lo-14g-nang-cap",
+    "image": "images/quoc-lo-14g-nang-cap.webp",
+    "place": "Đà Nẵng",
+    "region": "mien-nui",
+    "regionLabel": "Qua miền núi",
+    "related": [
+      {
+        "href": "#bai-duong-vung-cao",
+        "text": "Hư hỏng trên các tuyến đường miền núi sau mùa mưa và cách địa phương ưu tiên sửa chữa.",
+        "title": "Đường lên vùng cao sau mùa mưa"
+      },
+      {
+        "href": "#bai-quoc-lo-14d",
+        "text": "Một tuyến quốc lộ miền núi khác của Đà Nẵng cũng đang được tổ chức lại luồng xe để phục vụ thi công.",
+        "title": "Đà Nẵng thống nhất lộ trình phân luồng xe trên Quốc lộ 14D"
+      },
+      {
+        "href": "#bai-sinh-ke-vung-cao",
+        "text": "Hạ tầng giao thông tốt hơn đang mở ra hướng sinh kế mới cho người dân vùng cao.",
+        "title": "Đà Nẵng mở hướng sinh kế mới từ lợi thế vùng cao"
+      }
+    ],
+    "slug": "bai-quoc-lo-14g-nang-cap",
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Da-Nang-an-toan-giao-thong-cho-hoc-sinh-d24033.html"
+      }
+    ],
+    "title": "Bộ Xây dựng đề nghị Đà Nẵng sớm bố trí vốn nâng cấp Quốc lộ 14G",
+    "topic": "giao-thong-ha-tang"
+  },
+  {
+    "body": [
+      "Chiều 21/7, lãnh đạo xã Hiệp Đức (TP. Đà Nẵng) đến thăm, động viên cán bộ, kỹ sư và công nhân đang thi công dự án cầu Tân Bình, đồng thời yêu cầu các đơn vị tập trung đẩy nhanh tiến độ để thông xe kỹ thuật trước ngày 30/9/2026.",
+      "Tại công trường, lãnh đạo xã ghi nhận tinh thần làm việc của đội ngũ cán bộ, kỹ sư, công nhân đã nỗ lực vượt qua điều kiện thời tiết nắng nóng, duy trì thi công liên tục nhằm bảo đảm tiến độ dự án. Địa phương đề nghị đơn vị thi công tiếp tục bố trí nhân lực, máy móc hợp lý, thực hiện nghiêm các quy định về an toàn lao động, chăm lo sức khỏe người lao động và bảo đảm chất lượng công trình.",
+      "Theo Ban Quản lý dự án đầu tư xây dựng xã Hiệp Đức, công tác giải phóng mặt bằng đã hoàn tất, tạo điều kiện để các hạng mục được triển khai đồng bộ. Đơn vị thi công cam kết hoàn thành thông xe kỹ thuật cầu Tân Bình trước ngày 30/9/2026, đồng thời phấn đấu hoàn thành toàn bộ dự án và đưa công trình vào khai thác cuối năm 2026.",
+      "Dự án cầu Tân Bình và đường tránh Quốc lộ 14E được UBND tỉnh Quảng Nam (cũ) phê duyệt vào tháng 11/2021, có tổng chiều dài 3,41 km với tổng mức đầu tư 280 tỷ đồng, khởi công từ tháng 4/2022. Sau khi hoàn thành, dự án sẽ góp phần hoàn thiện mạng lưới giao thông trên địa bàn, mở rộng không gian phát triển khu vực Tân Bình, tăng cường kết nối giữa các địa phương khu vực trung du, miền núi phía Tây với trung tâm TP. Đà Nẵng."
+    ],
+    "caption": "Lãnh đạo xã Hiệp Đức trao quà động viên cán bộ, kỹ sư và công nhân đang thi công dự án cầu Tân Bình, khích lệ tinh thần đẩy nhanh tiến độ công trình.",
+    "category": "Giao thông - Hạ tầng",
+    "date": "2026-07-22",
+    "dateDisplay": "22/07/2026",
+    "excerpt": "Lãnh đạo xã Hiệp Đức yêu cầu đẩy nhanh tiến độ cầu Tân Bình để thông xe kỹ thuật trước 30/9/2026, hoàn thành toàn bộ dự án và đưa vào khai thác cuối năm 2026.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "cau-tan-binh-thong-xe",
+    "image": "images/cau-tan-binh-thong-xe.webp",
+    "place": "Hiệp Đức",
+    "region": "mien-nui",
+    "regionLabel": "Qua miền núi",
+    "related": [
+      {
+        "href": "#bai-duong-vung-cao",
+        "text": "Hư hỏng trên các tuyến đường miền núi sau mùa mưa và cách địa phương ưu tiên sửa chữa.",
+        "title": "Đường lên vùng cao sau mùa mưa"
+      },
+      {
+        "href": "#bai-nut-giao-tri-binh-dung-quat",
+        "text": "Một công trình giao thông khác cũng từng dang dở nhiều năm trước khi sẵn sàng thông xe.",
+        "title": "Nút giao Trì Bình - Dung Quất sẵn sàng thông xe sau 8 năm dang dở"
+      },
+      {
+        "href": "#bai-quoc-lo-14d",
+        "text": "Một tuyến huyết mạch khác của miền Trung cũng đang được tổ chức lại luồng xe để phục vụ thi công.",
+        "title": "Đà Nẵng thống nhất lộ trình phân luồng xe trên Quốc lộ 14D"
+      }
+    ],
+    "slug": "bai-cau-tan-binh-thong-xe",
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Da-Nang-cau-Tan-Binh-du-kien-thong-xe-truoc-30-4-d24031.html"
+      }
+    ],
+    "title": "Đà Nẵng phấn đấu thông xe kỹ thuật cầu Tân Bình trước ngày 30/9",
+    "topic": "giao-thong-ha-tang"
+  },
+  {
+    "id": "duong-ven-bien-dung-quat-sa-huynh",
+    "slug": "bai-duong-ven-bien-dung-quat-sa-huynh",
+    "title": "Quảng Ngãi đầu tư 6.000 tỷ đồng hoàn thiện tuyến đường ven biển kết nối Gia Lai",
+    "category": "Giao thông - Hạ tầng",
+    "topic": "giao-thong-ha-tang",
+    "region": "mien-bien",
+    "regionLabel": "Ra phía biển",
+    "place": "Quảng Ngãi",
+    "date": "2026-07-21",
+    "dateDisplay": "21/07/2026",
+    "excerpt": "Tỉnh Quảng Ngãi đã thông qua chủ trương đầu tư dự án đường ven biển Dung Quất – Sa Huỳnh giai đoạn III với tổng mức đầu tư khoảng 6.000 tỷ đồng từ nguồn vốn ngân sách Trung ương.",
+    "image": "images/duong-ven-bien-dung-quat-sa-huynh.webp",
+    "caption": "Tuyến đường ven biển tỉnh Quảng Ngãi.",
+    "featured": false,
+    "body": [
+      "Tại Kỳ họp thứ 5 diễn ra trong hai ngày 17 và 18/7, HĐND tỉnh Quảng Ngãi đã thông qua Nghị quyết về chủ trương đầu tư dự án đường ven biển Dung Quất – Sa Huỳnh giai đoạn III. Dự án do Ban Quản lý dự án đầu tư xây dựng các công trình giao thông tỉnh Quảng Ngãi làm chủ đầu tư, thuộc nhóm A với tổng mức đầu tư khoảng 6.000 tỷ đồng từ nguồn vốn ngân sách Trung ương, thời gian thực hiện dự kiến trong giai đoạn 2026–2030.",
+      "Tuyến đường có chiều dài khoảng 32,6 km, đi qua các địa phương gồm Lân Phong, Trà Câu, Đức Phổ, Khánh Cường và Sa Huỳnh. Điểm đầu kết nối với đoạn cuối của dự án đường ven biển Dung Quất – Sa Huỳnh giai đoạn IIb tại xã Lân Phong, điểm cuối nối với dự án đường ven biển đoạn cầu Thiện Chánh đi Quảng Ngãi của tỉnh Gia Lai tại khu vực ranh giới hai tỉnh. Theo quy hoạch, nền đường rộng từ 22 đến 41 m, mặt đường rộng từ 12 đến 16 m.",
+      "Dự án sẽ đầu tư đồng bộ các hạng mục như nền, mặt đường, cầu, cống, nút giao thông, hệ thống thoát nước, công trình bảo đảm an toàn giao thông, dải phân cách và cảnh quan. Hệ thống điện chiếu sáng, vỉa hè, cây xanh sẽ được bố trí tại các đoạn qua khu dân cư, khu đô thị và những vị trí cần thiết. Việc triển khai giai đoạn III nhằm từng bước hoàn thiện toàn tuyến đường ven biển Dung Quất – Sa Huỳnh theo quy hoạch, hình thành trục giao thông ven biển liên tục giữa Quảng Ngãi và Gia Lai.",
+      "Khi hoàn thành, tuyến đường được kỳ vọng đáp ứng nhu cầu vận tải, thúc đẩy phát triển kinh tế biển, du lịch và dịch vụ; đồng thời mở rộng không gian phát triển đô thị ven biển, tạo điều kiện hình thành các trung tâm logistics, phân phối hàng hóa và các khu vực phát triển du lịch dọc hành lang ven biển. Bên cạnh ý nghĩa về phát triển kinh tế - xã hội, dự án còn góp phần nâng cao năng lực ứng phó thiên tai, cứu hộ cứu nạn và tăng cường khả năng cơ động của lực lượng chức năng trong công tác quản lý, tuần tra và bảo vệ khu vực ven biển."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [
+      {
+        "title": "Nút giao Trì Bình - Dung Quất sẵn sàng thông xe sau 8 năm dang dở",
+        "href": "#bai-nut-giao-tri-binh-dung-quat",
+        "text": "Một nút giao khác trên trục cao tốc Đà Nẵng - Quảng Ngãi cũng vừa sẵn sàng thông xe."
+      },
+      {
+        "title": "Chả cá Lý Sơn, chuyện từ mẻ cá tươi",
+        "href": "#bai-ly-son",
+        "text": "Chả cá Lý Sơn, chuyện từ mẻ cá tươi giữa vùng biển đảo Quảng Ngãi."
+      },
+      {
+        "title": "Chu Lai mở rộng dư địa tăng trưởng, tạo động lực mới cho kinh tế phía Nam Đà Nẵng",
+        "href": "#bai-chu-lai-tang-truong",
+        "text": "Chu Lai mở rộng dư địa tăng trưởng, tạo động lực mới cho kinh tế phía Nam Đà Nẵng."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Quang-Ngai-lam-duong-ven-bien-hon-6-000-ty-dong-d24020.html"
+      }
+    ]
+  },
+  {
+    "id": "ga-duong-sat-toc-do-cao-nut-giao-14b",
+    "slug": "bai-ga-duong-sat-toc-do-cao-nut-giao-14b",
+    "title": "Đà Nẵng đề xuất chuyển ga đường sắt tốc độ cao về nút giao Quốc lộ 14B",
+    "category": "Giao thông - Hạ tầng",
+    "topic": "giao-thong-ha-tang",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "place": "Đà Nẵng",
+    "date": "2026-07-19",
+    "dateDisplay": "19/07/2026",
+    "excerpt": "UBND TP Đà Nẵng đề xuất Bộ Xây dựng xem xét điều chỉnh vị trí ga hành khách đường sắt tốc độ cao Bắc - Nam phía Bắc thành phố từ khu vực phường Hòa Khánh về khu vực nút giao Quốc lộ 14B với cao tốc Đà Nẵng - Quảng Ngãi.",
+    "image": "images/ga-duong-sat-toc-do-cao-nut-giao-14b.webp",
+    "caption": "Sở Xây dựng Đà Nẵng đề xuất điều chỉnh vị trí ga đường sắt tốc độ cao từ phường Hòa Khánh về khu vực xã Bà Nà nhằm tăng khả năng kết nối giao thông và mở rộng không gian phát triển đô thị. (Ảnh: Hồ Xuân Mai)",
+    "featured": false,
+    "body": [
+      "Theo UBND TP Đà Nẵng, tuyến đường sắt tốc độ cao Bắc - Nam đi qua địa bàn thành phố dài khoảng 116,42 km, từ phường Hải Vân đến xã Núi Thành, với 2 ga hành khách và 1 ga hàng hóa theo quy hoạch hiện nay. Trong đó, ga hành khách phía Bắc được quy hoạch tại khu vực Hòa Khánh. Tuy nhiên, sau khi Đà Nẵng và Quảng Nam hợp nhất, quy mô không gian phát triển của thành phố được mở rộng, đặt ra yêu cầu rà soát lại vị trí các đầu mối hạ tầng để khai thác hiệu quả hơn.",
+      "Trên cơ sở đó, thành phố đề xuất nghiên cứu dịch chuyển ga về khu vực nút giao Quốc lộ 14B và cao tốc Đà Nẵng - Quảng Ngãi, cách vị trí hiện hữu khoảng 5 km về phía Đông Nam. Vị trí mới nằm tại điểm giao cắt của Quốc lộ 14B, Quốc lộ 14G và tuyến cao tốc Bắc - Nam, tạo điều kiện kết nối với khu vực phía Tây thành phố, các cửa khẩu Nam Giang, Tây Giang, Tây Nguyên cũng như các tỉnh duyên hải miền Trung. Thông qua Quốc lộ 14B và đường Thăng Long, hành khách có thể kết nối nhanh với trung tâm thành phố, sân bay quốc tế Đà Nẵng và các đô thị phía Tây, phía Nam.",
+      "Cũng theo UBND TP Đà Nẵng, khoảng cách từ ga dự kiến đến sân bay quốc tế Đà Nẵng chỉ mất chưa đến 10 phút di chuyển, tạo tiền đề phát triển mô hình liên kết giữa sân bay, ga đường sắt tốc độ cao, trung tâm logistics và đô thị TOD. Khu vực đề xuất có địa hình tương đối bằng phẳng, chủ yếu là đồi thấp và đất nông nghiệp, thuận lợi cho thi công; quỹ đất xung quanh còn khá lớn, đủ điều kiện phát triển các khu đô thị theo mô hình TOD trong bán kính khoảng 800–1.000 m, có thể mở rộng đến 2–3 km.",
+      "Lãnh đạo UBND TP Đà Nẵng cho biết, vị trí ga hiện nay tại Hòa Khánh còn bộc lộ nhiều hạn chế: địa hình đồi núi, độ dốc lớn khiến việc xây dựng hạ tầng gặp nhiều khó khăn; quỹ đất bị chia cắt nên hạn chế khả năng phát triển các chức năng thương mại, dịch vụ và logistics quy mô lớn. Qua lấy ý kiến các đơn vị liên quan, UBND xã Bà Nà và UBND phường Cẩm Lệ thống nhất với phương án nghiên cứu vị trí mới, trong khi UBND phường Hòa Khánh đề nghị giữ ga tại vị trí quy hoạch hiện nay. UBND TP Đà Nẵng đề nghị Bộ Xây dựng nghiên cứu, xem xét điều chỉnh vị trí ga trong quá trình lập báo cáo nghiên cứu khả thi dự án."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [
+      {
+        "title": "Nút giao Trì Bình - Dung Quất sẵn sàng thông xe sau 8 năm dang dở",
+        "href": "#bai-nut-giao-tri-binh-dung-quat",
+        "text": "Một nút giao khác trên trục cao tốc Đà Nẵng - Quảng Ngãi cũng vừa sẵn sàng thông xe."
+      },
+      {
+        "title": "Đà Nẵng thống nhất lộ trình phân luồng xe trên Quốc lộ 14D",
+        "href": "#bai-quoc-lo-14d",
+        "text": "Đọc thêm về tuyến Quốc lộ 14D nối vùng cao phía Tây Đà Nẵng với cửa khẩu Nam Giang."
+      },
+      {
+        "title": "Chu Lai mở rộng dư địa tăng trưởng, tạo động lực mới cho kinh tế phía Nam Đà Nẵng",
+        "href": "#bai-chu-lai-tang-truong",
+        "text": "Chu Lai mở rộng dư địa tăng trưởng, tạo động lực mới cho kinh tế phía Nam Đà Nẵng."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Da-Nang-xay-dung-ga-duong-sat-moi-tai-Hoa-Vang-d24011.html"
+      }
+    ]
+  },
+  {
+    "body": [
+      "Đối với các địa phương miền núi, hạ tầng giao thông luôn là yếu tố nền tảng để mở rộng không gian phát triển. Tỉnh lộ 673 đảm nhận vai trò đặc biệt quan trọng khi kết nối các xã Ngọc Linh, Xốp với tuyến đường Hồ Chí Minh, đồng thời liên thông với các khu vực Đăk Pek, Đăk Plô và nhiều dự án phát triển trên địa bàn. Đây cũng là tuyến vận chuyển chủ lực đối với nông sản, vật tư sản xuất, vật liệu xây dựng và thiết bị phục vụ các công trình thủy điện.",
+      "Tuy nhiên, do địa hình đồi núi hiểm trở, nền địa chất yếu cùng tác động của thời tiết, nhiều đoạn trên tuyến thường xuyên xảy ra sạt lở, bong tróc mặt đường và sụt lún. Theo phản ánh của cử tri xã Xốp, nhiều năm qua lưu lượng xe tải trọng lớn vận chuyển vật liệu phục vụ thi công các dự án thủy điện khiến mặt đường xuống cấp nhanh, xuất hiện nhiều ổ gà, ổ voi và các điểm hư hỏng kéo dài.",
+      "Việc đầu tư sửa chữa, nâng cấp tỉnh lộ 673 nhận được sự đồng thuận lớn của người dân bởi đây được xem là giải pháp căn cơ để tháo gỡ điểm nghẽn hạ tầng giao thông vùng cao. Tuy nhiên, thời tiết mưa kéo dài cùng điều kiện địa chất phức tạp khiến một số hạng mục phải thi công cầm chừng; một số đoạn đường đang bóc tách nền hoặc mới hoàn thành một phần kết cấu mặt đường nên mặt cắt lưu thông bị thu hẹp, ảnh hưởng đến vận chuyển nông sản và tiến độ cung ứng thiết bị cho các dự án thủy điện.",
+      "Ngành chức năng đã xây dựng kế hoạch sửa chữa, nâng cấp tuyến đường; dự án đã hoàn thành công tác lựa chọn nhà thầu và dự kiến triển khai thi công trong thời gian tới, ưu tiên sửa chữa đoạn qua trung tâm xã Xốp. Các đơn vị được đề nghị thi công cuốn chiếu từng đoạn, mở đường tạm ở những vị trí đủ điều kiện, tăng cường thông tin về phương án phân luồng, đồng thời sớm đầu tư các công trình kè chống sạt lở kiên cố tại những vị trí có nguy cơ mất ổn định nền đường."
+    ],
+    "caption": "Công tác bóc tách mặt đường được triển khai nhằm chuẩn bị cho các hạng mục nâng cấp trên tỉnh lộ 673. (Ảnh: Trần Nghĩa)",
+    "category": "Giao thông - Hạ tầng",
+    "date": "2026-07-18",
+    "dateDisplay": "18/07/2026",
+    "excerpt": "Tỉnh lộ 673, tuyến độc đạo kết nối các xã vùng cao phía Tây Quảng Ngãi với đường Hồ Chí Minh, đang được sửa chữa, nâng cấp trong khi vẫn phải giữ thông tuyến.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "tinh-lo-673-quang-ngai",
+    "image": "images/tinh-lo-673-quang-ngai.webp",
+    "place": "Quảng Ngãi",
+    "region": "mien-nui",
+    "regionLabel": "Qua miền núi",
+    "related": [
+      {
+        "href": "#bai-duong-vung-cao",
+        "text": "Hư hỏng trên các tuyến đường miền núi sau mùa mưa và cách địa phương ưu tiên sửa chữa.",
+        "title": "Đường lên vùng cao sau mùa mưa"
+      },
+      {
+        "href": "#bai-sinh-ke-vung-cao",
+        "text": "Hạ tầng giao thông tốt hơn đang mở ra hướng sinh kế mới cho người dân vùng cao.",
+        "title": "Đà Nẵng mở hướng sinh kế mới từ lợi thế vùng cao"
+      },
+      {
+        "href": "#bai-phuoc-nang-lam-giau",
+        "text": "Người dân vùng cao đổi tư duy làm giàu khi hạ tầng và giao thương được cải thiện.",
+        "title": "Đà Nẵng: Người dân Phước Năng đổi tư duy, mở hướng làm giàu"
+      }
+    ],
+    "slug": "bai-tinh-lo-673-quang-ngai",
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Da-Nang-ben-xe-trung-tam-chuyen-bien-tich-cuc-d24005.html"
+      }
+    ],
+    "title": "Nâng cấp tỉnh lộ 673 để mở đường phát triển vùng cao Quảng Ngãi",
+    "topic": "giao-thong-ha-tang"
+  },
+  {
+    "body": [
+      "UBND thành phố Đà Nẵng ban hành kế hoạch tổ chức Lễ hội Sâm Ngọc Linh và Dược liệu quốc tế 2026 với chủ đề “Sâm Ngọc Linh - Tinh hoa dược liệu thế giới”. Lễ hội diễn ra từ ngày 1 đến 3/8/2026, kết nối trung tâm đô thị tại Công viên APEC với các vùng nguyên liệu tại Trà Linh, Nam Trà My, Trà Vân, Bến Hiên, Trà Leng và Trà Tập.",
+      "Điểm nhấn của lễ hội là Hội thảo khoa học quốc tế về Sâm Ngọc Linh và Dược liệu, cùng chuỗi 10 hoạt động văn hóa, thương mại và thể thao. Trong đó có không gian trưng bày sinh thái rừng sâm với khoảng 60 gian hàng quốc tế, hội thi và phiên đấu giá sâm, lễ cúng Thần Sâm của đồng bào Xê Đăng và chương trình nghệ thuật khai mạc truyền hình trực tiếp.",
+      "Sự kiện nhằm tôn vinh, quảng bá giá trị “quốc bảo” Sâm Ngọc Linh, thúc đẩy kết nối đầu tư, xúc tiến thương mại và hướng tới mục tiêu xây dựng Đà Nẵng thành trung tâm công nghiệp dược liệu và du lịch chăm sóc sức khỏe tầm cỡ quốc tế."
+    ],
+    "caption": "Nhà báo Trương Duy Hòa, Phó Bí thư Đảng ủy, Phó GĐ kênh THQG về Văn hóa, Di sản, Lịch sử & Du lịch (VTV8), Đài Truyền hình Việt Nam, giới thiệu những thông tin liên quan đến lễ hội. (Ảnh: Đỗ Phi)",
+    "category": "Văn hóa - Đời sống",
+    "date": "2026-07-18",
+    "dateDisplay": "18/07/2026",
+    "excerpt": "Lễ hội Sâm Ngọc Linh và Dược liệu quốc tế 2026 diễn ra từ ngày 1 đến 3/8, tôn vinh giá trị “quốc bảo” Sâm Ngọc Linh và hướng tới xây dựng Đà Nẵng thành trung tâm công nghiệp dược liệu.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "dang-cai-le-hoi-sam-ngoc-linh-2026",
+    "image": "images/dang-cai-le-hoi-sam-ngoc-linh-2026.webp",
+    "place": "Đà Nẵng",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "related": [
+      {
+        "href": "#bai-duoc-lieu-vung-cao",
+        "text": "Đằng sau lễ hội là câu chuyện đưa dược liệu vùng cao ra thị trường.",
+        "title": "Dược liệu vùng cao Đà Nẵng: Tìm đường ra thị trường"
+      },
+      {
+        "href": "#bai-sinh-ke-vung-cao",
+        "text": "Sâm Ngọc Linh cũng là một trong những lợi thế sinh kế của vùng cao Đà Nẵng.",
+        "title": "Đà Nẵng mở hướng sinh kế mới từ lợi thế vùng cao"
+      },
+      {
+        "href": "#bai-hoi-an-den-long",
+        "text": "Một lễ hội khác của Đà Nẵng cũng thu hút bạn bè quốc tế.",
+        "title": "12 thành phố quốc tế hội tụ tại Lễ hội Đèn lồng Hội An"
+      }
+    ],
+    "slug": "bai-dang-cai-le-hoi-sam-ngoc-linh-2026",
+    "sources": [
+      {
+        "name": "Nông nghiệp Hữu cơ VN",
+        "url": "https://nongnghiephuuco.vn/da-nang-dang-cai-le-hoi-sam-ngoc-linh-va-duoc-lieu-quoc-te-2026-15946.html"
+      }
+    ],
+    "title": "Đà Nẵng đăng cai Lễ hội Sâm Ngọc Linh và Dược liệu quốc tế 2026",
+    "topic": "van-hoa-doi-song"
+  },
+  {
+    "id": "siet-quan-ly-hanh-lang-giao-thong",
+    "slug": "bai-siet-quan-ly-hanh-lang-giao-thong",
+    "title": "Đà Nẵng siết quản lý hành lang giao thông, xử lý dứt điểm vi phạm",
+    "category": "Giao thông - Hạ tầng",
+    "topic": "giao-thong-ha-tang",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "place": "Đà Nẵng",
+    "date": "2026-07-17",
+    "dateDisplay": "17/07/2026",
+    "excerpt": "UBND TP Đà Nẵng vừa ban hành Chỉ thị 13 về tăng cường quản lý, bảo vệ kết cấu hạ tầng giao thông đường bộ, đường sắt, yêu cầu xử lý dứt điểm tình trạng lấn chiếm hành lang an toàn giao thông.",
+    "image": "images/siet-quan-ly-hanh-lang-giao-thong.webp",
+    "caption": "Đà Nẵng triển khai đợt cao điểm siết chặt quản lý, bảo vệ hành lang an toàn giao thông đường bộ, đường sắt; tập trung xử lý các trường hợp lấn chiếm, rà soát mốc lộ giới và từng bước xóa bỏ các lối đi tự mở qua đường sắt. Ảnh: Diệu Bình",
+    "featured": false,
+    "body": [
+      "UBND TP Đà Nẵng vừa ban hành Chỉ thị 13 về tăng cường quản lý, bảo vệ kết cấu hạ tầng giao thông đường bộ, đường sắt; yêu cầu các sở, ngành và địa phương đồng loạt xử lý tình trạng lấn chiếm hành lang an toàn giao thông.",
+      "Theo chỉ thị, các địa phương phải rà soát mốc lộ giới, thống kê các trường hợp vi phạm, xây dựng lộ trình giải tỏa dứt điểm các điểm lấn chiếm và ngăn chặn tái vi phạm. Người dân được vận động tự tháo dỡ công trình vi phạm, ký cam kết không lấn chiếm đất giao thông. Đối với đường sắt, thành phố yêu cầu từng bước xóa bỏ các lối đi tự mở, xây dựng đường gom và cải thiện tầm nhìn tại các điểm giao cắt nhằm giảm nguy cơ tai nạn.",
+      "Sở Xây dựng được giao hoàn thiện phương án phối hợp xử lý vi phạm trong quý III/2026, đồng thời rà soát, bổ sung mốc lộ giới và tăng cường kiểm tra trên các tuyến quốc lộ, đường tỉnh. Thành phố cũng đặt mục tiêu số hóa toàn bộ hồ sơ hạ tầng giao thông để phục vụ quản lý và chuyển đổi số. Lực lượng công an phối hợp với chính quyền địa phương xử lý các hành vi lấn chiếm, bảo đảm an ninh trong quá trình giải tỏa, cưỡng chế và xử lý nghiêm các trường hợp chống người thi hành công vụ.",
+      "Theo UBND TP Đà Nẵng, người đứng đầu các cơ quan, đơn vị và địa phương sẽ chịu trách nhiệm nếu để phát sinh vi phạm mới hoặc chậm xử lý các tồn tại kéo dài."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [
+      {
+        "title": "Đà Nẵng chấn chỉnh thi công vỉa hè, rà soát nguy cơ ảnh hưởng cây xanh",
+        "href": "#bai-chan-chinh-via-he",
+        "text": "Thành phố cũng đang chấn chỉnh thi công vỉa hè và rà soát nguy cơ ảnh hưởng cây xanh trên các tuyến đường."
+      },
+      {
+        "title": "Quảng Ngãi: Nguy cơ mất an toàn giao thông do nứt tường chắn, sạt lở Quốc lộ 24C",
+        "href": "#bai-nut-tuong-chan-24c",
+        "text": "Một điểm mất an toàn khác trên Quốc lộ 24C do nứt tường chắn và sạt lở."
+      },
+      {
+        "title": "Đà Nẵng cấm xe tải nặng trên Quốc lộ 14D từ ngày 10/10",
+        "href": "#bai-cam-xe-tai-14d",
+        "text": "Phương án phân luồng xe tải nặng trên Quốc lộ 14D trong thời gian tuyến đường được cải tạo, nâng cấp."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Da-Nang-mo-rong-cua-ngo-trung-tam-d23991.html"
+      }
+    ]
+  },
+  {
+    "id": "nang-cap-duong-tranh-nam-hai-van",
+    "slug": "bai-nang-cap-duong-tranh-nam-hai-van",
+    "title": "Đà Nẵng đầu tư hơn 1.951 tỷ đồng nâng cấp đường tránh Nam Hải Vân",
+    "category": "Giao thông - Hạ tầng",
+    "topic": "giao-thong-ha-tang",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "place": "Đà Nẵng",
+    "date": "2026-07-17",
+    "dateDisplay": "17/07/2026",
+    "excerpt": "UBND TP Đà Nẵng vừa phê duyệt dự án nâng cấp, mở rộng đường tránh Nam Hải Vân, đoạn từ nút giao Hòa Liên đến nút giao đường ven biển nối cảng Liên Chiểu, với tổng mức đầu tư hơn 1.951 tỷ đồng từ nguồn vốn ngân sách thành phố.",
+    "image": "images/nang-cap-duong-tranh-nam-hai-van.webp",
+    "caption": "Toàn cảnh khu vực cảng Liên Chiểu (TP. Đà Nẵng) nhìn từ trên cao, cảng được định hướng trở thành cảng cửa ngõ quốc tế của khu vực miền Trung, giữ vai trò hạt nhân trong phát triển logistics, kết nối Khu thương mại tự do, Khu Công nghệ cao và mạng lưới giao thông quốc gia. (Ảnh: Diệu Bình)",
+    "featured": false,
+    "body": [
+      "Theo Quyết định số 2839/QĐ-UBND, dự án do Ban Quản lý các dự án đầu tư cơ sở hạ tầng ưu tiên TP Đà Nẵng làm chủ đầu tư, triển khai trong giai đoạn 2025–2029. Dự án được kỳ vọng tạo thêm trục kết nối chiến lược cho khu vực Tây Bắc, nâng cao năng lực vận tải hàng hóa và phục vụ phát triển logistics, công nghiệp.",
+      "Tuyến đường dài khoảng 5,36 km, điểm đầu kết nối với nút giao đường ven biển nối cảng Liên Chiểu thuộc phường Hải Vân; điểm cuối đấu nối với dự án tuyến đường kết nối đường Vành đai phía Tây đến cao tốc La Sơn - Túy Loan (phía sau Khu Công nghệ cao), thuộc phường Liên Chiểu. Theo phương án thiết kế, tuyến được nâng cấp lên quy mô 6 làn xe cơ giới, nền đường rộng 27,5 m, tốc độ thiết kế 80 km/h, bố trí 4 nút giao, trong đó có một nút giao khác mức liên thông với đường ven sông Cu Đê.",
+      "Ba công trình hiện hữu gồm cầu Thượng Nam Ô, cầu Thủy Tú và cầu vượt ĐT.601 cũng sẽ được mở rộng đồng bộ để đáp ứng quy mô tuyến, cùng với hệ thống thoát nước, chiếu sáng, hạ tầng kỹ thuật và các hạng mục phụ trợ. Khi hoàn thành, tuyến đường sẽ tăng cường kết nối giữa cảng Liên Chiểu, Trung tâm Logistics, Khu thương mại tự do, Khu Công nghệ cao với các tuyến giao thông quốc gia và cao tốc Bắc - Nam, góp phần nâng cao năng lực vận chuyển hàng hóa, giảm chi phí logistics.",
+      "Theo cơ cấu tổng mức đầu tư, chi phí xây dựng chiếm hơn 1.317 tỷ đồng, kinh phí bồi thường, giải phóng mặt bằng hơn 286 tỷ đồng; phần còn lại dành cho thiết bị, quản lý dự án, tư vấn và dự phòng. Trong giai đoạn 2025–2026, thành phố tập trung thực hiện công tác chuẩn bị đầu tư và giải phóng mặt bằng; từ năm 2026 đến 2029 triển khai thi công, hoàn thiện công trình."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [
+      {
+        "title": "Nút giao Trì Bình - Dung Quất sẵn sàng thông xe sau 8 năm dang dở",
+        "href": "#bai-nut-giao-tri-binh-dung-quat",
+        "text": "Một nút giao khác trên trục cao tốc Đà Nẵng - Quảng Ngãi cũng vừa sẵn sàng thông xe."
+      },
+      {
+        "title": "Đường lên vùng cao sau mùa mưa",
+        "href": "#bai-duong-vung-cao",
+        "text": "Hư hỏng trên một số tuyến đường lên vùng cao sau mùa mưa và cách địa phương ưu tiên sửa chữa."
+      },
+      {
+        "title": "Đà Nẵng thống nhất lộ trình phân luồng xe trên Quốc lộ 14D",
+        "href": "#bai-quoc-lo-14d",
+        "text": "Đọc thêm về tuyến Quốc lộ 14D nối vùng cao phía Tây Đà Nẵng với cửa khẩu Nam Giang."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Da-Nang-thi-cong-cau-Quang-Da-du-kien-hoan-thanh-truoc-30-4-d23995.html"
+      }
+    ]
+  },
+  {
+    "body": [
+      "Thực hiện chỉ đạo của Chủ tịch UBND thành phố Đà Nẵng, Ban Quản lý dự án đầu tư xây dựng các công trình giao thông và nông nghiệp đang tập trung nhân lực, thiết bị, tăng tốc thi công dự án cải tạo, nâng cấp đường Võ Duy Ninh (phường Sơn Trà), với mục tiêu hoàn thành toàn bộ công trình trong tháng 7/2026.",
+      "Đến chiều 15/7, đơn vị thi công đã hoàn thành thảm bê tông nhựa mặt đường lớp 1 trên toàn tuyến, tạo tiền đề triển khai thảm lớp 2 và hoàn thiện dự án trong tháng 7/2026. Trước đó, tại Công văn số 6775/UBND-ĐTĐT ngày 14/7, Chủ tịch UBND thành phố yêu cầu Ban Quản lý dự án chủ trì, phối hợp với UBND phường Sơn Trà cùng các đơn vị liên quan khẩn trương hoàn tất thảm bê tông nhựa và các hạng mục còn lại của dự án ngay trong tháng 7/2026.",
+      "Để rút ngắn thời gian thi công, Ban Quản lý dự án đã phối hợp với nhà thầu bổ sung nhân lực, tăng cường máy móc, tổ chức thi công tăng ca và làm việc vào ban đêm. Quá trình thi công được thực hiện đồng thời với các giải pháp bảo đảm an toàn giao thông, vệ sinh môi trường và hạn chế tối đa ảnh hưởng đến sinh hoạt, kinh doanh của người dân dọc tuyến.",
+      "Đến ngày 15/7, khoảng 400 m mặt đường trên toàn tuyến đã được hoàn thành thảm bê tông nhựa, góp phần cải thiện điều kiện đi lại và từng bước hoàn thiện hạ tầng giao thông khu vực. Người dân kỳ vọng chủ đầu tư và đơn vị thi công sẽ tiếp tục đẩy nhanh tiến độ các hạng mục còn lại như vỉa hè, hệ thống thoát nước và công tác hoàn trả mặt bằng để công trình sớm được nghiệm thu, đưa vào khai thác đồng bộ."
+    ],
+    "caption": "Hoàn thành thảm bê tông nhựa mặt đường lớp 1 trên tuyến đường Võ Duy Ninh, tạo tiền đề triển khai thảm lớp 2 và hoàn thiện dự án trong tháng 7/2026.",
+    "category": "Giao thông - Hạ tầng",
+    "date": "2026-07-15",
+    "dateDisplay": "15/07/2026",
+    "excerpt": "Ban Quản lý dự án đang tăng tốc thi công, huy động thêm nhân lực, thiết bị để hoàn thành cải tạo, nâng cấp đường Võ Duy Ninh (phường Sơn Trà) trong tháng 7/2026.",
+    "featured": false,
+    "fieldNote": null,
+    "follow": null,
+    "id": "duong-vo-duy-ninh-nang-cap",
+    "image": "images/duong-vo-duy-ninh-nang-cap.webp",
+    "place": "Đà Nẵng",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "related": [
+      {
+        "href": "#bai-chan-chinh-via-he",
+        "text": "Hạ tầng đô thị Đà Nẵng cũng đang được rà soát, chấn chỉnh trong quá trình thi công.",
+        "title": "Đà Nẵng chấn chỉnh thi công vỉa hè, rà soát nguy cơ ảnh hưởng cây xanh"
+      },
+      {
+        "href": "#bai-quoc-lo-14d",
+        "text": "Một tuyến huyết mạch khác của Đà Nẵng cũng đang được tổ chức lại luồng xe để phục vụ thi công.",
+        "title": "Đà Nẵng thống nhất lộ trình phân luồng xe trên Quốc lộ 14D"
+      },
+      {
+        "href": "#bai-nut-giao-tri-binh-dung-quat",
+        "text": "Một nút giao quan trọng khác trên trục giao thông miền Trung vừa sẵn sàng thông xe.",
+        "title": "Nút giao Trì Bình - Dung Quất sẵn sàng thông xe sau 8 năm dang dở"
+      }
+    ],
+    "slug": "bai-duong-vo-duy-ninh-nang-cap",
+    "sources": [
+      {
+        "name": "Bạn Đường",
+        "url": "https://banduong.vn/Da-Nang-dieu-chinh-phan-luong-xe-tai-tren-duong-Vo-Duy-Ninh-d23978.html"
+      }
+    ],
+    "title": "Đà Nẵng: Phấn đấu hoàn thành nâng cấp đường Võ Duy Ninh trong tháng 7",
+    "topic": "giao-thong-ha-tang"
   }
 ];
