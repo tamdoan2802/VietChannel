@@ -18,10 +18,10 @@
     if (!s) return '';
     return '<a class="source-link" href="' + esc(s.url) + '">Đọc bài gốc<span class="sr-only">: ' + esc(a.title) + ', ' + esc(s.name) + '</span></a>';
   }
-  function sourceLine(a) {
+  function sourceBlock(a) {
     var s = a.sources && a.sources[0];
     if (!s) return '';
-    return '<p class="story-source">Nguồn: ' + esc(s.name) + ' · ' + sourceLink(a) + '</p>';
+    return '<div class="story-source-block"><span class="story-source-name">Nguồn: ' + esc(s.name) + '</span><a class="editorial-button story-source-btn" href="' + esc(s.url) + '">Đọc bài gốc</a></div>';
   }
   function cardSource(a) {
     var s = a.sources && a.sources[0];
@@ -118,9 +118,11 @@
       + '<header class="masthead"><div class="shell story-top"><a class="brand" href="#top" aria-label="VietChannel, trang chủ"><img src="images/logo.webp" width="400" height="260" alt="Viet Channel"></a><a class="text-link" href="#journal">Tin bài</a></div></header>'
       + '<main id="' + esc(a.slug) + '-main" class="shell story-shell"><article>'
       + '<header class="reading story-heading"><div class="eyebrow"><span></span> ' + esc(a.category) + '</div><h1>' + esc(a.title) + '</h1>'
-      + '<div class="meta"><a class="venue-link" href="' + venueHref(a.place) + '">' + esc(a.place) + '</a><time datetime="' + esc(a.date) + '">' + esc(a.dateDisplay) + '</time></div></header>'
+      + '<p class="story-lead">' + esc(a.excerpt) + '</p>'
+      + '<div class="meta"><a class="venue-link" href="' + venueHref(a.place) + '">' + esc(a.place) + '</a><time datetime="' + esc(a.date) + '">' + esc(a.dateDisplay) + '</time><span class="summary-badge">Tóm tắt của VietChannel</span></div>'
+      + sourceBlock(a) + '</header>'
       + '<figure class="story-photo"><img src="' + esc(a.image) + '" alt="" width="720" height="480" fetchpriority="high">' + (a.caption ? '<figcaption>' + esc(a.caption) + '</figcaption>' : '') + '</figure>'
-      + '<div class="reading story-copy">' + body + sourceLine(a) + fieldNoteHTML(a) + followHTML(a) + sameCategoryHTML(a) + '</div>'
+      + '<div class="reading story-copy">' + body + fieldNoteHTML(a) + followHTML(a) + sameCategoryHTML(a) + '</div>'
       + '</article>' + feedbackHTML(a) + '</main>'
       + '<footer><div class="shell foot"><div><a class="brand foot-brand" href="#top"><span>VietChannel</span></a><p>Viết về Việt Nam.</p></div><p>Viết là nghề. Việt là nơi mỗi câu chuyện bắt đầu.</p><div class="foot-links"><a href="#dia-danh">Theo địa danh</a></div></div></footer>'
       + '</div>';

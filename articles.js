@@ -288,7 +288,7 @@ const ARTICLES = [
         "url": "https://nongnghiephuuco.vn/12-thanh-pho-quoc-te-hoi-tu-tai-le-hoi-den-long-hoi-an-18589.html"
       }
     ],
-    "caption": "Bà Nguyễn Thị Anh Thi, Phó Chủ tịch UBND thành phố Đà Nẵng muốn khẳng định vị thế của Hội An trong việc tiếp thu tinh hoa văn hóa thế giới và lan tỏa giá trị bản địa ra năm châu. ( Ảnh: Đỗ Phi )"
+    "caption": "Phố đèn lồng ven sông Hoài, Hội An lúc hoàng hôn."
   },
   {
     "body": [
@@ -365,7 +365,7 @@ const ARTICLES = [
     "slug": "bai-son-tra-tuan-tra-bao-ve-dvhd",
     "sources": [
       {
-        "name": "Nông nghiệp Hữu cơ VN",
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/da-nang-huy-dong-160-nguoi-tuan-tra-bao-ve-dong-vat-hoang-da-o-son-tra-18571.html"
       }
     ],
@@ -412,7 +412,7 @@ const ARTICLES = [
     "slug": "bai-ngay-hoi-dai-doan-ket-vu-gia",
     "sources": [
       {
-        "name": "Nông nghiệp Hữu cơ VN",
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/da-nang-ngay-hoi-dai-doan-ket-that-chat-tinh-lang-nghia-xom-o-vu-gia-18569.html"
       }
     ],
@@ -458,7 +458,7 @@ const ARTICLES = [
     "slug": "bai-ngay-hoi-dai-doan-ket-hoa-vang",
     "sources": [
       {
-        "name": "Nông nghiệp Hữu cơ VN",
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/da-nang-ngay-hoi-dai-doan-ket-gan-ket-cong-dong-hoa-vang-18557.html"
       }
     ],
@@ -548,7 +548,7 @@ const ARTICLES = [
     "slug": "bai-ho-tro-vung-co-lap-mua-lon",
     "sources": [
       {
-        "name": "Nông nghiệp Hữu cơ VN",
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/da-nang-ho-tro-dan-vung-bi-co-lap-do-mua-lon-18490.html"
       }
     ],
@@ -802,7 +802,7 @@ const ARTICLES = [
     "slug": "bai-quang-ngai-giai-ngan-dau-tu-cong",
     "sources": [
       {
-        "name": "Nông nghiệp Hữu cơ VN",
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/quang-ngai-tang-toc-giai-ngan-von-dau-tu-cong-18051.html"
       }
     ],
@@ -1515,7 +1515,7 @@ const ARTICLES = [
     "slug": "bai-lanh-dao-tham-tre-em-trung-thu",
     "sources": [
       {
-        "name": "Nông nghiệp Hữu cơ VN",
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/lanh-dao-da-nang-tham-tre-em-tan-tat-va-thieu-nhi-dinh-nhap-cu-nhan-dip-tet-trung-thu-17382.html"
       }
     ],
@@ -1595,7 +1595,7 @@ const ARTICLES = [
     "slug": "bai-cong-nghe-nong-nghiep-da-gia-tri",
     "sources": [
       {
-        "name": "Nông nghiệp Hữu cơ VN",
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/cong-nghe-mo-huong-phat-trien-nong-nghiep-da-gia-tri-o-da-nang-17319.html"
       }
     ],
@@ -1829,7 +1829,7 @@ const ARTICLES = [
     "slug": "bai-nha-o-xa-hoi-le-kim-lang",
     "sources": [
       {
-        "name": "Nông nghiệp Hữu cơ VN",
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/da-nang-khoi-cong-nha-o-xa-hoi-le-kim-lang-them-326-can-ho-gia-tot-cho-nguoi-thu-nhap-thap-17190.html"
       }
     ],
@@ -1876,7 +1876,7 @@ const ARTICLES = [
     "slug": "bai-mua-lon-quat-nga-lua-ha-nha",
     "sources": [
       {
-        "name": "Nông nghiệp Hữu cơ VN",
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/mua-lon-quat-nga-lua-ca-xa-loi-bun-chay-dua-voi-thoi-tiet-17189.html"
       }
     ],
@@ -1923,7 +1923,7 @@ const ARTICLES = [
     "slug": "bai-hang-viet-ve-dong-giang",
     "sources": [
       {
-        "name": "Nông nghiệp Hữu cơ VN",
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://www.nongnghiephuuco.vn/dua-hang-viet-ve-mien-nui-mo-them-dau-ra-cho-nong-san-dong-giang-17181.html"
       }
     ],
@@ -2017,7 +2017,7 @@ const ARTICLES = [
     "slug": "bai-nong-dan-say-lua-dien-ban-bac",
     "sources": [
       {
-        "name": "Nông nghiệp Hữu cơ VN",
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/nong-dan-chay-dua-say-lua-giua-nhung-ngay-mua-lon-17168.html"
       }
     ],
@@ -2063,7 +2063,7 @@ const ARTICLES = [
     "slug": "bai-mien-xanh-nong-son",
     "sources": [
       {
-        "name": "Nông nghiệp Hữu cơ VN",
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/da-nang-co-mot-mien-xanh-mang-ten-nong-son-17087.html"
       }
     ],
@@ -2110,7 +2110,7 @@ const ARTICLES = [
     "slug": "bai-huynh-sam-ngoc-linh",
     "sources": [
       {
-        "name": "Nông nghiệp Hữu cơ VN",
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/huynh-sam-chap-canh-dua-sam-ngoc-linh-vuon-xa-17086.html"
       }
     ],
@@ -2203,7 +2203,7 @@ const ARTICLES = [
     "slug": "bai-hang-viet-tay-giang",
     "sources": [
       {
-        "name": "Nông nghiệp Hữu cơ VN",
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/da-nang-dua-hang-viet-den-gan-hon-voi-dong-bao-vung-cao-tay-giang-17056.html"
       }
     ],
@@ -2297,7 +2297,7 @@ const ARTICLES = [
     "slug": "bai-nong-son-ocop-800-trieu",
     "sources": [
       {
-        "name": "Nông nghiệp Hữu cơ VN",
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/da-nang-xa-nong-son-dau-tu-800-trieu-dong-phat-trien-san-pham-ocop-17005.html"
       }
     ],
@@ -2343,7 +2343,7 @@ const ARTICLES = [
     "slug": "bai-thang-binh-dat-kho-lam-giau",
     "sources": [
       {
-        "name": "Nông nghiệp Hữu cơ VN",
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/da-nang-dat-kho-hoa-co-hoi-nong-dan-thang-binh-tim-huong-lam-giau-moi-16977.html"
       }
     ],
@@ -2390,7 +2390,7 @@ const ARTICLES = [
     "slug": "bai-khai-truong-truong-sa",
     "sources": [
       {
-        "name": "Nông nghiệp Hữu cơ VN",
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/tieng-trong-khai-truong-giua-trung-khoi-truong-sa-16957.html"
       }
     ],
@@ -2531,7 +2531,7 @@ const ARTICLES = [
     "slug": "bai-the-thao-bien-da-nang",
     "sources": [
       {
-        "name": "Nông nghiệp Hữu cơ VN",
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/nang-tam-the-thao-bien-da-nang-khang-dinh-dang-cap-do-thi-nang-dong-16855.html"
       }
     ],
@@ -2578,7 +2578,7 @@ const ARTICLES = [
     "slug": "bai-da-nang-dau-tu-nong-nghiep-cong-nghe-cao",
     "sources": [
       {
-        "name": "Nông nghiệp Hữu cơ VN",
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/da-nang-mo-rong-cua-don-dau-tu-vao-nong-nghiep-cong-nghe-cao-16767.html"
       }
     ],
@@ -2625,7 +2625,7 @@ const ARTICLES = [
     "slug": "bai-ocop-vao-hanh-trinh-du-khach",
     "sources": [
       {
-        "name": "Nông nghiệp Hữu cơ VN",
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/da-nang-tim-cach-dua-san-pham-ocop-vao-hanh-trinh-cua-du-khach-16768.html"
       }
     ],
@@ -2672,7 +2672,7 @@ const ARTICLES = [
     "slug": "bai-quang-ngai-ocop-chuyen-doi-so",
     "sources": [
       {
-        "name": "Nông nghiệp Hữu cơ VN",
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/quang-ngai-phat-trien-ocop-gan-voi-du-lich-va-chuyen-doi-so-16769.html"
       }
     ],
@@ -2812,7 +2812,7 @@ const ARTICLES = [
     "slug": "bai-trung-bay-nong-nghiep-ocop-2026",
     "sources": [
       {
-        "name": "Nông nghiệp Hữu cơ VN",
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/da-nang-khai-mac-khong-gian-trung-bay-san-pham-nong-nghiep-ocop-nam-2026-16736.html"
       }
     ],
@@ -2905,7 +2905,7 @@ const ARTICLES = [
     "slug": "bai-rung-go-lon",
     "sources": [
       {
-        "name": "Nông nghiệp Hữu cơ VN",
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/chuyen-tu-trong-keo-chu-ky-ngan-sang-phat-trien-rung-go-lon-huong-di-moi-cho-lam-nghiep-da-nang-16624.html"
       }
     ],
@@ -3046,7 +3046,7 @@ const ARTICLES = [
     "slug": "bai-taekwondo-da-nang-mo-rong",
     "sources": [
       {
-        "name": "Nông nghiệp Hữu cơ VN",
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/gan-200-vo-si-tranh-tai-tai-giai-taekwondo-da-nang-mo-rong-lan-thu-nhat-16565.html"
       }
     ],
@@ -3139,7 +3139,7 @@ const ARTICLES = [
     "slug": "bai-sam-ngoc-linh-cay-chu-luc",
     "sources": [
       {
-        "name": "Nông nghiệp Hữu cơ VN",
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/da-nang-dinh-huong-dua-sam-ngoc-linh-tro-thanh-cay-chu-luc-16522.html"
       }
     ],
@@ -3233,7 +3233,7 @@ const ARTICLES = [
     "slug": "bai-ngoc-linh-chi-dan-dia-ly",
     "sources": [
       {
-        "name": "Nông nghiệp Hữu cơ VN",
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/ngoc-linh-tu-4-nam-tuoi-moi-duoc-mang-chi-dan-dia-ly-ngoc-linh-16470.html"
       }
     ],
@@ -3327,7 +3327,7 @@ const ARTICLES = [
     "slug": "bai-ho-chua-quang-ngai-can-day",
     "sources": [
       {
-        "name": "Nông nghiệp Hữu cơ VN",
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/ho-chua-can-tro-day-nong-dan-quang-ngai-chay-dua-cuu-lua-he-thu-16386.html"
       }
     ],
@@ -3374,7 +3374,7 @@ const ARTICLES = [
     "slug": "bai-tuan-le-sang-tao-hoi-an-2026",
     "sources": [
       {
-        "name": "Nông nghiệp Hữu cơ VN",
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/hoi-an-khoi-dong-tuan-le-sang-tao-nam-2026-16385.html"
       }
     ],
@@ -3467,7 +3467,7 @@ const ARTICLES = [
     "slug": "bai-ocop-len-grab",
     "sources": [
       {
-        "name": "Nông nghiệp Hữu cơ VN",
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/da-nang-dua-san-pham-ocop-len-grab-huong-den-tang-doanh-thu-toi-thieu-10-moi-nam-16340.html"
       }
     ],
@@ -3608,7 +3608,7 @@ const ARTICLES = [
     "slug": "bai-san-khau-kich-cau-vong",
     "sources": [
       {
-        "name": "Nông nghiệp Hữu cơ VN",
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/da-nang-san-khau-kich-cau-vong-ra-mat-voi-cuoc-phieu-luu-ky-thu-16263.html"
       }
     ],
@@ -3655,7 +3655,7 @@ const ARTICLES = [
     "slug": "bai-hoi-thao-cand-da-nang",
     "sources": [
       {
-        "name": "Nông nghiệp Hữu cơ VN",
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/hang-nghin-nguoi-doi-mua-xem-khai-mac-hoi-thao-cong-an-nhan-dan-tai-da-nang-16273.html"
       }
     ],
@@ -3702,7 +3702,7 @@ const ARTICLES = [
     "slug": "bai-le-hoi-sam-ngoc-linh-2026",
     "sources": [
       {
-        "name": "Nông nghiệp Hữu cơ VN",
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/le-hoi-sam-ngoc-linh-va-duoc-lieu-quoc-te-da-nang-2026-16272.html"
       }
     ],
@@ -4031,7 +4031,7 @@ const ARTICLES = [
     "slug": "bai-phien-cho-que-hoa-vang",
     "sources": [
       {
-        "name": "Nông nghiệp Hữu cơ VN",
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/lan-toa-van-hoa-ban-dia-va-gia-tri-nong-san-tu-phien-cho-que-hoa-vang-16037.html"
       }
     ],
@@ -4312,7 +4312,7 @@ const ARTICLES = [
     "slug": "bai-dang-cai-le-hoi-sam-ngoc-linh-2026",
     "sources": [
       {
-        "name": "Nông nghiệp Hữu cơ VN",
+        "name": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/da-nang-dang-cai-le-hoi-sam-ngoc-linh-va-duoc-lieu-quoc-te-2026-15946.html"
       }
     ],

@@ -73,12 +73,15 @@ script (cần Python 3, chạy trong thư mục chứa `articles.js`):
 python3 generate-article-pages.py
 ```
 
-Script sẽ tạo/cập nhật `bai/<id>.html` cho bài mới, `article.css`
-(nếu chưa có) và `sitemap.xml`.
+Script sẽ tạo/cập nhật `bai/<id>.html` cho bài mới, `chuyen-muc/<topic>/index.html`
+cho chuyên mục của bài (trang chuyên mục riêng, tự động liệt kê đúng các bài
+thuộc mục), `article.css` (nếu chưa có) và `sitemap.xml`.
 
 **4. Đưa lên GitHub:** gửi `articles.js` + ảnh mới + `bai/<id>.html` mới
-+ `sitemap.xml` cho Muse, hoặc commit các file đó lên repo VietChannel,
-nhánh `main`. Trang tự cập nhật, không cần sửa gì thêm.
++ `chuyen-muc/<topic>/index.html` mới + `sitemap.xml` cho Muse, hoặc commit
+các file đó lên repo VietChannel, nhánh `main`. Trang tự cập nhật, không cần
+sửa gì thêm. Mục "Bài viết cùng chuyên mục" ở cuối mỗi bài và danh sách trang
+chuyên mục được sinh tự động từ cùng `topic`, không cần điền tay.
 
 ## Sửa / xóa bài
 
