@@ -35,7 +35,9 @@ thư mục `images/`, rồi chạy script sinh trang bài (bước 3). **Không 
   ],
   "fieldNote": null,              // ghi chép hiện trường, không có thì để null
   "follow": null,                 // bài bối cảnh liên quan, không có thì để null
-  "related": [],
+  // Mục "Bài viết cùng chuyên mục" ở cuối mỗi bài được tạo TỰ ĐỘNG:
+  // cùng mã topic, trừ bài đang đọc, mới nhất trước, tối đa 4 bài.
+  // Không cần điền "related" nữa (trường cũ, hiện không dùng).
   "sources": [
     { "name": "Tên báo", "url": "https://link-bai-goc" }
   ]

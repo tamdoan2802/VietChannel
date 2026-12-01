@@ -82,12 +82,15 @@
     return '<section class="story-follow"><h2>' + esc(f.title) + '</h2><time datetime="' + esc(f.date) + '">' + esc(f.dateDisplay) + '</time><p>' + esc(f.text) + '</p><a class="text-link" href="' + esc(articleUrl(f.linkHref)) + '">' + esc(f.linkText) + '</a></section>';
   }
 
-  function relatedHTML(a) {
-    if (!a.related || !a.related.length) return '';
-    var items = a.related.map(function (r) {
-      return '<li><a href="' + esc(articleUrl(r.href)) + '">' + esc(r.title) + '</a><p>' + esc(r.text) + '</p></li>';
+  function sameCategoryHTML(a) {
+    var list = ARTICLES.filter(function (x) { return x.topic === a.topic && x.id !== a.id; })
+      .sort(function (x, y) { return y.date.localeCompare(x.date); })
+      .slice(0, 4);
+    if (!list.length) return '';
+    var items = list.map(function (x) {
+      return '<li><a href="/bai/' + esc(x.id) + '.html">' + esc(x.title) + '</a><p>' + esc(x.place) + ' · ' + esc(x.dateDisplay) + '</p></li>';
     }).join('');
-    return '<section class="story-related"><h2>Đi tiếp từ bài này</h2><ul>' + items + '</ul></section>';
+    return '<section class="story-related"><h2>Bài viết cùng chuyên mục</h2><ul>' + items + '</ul></section>';
   }
 
   function feedbackHTML(a) {
@@ -117,7 +120,7 @@
       + '<header class="reading story-heading"><div class="eyebrow"><span></span> ' + esc(a.category) + '</div><h1>' + esc(a.title) + '</h1>'
       + '<div class="meta"><a class="venue-link" href="' + venueHref(a.place) + '">' + esc(a.place) + '</a><time datetime="' + esc(a.date) + '">' + esc(a.dateDisplay) + '</time></div></header>'
       + '<figure class="story-photo"><img src="' + esc(a.image) + '" alt="" width="720" height="480" fetchpriority="high">' + (a.caption ? '<figcaption>' + esc(a.caption) + '</figcaption>' : '') + '</figure>'
-      + '<div class="reading story-copy">' + body + sourceLine(a) + fieldNoteHTML(a) + followHTML(a) + relatedHTML(a) + '</div>'
+      + '<div class="reading story-copy">' + body + sourceLine(a) + fieldNoteHTML(a) + followHTML(a) + sameCategoryHTML(a) + '</div>'
       + '</article>' + feedbackHTML(a) + '</main>'
       + '<footer><div class="shell foot"><div><a class="brand foot-brand" href="#top"><span>VietChannel</span></a><p>Viết về Việt Nam.</p></div><p>Viết là nghề. Việt là nơi mỗi câu chuyện bắt đầu.</p><div class="foot-links"><a href="#dia-danh">Theo địa danh</a></div></div></footer>'
       + '</div>';
