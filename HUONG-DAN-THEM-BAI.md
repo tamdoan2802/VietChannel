@@ -1,7 +1,8 @@
 # Thêm bài mới cho VietChannel
 
 Bài viết nằm trong file **`articles.js`**. Chỉ sửa file này + thêm ảnh vào
-thư mục `images/`. **Không sửa `index.html` và `render.js`.**
+thư mục `images/`, rồi chạy script sinh trang bài (bước 3). **Không sửa
+`index.html` và `render.js`.**
 
 ## Thêm 1 bài (3 bước)
 
@@ -62,9 +63,20 @@ Muốn có ghi chép hiện trường thì thay `fieldNote: null` bằng:
 }
 ```
 
-**3. Đưa lên GitHub:** gửi file `articles.js` + ảnh mới cho Muse, hoặc commit
-2 file đó lên repo VietChannel, nhánh `main`. Trang tự cập nhật, không cần
-sửa gì thêm.
+**3. Sinh trang riêng cho bài + cập nhật sitemap:** mỗi bài có đường dẫn
+riêng dạng `vietchannel.vn/bai/<id>.html` để Google lập chỉ mục. Chạy
+script (cần Python 3, chạy trong thư mục chứa `articles.js`):
+
+```
+python3 generate-article-pages.py
+```
+
+Script sẽ tạo/cập nhật `bai/<id>.html` cho bài mới, `article.css`
+(nếu chưa có) và `sitemap.xml`.
+
+**4. Đưa lên GitHub:** gửi `articles.js` + ảnh mới + `bai/<id>.html` mới
++ `sitemap.xml` cho Muse, hoặc commit các file đó lên repo VietChannel,
+nhánh `main`. Trang tự cập nhật, không cần sửa gì thêm.
 
 ## Sửa / xóa bài
 

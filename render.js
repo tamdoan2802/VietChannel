@@ -11,6 +11,7 @@
       .replace(/"/g, '&quot;');
   }
   function venueHref(place) { return '#o-noi-' + encodeURIComponent(place); }
+  function articleUrl(href) { return href && href.indexOf('#bai-') === 0 ? '/bai/' + href.slice(5) + '.html' : href; }
 
   function sourceLink(a) {
     var s = a.sources && a.sources[0];
@@ -32,7 +33,7 @@
     return '<article class="article-card" id="' + esc(a.id) + '" data-topic="' + esc(a.topic) + '" data-region="' + esc(a.region) + '">'
       + '<figure><img src="' + esc(a.image) + '" alt="" width="720" height="480" loading="lazy"></figure>'
       + '<div class="card-content">' + (a.caption ? '<p class="card-caption">' + esc(a.caption) + '</p>' : '') + '<div class="kicker">' + esc(a.category) + '</div>'
-      + '<h3><a href="#' + esc(a.slug) + '">' + esc(a.title) + '</a></h3>'
+      + '<h3><a href="/bai/' + esc(a.id) + '.html">' + esc(a.title) + '</a></h3>'
       + '<div class="meta"><a class="venue-link" href="' + venueHref(a.place) + '">' + esc(a.place) + '</a><time datetime="' + esc(a.date) + '">' + esc(a.dateDisplay) + '</time></div>'
       + '<p class="article-summary">' + esc(a.excerpt) + '</p>'
       + cardSource(a) + '</div></article>';
@@ -42,7 +43,7 @@
     var s = a.sources && a.sources[0];
     return '<article class="feature"><figure class="feature-photo"><img src="' + esc(a.image) + '" alt="" width="720" height="480" fetchpriority="high"><figcaption>' + esc(a.caption || a.place) + '</figcaption></figure>'
       + '<div class="feature-copy"><div class="eyebrow"><span></span> BÀI NỔI BẬT</div>'
-      + '<h2><a href="#' + esc(a.slug) + '">' + esc(a.title) + '</a></h2><p>' + esc(a.excerpt) + '</p>'
+      + '<h2><a href="/bai/' + esc(a.id) + '.html">' + esc(a.title) + '</a></h2><p>' + esc(a.excerpt) + '</p>'
       + '<div class="feature-byline"><time datetime="' + esc(a.date) + '">' + esc(a.dateDisplay) + '</time>'
       + (s ? '<span>' + esc(s.name) + '</span>' + sourceLink(a) : '')
       + '</div></div></article>';
@@ -50,7 +51,7 @@
 
   function latestHTML(list) {
     return list.map(function (a) {
-      return '<li><div class="latest-meta"><span>' + esc(a.place) + '</span><time datetime="' + esc(a.date) + '">' + esc(a.dateDisplay) + '</time></div><a href="#' + esc(a.slug) + '">' + esc(a.title) + '</a></li>';
+      return '<li><div class="latest-meta"><span>' + esc(a.place) + '</span><time datetime="' + esc(a.date) + '">' + esc(a.dateDisplay) + '</time></div><a href="/bai/' + esc(a.id) + '.html">' + esc(a.title) + '</a></li>';
     }).join('');
   }
 
@@ -68,13 +69,13 @@
   function followHTML(a) {
     var f = a.follow;
     if (!f) return '';
-    return '<section class="story-follow"><h2>' + esc(f.title) + '</h2><time datetime="' + esc(f.date) + '">' + esc(f.dateDisplay) + '</time><p>' + esc(f.text) + '</p><a class="text-link" href="' + esc(f.linkHref) + '">' + esc(f.linkText) + '</a></section>';
+    return '<section class="story-follow"><h2>' + esc(f.title) + '</h2><time datetime="' + esc(f.date) + '">' + esc(f.dateDisplay) + '</time><p>' + esc(f.text) + '</p><a class="text-link" href="' + esc(articleUrl(f.linkHref)) + '">' + esc(f.linkText) + '</a></section>';
   }
 
   function relatedHTML(a) {
     if (!a.related || !a.related.length) return '';
     var items = a.related.map(function (r) {
-      return '<li><a href="' + esc(r.href) + '">' + esc(r.title) + '</a><p>' + esc(r.text) + '</p></li>';
+      return '<li><a href="' + esc(articleUrl(r.href)) + '">' + esc(r.title) + '</a><p>' + esc(r.text) + '</p></li>';
     }).join('');
     return '<section class="story-related"><h2>Đi tiếp từ bài này</h2><ul>' + items + '</ul></section>';
   }
