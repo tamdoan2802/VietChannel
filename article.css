@@ -206,21 +206,21 @@ footer{background:#26352f;color:#fff8e9}
 #menu-toggle{display:none}
 .mobile-shortcuts{display:none}
 .mobile-menu{display:none}
-.story-top #open-search,.story-top #menu-toggle{display:none}
+.story-top #open-search{display:none}
 @media(max-width:820px){
  .nav-shell{display:none}
  .utility{display:flex;justify-content:space-between;align-items:center;gap:.5rem;flex-wrap:wrap}
  .utility>span:first-child{display:none}
  .utility-center{justify-self:start;min-height:44px;display:inline-flex;align-items:center}
  .utility>div>a{display:none}
- #menu-toggle{display:inline-flex;align-items:center;gap:.35rem;border:0;background:none;min-height:44px;min-width:44px;padding:0 .5rem;color:var(--deep-red);font-weight:700}
  .mobile-shortcuts{display:flex;border-bottom:1px solid var(--rule);background:#fcf8f0}
- .mobile-shortcuts a{flex:1;display:flex;align-items:center;justify-content:center;min-height:44px;padding:.5rem .25rem;font-weight:700;font-size:.9rem;text-align:center}
- .mobile-shortcuts a+a{border-left:1px solid var(--rule)}
+ .mobile-shortcuts a{flex:1;min-width:0;display:flex;align-items:center;justify-content:center;min-height:44px;padding:.5rem .25rem;font-weight:700;font-size:.9rem;line-height:1.25;text-align:center;overflow-wrap:anywhere}
+ .mobile-shortcuts #menu-toggle{flex:1;min-width:0;display:flex;align-items:center;justify-content:center;min-height:44px;padding:.5rem .25rem;font-weight:700;font-size:.9rem;line-height:1.25;text-align:center;overflow-wrap:anywhere;background:none;border:0;font-family:inherit;color:inherit;cursor:pointer}
+ .mobile-shortcuts>*+*{border-left:1px solid var(--rule)}
  .mobile-menu:not([hidden]){display:block;background:var(--light);border-bottom:1px solid var(--rule)}
  .mobile-menu a{display:flex;align-items:center;min-height:44px;padding:.5rem 1rem;border-top:1px solid var(--rule);font-weight:600}
  .mobile-menu a[aria-current="page"]{font-weight:700;color:var(--red);box-shadow:inset 3px 0 0 var(--red);padding-left:calc(1rem - 3px)}
- .story-top #open-search,.story-top #menu-toggle{display:inline-flex;align-items:center;gap:.35rem;border:0;background:none;min-height:44px;min-width:44px;padding:0 .5rem;color:var(--deep-red);font-weight:700}
+ .story-top #open-search{display:inline-flex;align-items:center;gap:.35rem;border:0;background:none;min-height:44px;min-width:44px;padding:0 .5rem;color:var(--deep-red);font-weight:700}
  .story-top-journal{display:none}
 }
 
