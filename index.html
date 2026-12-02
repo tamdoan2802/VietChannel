@@ -322,7 +322,7 @@ footer{background:#26352f;color:#fff8e9}
 <h3 id="result-title" class="result-title" hidden></h3>
 <div id="active-filters" class="active-filters" hidden></div>
 <div class="archive-grid" id="archive-grid"></div>
-<div class="load-more" id="load-more" hidden><p class="load-count" id="load-count" role="status" aria-live="polite"></p><button class="editorial-button" type="button" id="load-more-btn">Xem thêm 10 bài</button></div>
+<div class="load-more" id="load-more" hidden><p class="load-count" id="load-count" role="status" aria-live="polite"></p><button class="editorial-button" type="button" id="load-more-btn">Xem thêm</button></div>
 <div class="empty" id="empty" hidden><h3>Không tìm thấy bài phù hợp.</h3>
 <p>Thử một địa danh khác hoặc bỏ bớt bộ lọc.</p>
 <div class="empty-actions"><button class="editorial-button" type="button" id="empty-fix">Sửa từ khóa</button><button class="text-link" type="button" id="empty-clear">Xóa từ khóa và bộ lọc</button></div></div></section>
@@ -347,7 +347,7 @@ const placeWords=new Map(articles.map(a=>[a,wordSet(a.querySelector('.venue-link
 articles.forEach(a=>{a._date=a.querySelector('time').getAttribute('datetime');});
 let exact='';
 let shown=10;
-const GROUP_N=4;
+const GROUP_N=3;
 const groupShown={};
 const reset=()=>{search.value='';topic.value='';region.value='';venueSel.value='';exact='';};
 window.setOfflineVenue=(name)=>{reset();if(articles.some(a=>a.querySelector('.venue-link').textContent===name)){exact=name;venueSel.value=name;}shown=10;update();writeURL(false);};
@@ -429,7 +429,7 @@ function update(){
    const show=Math.min(groupShown[sec.dataset.topic]||GROUP_N,total);
    cards.forEach((c,i)=>{c.hidden=i>=show;});
    const tm=sec.querySelector('.topic-more');
-   if(total>show){tm.hidden=false;tm.querySelector('.load-count').textContent='Đã xem '+show+'/'+total+' bài';tm.querySelector('button').textContent='Xem thêm '+Math.min(GROUP_N,total-show)+' bài';}
+   if(total>show){tm.hidden=false;tm.querySelector('.load-count').textContent='Đã xem '+show+'/'+total+' bài';tm.querySelector('button').textContent='Xem thêm';}
    else{tm.hidden=true;}
   });
  }else{
@@ -451,7 +451,7 @@ function update(){
     sec.querySelector('.topic-more').hidden=true;
    });
   }
-  if(n>shown){more.hidden=false;document.querySelector('#load-count').textContent='Đã xem '+shown+'/'+n+' bài';document.querySelector('#load-more-btn').textContent='Xem thêm '+Math.min(10,n-shown)+' bài';}
+  if(n>shown){more.hidden=false;document.querySelector('#load-count').textContent='Đã xem '+shown+'/'+n+' bài';document.querySelector('#load-more-btn').textContent='Xem thêm';}
   else{more.hidden=true;}
  }
  const rt=document.querySelector('#result-title');
