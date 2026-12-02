@@ -44,7 +44,7 @@
     if (!list.length) return '';
     return '<section class="topic-group" data-topic="' + esc(topic) + '"><h3 class="topic-heading">' + esc(list[0].category) + '</h3><div class="topic-cards">'
       + list.map(cardHTML).join('') + '</div>'
-      + '<div class="load-more topic-more" hidden><p class="load-count" role="status" aria-live="polite"></p><button class="editorial-button" type="button" data-topic-more="' + esc(topic) + '">Xem thêm</button></div></section>';
+      + '<div class="load-more topic-more" hidden><button class="editorial-button" type="button" data-topic-more="' + esc(topic) + '">Xem thêm</button></div></section>';
   }
 
   var TOPIC_ORDER = ['nong-nghiep-moi-truong', 'khoa-hoc-cong-nghe', 'giao-thong-ha-tang', 'van-hoa-doi-song', 'kinh-te-xa-hoi', 'doanh-nghiep-doanh-nhan', 'goc-nhin'];
@@ -95,15 +95,13 @@
     var slug = a.slug;
     return '<section class="reading story-feedback" id="' + esc(slug) + '-gop-y" aria-labelledby="' + esc(slug) + '-feedback-heading">'
       + '<div class="eyebrow"><span></span> TỪ BẠN ĐỌC</div><h2 id="' + esc(slug) + '-feedback-heading">Gửi chuyện từ vùng đất này</h2>'
-      + '<p>Bạn đã từng đến ' + esc(a.place) + ', hoặc gọi nơi này là nhà? Hãy kể một điều bạn nhớ, một người nên gặp, hoặc một chi tiết bài viết còn bỏ sót.</p>'
       + '<form id="' + esc(slug) + '-feedback-form" class="offline-feedback" data-story="' + esc(a.id) + '">'
       + '<input type="hidden" name="article" value="' + esc(a.id) + '">'
       + '<label for="' + esc(slug) + '-story-message">Trải nghiệm hoặc góp ý của bạn</label>'
-      + '<textarea id="' + esc(slug) + '-story-message" name="message" rows="5" required minlength="20" maxlength="2500" aria-describedby="' + esc(slug) + '-story-hint ' + esc(slug) + '-story-privacy" placeholder="Chuyện xảy ra ở đâu, khi nào? Điều gì khiến bạn nhớ?"></textarea>'
+      + '<textarea id="' + esc(slug) + '-story-message" name="message" rows="5" required minlength="20" maxlength="2500" aria-describedby="' + esc(slug) + '-story-hint" placeholder="Chuyện xảy ra ở đâu, khi nào? Điều gì khiến bạn nhớ?"></textarea>'
       + '<p id="' + esc(slug) + '-story-hint" class="hint">20–2.500 ký tự.</p>'
       + '<div class="story-fields"><div><label for="' + esc(slug) + '-story-name">Tên hoặc bút danh <small>(không bắt buộc)</small></label><input id="' + esc(slug) + '-story-name" name="name" maxlength="80" autocomplete="nickname"></div>'
       + '<div><label for="' + esc(slug) + '-story-email">Email nếu bạn muốn được liên hệ <small>(không bắt buộc)</small></label><input id="' + esc(slug) + '-story-email" name="email" type="email" maxlength="160" autocomplete="email"></div></div>'
-      + '<p id="' + esc(slug) + '-story-privacy" class="hint">Bản HTML không gửi dữ liệu. Nếu muốn góp ý, tải nội dung thành tệp văn bản rồi tự gửi lại cho người đã chia sẻ bản demo.</p>'
       + '<button class="editorial-button" type="submit">Tải góp ý (.txt)</button><p id="' + esc(slug) + '-feedback-status" class="hint" role="status" aria-live="polite"></p>'
       + '</form></section>';
   }
