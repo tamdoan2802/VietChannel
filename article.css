@@ -39,7 +39,7 @@ section,article[id]{scroll-margin-top:20px}
 .nav .nav-home{color:var(--deep-red);border-color:var(--red)}
 .front{padding:2rem 0 3rem}
 .section-line{display:flex;align-items:center;justify-content:space-between;gap:.5rem;border-bottom:1px solid var(--rule);padding-bottom:.5rem;margin-bottom:1rem}
-.section-line h2{font:700 1.7rem/1.1 var(--serif);letter-spacing:-.024em}.hot-heading{display:flex;align-items:center;gap:.5rem}.hot-heading .hot-icon{flex:none;color:var(--red);animation:hot-pulse 1.6s ease-in-out infinite}@keyframes hot-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.14)}}@media(prefers-reduced-motion:reduce){.hot-heading .hot-icon{animation:none}}
+.section-line h2{font:700 1.7rem/1.1 var(--serif);letter-spacing:-.024em}.hot-heading{display:flex;align-items:center;gap:.5rem}.hot-heading .hot-icon{flex:none;color:var(--red);animation:hot-pulse 1.6s ease-in-out infinite}@keyframes hot-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.14)}}@media(prefers-reduced-motion:reduce){.hot-heading .hot-icon,.nav-hot .hot-icon{animation:none}}
 .front-grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(1.5rem,2vw,2rem);align-items:stretch}
 .feature{min-width:0;background:#f0e7d6;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);border:1px solid var(--rule);overflow:hidden}
 .feature-photo{position:relative;min-height:390px;background:var(--teal);border-radius:12px;overflow:hidden}
@@ -144,7 +144,7 @@ footer{background:#26352f;color:#fff8e9}
 .venue-link{color:var(--deep-red);text-decoration:underline;text-decoration-color:#b98475;text-underline-offset:3px}
 .card-content h3 a:hover,.card-content h3 a:focus-visible{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;color:var(--deep-red)}
 
-.nameplate .brand img{width:clamp(8rem,17vw,12rem);height:auto}.foot-brand img{width:6rem;height:auto}.nav{flex-wrap:wrap;justify-content:center}.nav a{white-space:nowrap}
+.nameplate .brand img{width:clamp(8rem,17vw,12rem);height:auto}.foot-brand img{width:6rem;height:auto}.nav{flex-wrap:wrap;justify-content:center}.nav a{white-space:nowrap}.nav a.nav-hot{display:inline-flex;align-items:center;gap:.35rem}.nav-hot .hot-icon{flex:none;color:var(--red);animation:hot-pulse 1.6s ease-in-out infinite}
 
 .story-top{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:clamp(.5rem,1vw,.875rem);min-height:74px}
 .story-top .brand{font-size:clamp(1.8rem,5vw,2.65rem);gap:.42rem}
