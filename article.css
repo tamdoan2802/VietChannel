@@ -213,6 +213,7 @@ footer{background:#26352f;color:#fff8e9}
  .utility>span:first-child{display:none}
  .utility-center{justify-self:start;min-height:44px;display:inline-flex;align-items:center}
  .utility>div>a{display:none}
+ .mobile-bar{position:sticky;top:0;z-index:55;box-shadow:0 6px 16px rgba(36,43,39,.08)}
  .mobile-shortcuts{display:flex;border-bottom:1px solid var(--rule);background:#fcf8f0}
  .mobile-shortcuts a{flex:1;min-width:0;display:flex;align-items:center;justify-content:center;gap:.4rem;min-height:44px;padding:.5rem .25rem;font-weight:700;font-size:.9rem;line-height:1.25;text-align:center;overflow-wrap:anywhere}.mobile-shortcuts a .hot-icon{flex:none;color:var(--red)}
  .mobile-shortcuts #menu-toggle{flex:1;min-width:0;display:flex;align-items:center;justify-content:center;gap:.45rem;min-height:44px;padding:.5rem .25rem;font-weight:700;font-size:.9rem;line-height:1.25;text-align:center;overflow-wrap:anywhere;background:none;border:0;font-family:inherit;color:inherit;cursor:pointer}.mobile-shortcuts #menu-toggle .menu-icon{flex:none}
