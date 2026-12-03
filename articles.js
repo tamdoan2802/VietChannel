@@ -23,15 +23,7 @@ const ARTICLES = [
       "Khu liên hợp được xây dựng trên diện tích 58,42 ha, nằm liền kề Khu công nghệ cao Đà Nẵng. Trong đó, diện tích đất sản xuất công nghiệp chiếm 43,17 ha, khu sản xuất chính rộng hơn 30 ha với ba phân xưởng hàn, sơn và lắp ráp, tổng diện tích sàn gần 200.000 m².",
       "Theo thiết kế, nhà máy có công suất khoảng 150.000 xe/năm, tương đương 40 xe/giờ. Các dòng sản phẩm dự kiến gồm ô tô hybrid, xe điện thuần túy (EV) và xe điện mở rộng phạm vi hoạt động (EREV), phục vụ nhu cầu trong nước và từng bước hướng đến thị trường xuất khẩu. Theo kế hoạch, chiếc ô tô đầu tiên dự kiến xuất xưởng vào quý IV/2028, tạo việc làm cho khoảng 1.500 lao động."
     ],
-    "fieldNote": {
-      "title": "Ghi chép từ hiện trường",
-      "place": "Cụm công nghiệp Hòa Liên",
-      "body": [
-        "Đại biểu, lãnh đạo thành phố Đà Nẵng cùng đại diện Tập đoàn Tân Thành Đô thực hiện nghi thức khởi công Khu liên hợp sản xuất, lắp ráp ô tô NewCity."
-      ],
-      "creditName": "BP",
-      "creditUrl": "https://nongnghiephuuco.vn/da-nang-khoi-cong-nha-may-o-to-cong-suat-150000-xe-moi-nam-18807.html"
-    },
+    "fieldNote": null,
     "follow": null,
     "related": [
       {
@@ -140,7 +132,7 @@ const ARTICLES = [
       "Bên cạnh tham quan, du khách còn được trải nghiệm nghề đan lát, xâu cườm, đánh bắt cá niên, bắn nỏ, giã gạo, thưởng thức ẩm thực vùng cao và giao lưu cồng chiêng. Phiên chợ nông sản vùng cao cũng mở thêm hướng tiêu thụ sản phẩm, tạo thêm nguồn thu cho cộng đồng."
     ],
     "fieldNote": {
-      "title": "Ghi chép từ hiện trường",
+      "title": "Thông tin thêm",
       "place": "Khu di tích Khu ủy Khu V, Phước Trà",
       "body": [
         "Tại ngày hội, người đến xem không chỉ nghe cồng chiêng. Bài gốc ghi nhận các hoạt động trình diễn và trải nghiệm nghề thủ công, trong đó có đan lát và xâu cườm."
@@ -182,14 +174,14 @@ const ARTICLES = [
     "place": "Quế Phước",
     "date": "2026-11-22",
     "dateDisplay": "22/11/2026",
-    "excerpt": "Bẫy ảnh và dấu vết trong rừng giúp lực lượng bảo tồn theo dõi đàn voi chín cá thể. Đây là chuyện về bảo tồn, không phải gợi ý tìm voi ngoài thực địa.",
+    "excerpt": "Chín cá thể voi ở Quế Phước để lại dấu vết qua bẫy ảnh và dấu chân trong rừng, giúp lực lượng bảo vệ rừng nắm được hành trình của đàn.",
     "image": "images/que-phuoc.webp",
     "featured": false,
     "body": [
       "Bẫy ảnh và dấu vết trong rừng giúp lực lượng bảo tồn theo dõi đàn voi chín cá thể. Đây là chuyện về bảo tồn, không phải gợi ý tìm voi ngoài thực địa."
     ],
     "fieldNote": {
-      "title": "Ghi chép từ hiện trường",
+      "title": "Thông tin thêm",
       "place": "Rừng Quế Phước",
       "body": [
         "Bài gốc dẫn ghi nhận của lực lượng bảo vệ rừng: ngoài bẫy ảnh, dấu chân trên đất ẩm và cây cỏ bị voi tác động giúp họ lần theo hoạt động của đàn."
@@ -267,7 +259,7 @@ const ARTICLES = [
     "place": "Hội An",
     "date": "2026-11-18",
     "dateDisplay": "18/11/2026",
-    "excerpt": "Phố cổ và Quảng trường sông Hoài dự kiến đón lễ hội đèn lồng quốc tế từ 3 đến 6/12/2026. Một dịp nhìn Hội An kể chuyện di sản bằng ánh sáng. Nếu định ghé, hãy xem lại lịch trước khi đi.",
+    "excerpt": "Lễ hội đèn lồng quốc tế dự kiến diễn ra từ 3 đến 6/12/2026 ở phố cổ và Quảng trường sông Hoài; khách định ghé nên kiểm tra lại lịch trước khi đi.",
     "image": "images/hoi-an-den-long.webp",
     "featured": true,
     "body": [
@@ -429,7 +421,7 @@ const ARTICLES = [
     "category": "Văn hóa - Đời sống",
     "date": "2026-11-16",
     "dateDisplay": "16/11/2026",
-    "excerpt": "Hội trại “Đại đoàn kết toàn dân tộc” và “Ngày Văn hóa Việt Nam” với chủ đề “Về chung một nhà” diễn ra từ 12 đến 15/11 tại thôn Nam Thành, xã Hòa Vang, thu hút đông đảo người dân tham gia.",
+    "excerpt": "Bảy trại cùng tham gia hội trại từ 12 đến 15/11 tại thôn Nam Thành, xã Hòa Vang, với trò chơi dân gian, thời trang tái chế và đêm lửa trại đoàn kết.",
     "featured": false,
     "fieldNote": null,
     "follow": null,
@@ -485,7 +477,7 @@ const ARTICLES = [
       "Quốc lộ 14D là tuyến giao thông quan trọng kết nối khu vực phía Tây thành phố với Cửa khẩu quốc tế Nam Giang. Trước đó, từ ngày 10/10/2026, các phương tiện tải trọng lớn từ 4 trục trở lên tạm dừng lưu thông trên tuyến để bảo đảm an toàn giao thông và phục vụ thi công."
     ],
     "fieldNote": {
-      "title": "Ghi chép từ hiện trường",
+      "title": "Thông tin thêm",
       "place": "Quốc lộ 14D",
       "body": [
         "Tại buổi khảo sát, các đơn vị thống nhất tạo điều kiện cho xe chở hàng lưu thông đến hết năm 2026, đồng thời xây dựng lộ trình kiểm soát tải trọng. Lực lượng Cảnh sát giao thông sẽ tăng cường tuần tra, kiểm soát trên toàn tuyến trong quá trình nâng cấp."
@@ -566,15 +558,7 @@ const ARTICLES = [
     "dateDisplay": "31/10/2026",
     "excerpt": "Ba dự án giao thông trọng điểm phía Nam Đà Nẵng — đường vào Khu công nghiệp Tam Thăng mở rộng, đường trục chính Tam Hòa và đường ven biển 129 — đang vướng giải phóng mặt bằng; thành phố yêu cầu tháo gỡ tồn đọng, cơ bản bàn giao mặt bằng trước 30/11/2026.",
     "featured": false,
-    "fieldNote": {
-      "body": [
-        "Phó Chủ tịch UBND thành phố Trần Nam Hưng kiểm tra hồ sơ, trao đổi với các đơn vị liên quan nhằm tháo gỡ khó khăn trong công tác giải phóng mặt bằng dự án."
-      ],
-      "creditName": "MP",
-      "creditUrl": "https://banduong.vn/Da-Nang-Thao-nut-that-mat-bang-cho-3-du-an-giao-thong-phia-Nam-d28758.html",
-      "place": "Đà Nẵng",
-      "title": "Ghi chép từ hiện trường"
-    },
+    "fieldNote": null,
     "follow": null,
     "id": "thao-nut-that-mat-bang",
     "image": "images/thao-nut-that-mat-bang.webp",
@@ -729,15 +713,7 @@ const ARTICLES = [
     "dateDisplay": "23/10/2026",
     "excerpt": "Ngày 22/10, Đà Nẵng tổ chức Chương trình kết nối giao thương tại xã Nam Phước với hơn 50 gian hàng, tạo cơ hội để doanh nghiệp, hợp tác xã quảng bá nông sản và sản phẩm OCOP, tiếp cận nhà phân phối và tìm đối tác tiêu thụ trong nước và xuất khẩu.",
     "featured": false,
-    "fieldNote": {
-      "body": [
-        "Các sản phẩm nông sản, đặc sản địa phương và sản phẩm OCOP được trưng bày tại gian hàng, góp phần quảng bá thương hiệu, kết nối giao thương và mở rộng thị trường tiêu thụ."
-      ],
-      "creditName": "TN",
-      "creditUrl": "https://nongnghiephuuco.vn/da-nang-ket-noi-giao-thuong-mo-rong-dau-ra-cho-nong-san-va-san-pham-ocop-18082.html",
-      "place": "xã Nam Phước",
-      "title": "Ghi chép từ hiện trường"
-    },
+    "fieldNote": null,
     "follow": null,
     "id": "ket-noi-giao-thuong-ocop",
     "image": "images/ket-noi-giao-thuong-ocop.webp",
@@ -856,15 +832,7 @@ const ARTICLES = [
     "dateDisplay": "22/10/2026",
     "excerpt": "Dòng vốn bất động sản dịch chuyển về phía Nam Đà Nẵng: trong 5 tháng đầu năm 2026, doanh thu dịch vụ kinh doanh bất động sản đạt 7.898 tỷ đồng, tăng 17,7%; Vịnh An Hòa City tại xã Núi Thành nổi lên nhờ quy mô gần 100 ha và kết nối với Khu kinh tế mở Chu Lai.",
     "featured": false,
-    "fieldNote": {
-      "body": [
-        "Hệ thống nhà xưởng, hạ tầng giao thông và các khu sản xuất tại khu vực Chu Lai tạo nền tảng phát triển công nghiệp, thúc đẩy nhu cầu đô thị hóa và bất động sản phía Nam Đà Nẵng."
-      ],
-      "creditName": "Fanpage Vịnh An Hòa - Vịnh An Hòa City",
-      "creditUrl": "https://thuonggiaonline.vn/vinh-an-hoa-tro-thanh-tam-diem-cua-thi-truong-bat-dong-san-o-da-nang-post573778.html",
-      "place": "Khu kinh tế mở Chu Lai",
-      "title": "Ghi chép từ hiện trường"
-    },
+    "fieldNote": null,
     "follow": null,
     "id": "vinh-an-hoa-bds",
     "image": "images/vinh-an-hoa-bds.webp",
@@ -900,15 +868,7 @@ const ARTICLES = [
     "dateDisplay": "22/10/2026",
     "excerpt": "Vịnh An Hòa City tại Núi Thành được quy hoạch 99,6 ha với 2.741 sản phẩm, định hướng đô thị đa chức năng gắn với công nghiệp, logistics và hạ tầng giao thông của khu vực Chu Lai.",
     "featured": false,
-    "fieldNote": {
-      "body": [
-        "Phối cảnh tổng thể Vịnh An Hòa, định hướng phát triển không gian đô thị ven biển gắn với cảnh quan, thương mại và hệ thống hạ tầng đồng bộ."
-      ],
-      "creditName": "Fanpage Vịnh An Hoà City",
-      "creditUrl": "https://nguonluc.com.vn/vinh-an-hoa-city-do-thi-trung-tam-kinh-te-moi-cuc-nam-da-nang-a27581.html",
-      "place": "Núi Thành",
-      "title": "Ghi chép từ hiện trường"
-    },
+    "fieldNote": null,
     "follow": null,
     "id": "vinh-an-hoa-city",
     "image": "images/vinh-an-hoa-city.webp",
@@ -991,7 +951,7 @@ const ARTICLES = [
     "place": "Miền núi Đà Nẵng",
     "date": "2026-10-15",
     "dateDisplay": "15/10/2026",
-    "excerpt": "Bài viết ghi nhận hư hỏng trên một số tuyến qua Phước Trà và cách địa phương ưu tiên sửa chữa. Đây là bối cảnh lúc đăng, không phải cập nhật giao thông hiện tại.",
+    "excerpt": "Hư hỏng trên các tuyến qua Phước Trà sau mùa mưa và thứ tự ưu tiên sửa chữa của địa phương, ghi nhận tại thời điểm đăng bài.",
     "image": "images/duong-vung-cao.webp",
     "featured": false,
     "body": [
@@ -1068,15 +1028,7 @@ const ARTICLES = [
     "dateDisplay": "08/10/2026",
     "excerpt": "Từ những rẫy sắn, bắp hiệu quả thấp đến vùng dược liệu dưới chân núi Ngọc Linh và những lồng cá giữa lòng hồ Sông Tranh 2, người dân miền núi Đà Nẵng đang chuyển đổi sinh kế dựa trên lợi thế tự nhiên của từng địa phương.",
     "featured": false,
-    "fieldNote": {
-      "body": [
-        "Cán bộ Trung tâm Khuyến nông Đà Nẵng khảo sát, hướng dẫn người dân chăm sóc cây đương quy tại xã Trà Linh."
-      ],
-      "creditName": "HA",
-      "creditUrl": "https://nongnghiephuuco.vn/da-nang-mo-huong-sinh-ke-moi-tu-loi-the-vung-cao-17683.html",
-      "place": "xã Trà Linh",
-      "title": "Ghi chép từ hiện trường"
-    },
+    "fieldNote": null,
     "follow": null,
     "id": "sinh-ke-vung-cao",
     "image": "images/sinh-ke-vung-cao.webp",
@@ -1112,7 +1064,7 @@ const ARTICLES = [
     "place": "Lý Sơn",
     "date": "2026-10-07",
     "dateDisplay": "07/10/2026",
-    "excerpt": "Từ những chuyến biển đến công đoạn làm chả, bài viết kể cách người dân trên đảo tạo thêm thu nhập từ hải sản đánh bắt được.",
+    "excerpt": "Chả cá ở Lý Sơn bắt đầu từ những chuyến biển, qua công đoạn làm chả của người dân trên đảo để tăng thu nhập từ hải sản đánh bắt được.",
     "image": "images/ly-son.webp",
     "featured": false,
     "body": [
@@ -1225,7 +1177,7 @@ const ARTICLES = [
       "creditName": "QV",
       "creditUrl": "https://nongnghiephuuco.vn/so-hoa-kinh-te-vuon-mo-du-dia-tang-truong-moi-cho-da-nang-17553.html",
       "place": "Tiên Phước",
-      "title": "Ghi chép từ hiện trường"
+      "title": "Thông tin thêm"
     },
     "follow": null,
     "id": "so-hoa-kinh-te-vuon",
@@ -1260,7 +1212,7 @@ const ARTICLES = [
     "category": "Văn hóa - Đời sống",
     "date": "2026-10-02",
     "dateDisplay": "02/10/2026",
-    "excerpt": "Sáng 1/10, TP. Đà Nẵng tổ chức lễ kỷ niệm 150 năm ngày sinh cụ Huỳnh Thúc Kháng (1/10/1876 - 1/10/2026), tưởng nhớ một chí sĩ yêu nước, nhà văn hóa, nhà báo và nhà lãnh đạo có nhiều đóng góp đối với đất nước.",
+    "excerpt": "Lễ kỷ niệm sáng 1/10 có Chủ tịch Quốc hội Trần Thanh Mẫn, Phó Chủ tịch nước Võ Thị Ánh Xuân cùng đại diện gia tộc cụ Huỳnh Thúc Kháng tham dự.",
     "featured": false,
     "fieldNote": null,
     "follow": null,
@@ -1298,15 +1250,7 @@ const ARTICLES = [
     "dateDisplay": "28/09/2026",
     "excerpt": "Bên cạnh Sâm Ngọc Linh, nhiều sản phẩm từ dược liệu và sản vật núi rừng vùng cao Đà Nẵng đang được đưa đến gần hơn với thị trường, mở thêm sinh kế cho người dân.",
     "featured": false,
-    "fieldNote": {
-      "body": [
-        "Nhiều sản phẩm dược liệu như nấm linh chi, nấm lim xanh được giới thiệu, quảng bá, góp phần mở rộng thị trường cho sản vật vùng cao."
-      ],
-      "creditName": "QK",
-      "creditUrl": "https://nongnghiephuuco.vn/duoc-lieu-vung-cao-da-nang-tim-duong-ra-thi-truong-mo-sinh-ke-cho-nguoi-dan-17448.html",
-      "place": "Chương trình giới thiệu, quảng bá Sâm Ngọc Linh và dược liệu TP. Đà Nẵng",
-      "title": "Ghi chép từ hiện trường"
-    },
+    "fieldNote": null,
     "follow": null,
     "id": "duoc-lieu-vung-cao",
     "image": "images/duoc-lieu-vung-cao.webp",
@@ -1378,15 +1322,7 @@ const ARTICLES = [
     "dateDisplay": "26/09/2026",
     "excerpt": "Sau nhiều năm đình trệ, nút giao Trì Bình - Dung Quất trên tuyến cao tốc Đà Nẵng - Quảng Ngãi đã hoàn thành các hạng mục chính, dự kiến thông xe ngày 30/9, mở kết nối trực tiếp với Khu kinh tế Dung Quất.",
     "featured": false,
-    "fieldNote": {
-      "body": [
-        "Toàn cảnh nút giao Trì Bình - Dung Quất sau khi hoàn thiện, chuẩn bị thông xe."
-      ],
-      "creditName": "QT",
-      "creditUrl": "https://banduong.vn/Nut-giao-Tri-Binh---Dung-Quat-san-sang-thong-xe-sau-8-nam-dang-do-d28520.html",
-      "place": "Nút giao Trì Bình - Dung Quất",
-      "title": "Ghi chép từ hiện trường"
-    },
+    "fieldNote": null,
     "follow": null,
     "id": "nut-giao-tri-binh-dung-quat",
     "image": "images/nut-giao-tri-binh-dung-quat.webp",
@@ -1422,7 +1358,7 @@ const ARTICLES = [
     "place": "Hội An",
     "date": "2026-09-25",
     "dateDisplay": "25/09/2026",
-    "excerpt": "Đọc lại câu chuyện về sự kiện tháng 9/2026 ở Quảng trường sông Hoài, nơi khách ghé các gian ẩm thực và thử tự tay làm món Hàn.",
+    "excerpt": "Sự kiện tháng 9/2026 tại Quảng trường sông Hoài đưa ẩm thực Hàn Quốc tới Hội An, nơi khách ghé các gian hàng và tự tay làm món Hàn.",
     "image": "images/hoi-an-vi-han.webp",
     "featured": false,
     "body": [
@@ -1533,7 +1469,7 @@ const ARTICLES = [
     "place": "Tiên Phước",
     "date": "2026-09-23",
     "dateDisplay": "23/09/2026",
-    "excerpt": "Bài viết nhìn lại truyền thống làm vườn và cách người dân phát triển nông sản, đồng thời tìm cơ hội kết nối với du lịch sinh thái.",
+    "excerpt": "Truyền thống làm vườn ở Tiên Phước gắn với phát triển nông sản và hướng kết nối với du lịch sinh thái.",
     "image": "images/tien-phuoc.webp",
     "featured": false,
     "body": [
@@ -1566,7 +1502,7 @@ const ARTICLES = [
     "category": "Khoa học công nghệ",
     "date": "2026-09-23",
     "dateDisplay": "23/09/2026",
-    "excerpt": "Máy bay không người lái, cảm biến, IoT và AI đang từng bước thay đổi cách sản xuất nông nghiệp tại Đà Nẵng, mở hướng nâng chất lượng nông sản và phát triển chế biến sâu.",
+    "excerpt": "Tại Hợp tác xã Bình Nam, máy bay không người lái phun giống và phân bón giúp lúa đạt khoảng 65 tạ/ha, lợi nhuận tăng thêm khoảng 5 triệu đồng/ha.",
     "featured": false,
     "fieldNote": null,
     "follow": null,
@@ -1847,7 +1783,7 @@ const ARTICLES = [
     "category": "Văn hóa - Đời sống",
     "date": "2026-09-16",
     "dateDisplay": "16/09/2026",
-    "excerpt": "Mưa lớn kéo dài khiến nhiều diện tích lúa đến kỳ thu hoạch tại Đà Nẵng bị ngã đổ, gây khó khăn cho máy móc. Tranh thủ thời tiết thuận lợi, chính quyền, công an, quân đội và các đoàn thể xuống đồng hỗ trợ người dân thu hoạch.",
+    "excerpt": "Sáng 15/9, nhiều lực lượng xuống các cánh đồng An Hòa, Hà Nha và Ngọc Kinh hỗ trợ người dân gặt lúa ngã đổ sau mưa lớn.",
     "featured": false,
     "fieldNote": null,
     "follow": null,
@@ -1988,7 +1924,7 @@ const ARTICLES = [
     "category": "Nông nghiệp - Môi trường",
     "date": "2026-09-15",
     "dateDisplay": "15/09/2026",
-    "excerpt": "Mưa kéo dài đúng thời điểm thu hoạch lúa Hè Thu khiến nhiều hộ dân tại phường Điện Bàn Bắc, TP Đà Nẵng không thể phơi lúa. Một số ruộng lúa sau khi đưa về nhà đã có dấu hiệu nảy mầm, buộc người dân phải tìm cách sấy khẩn cấp để cứu thành quả sản xuất.",
+    "excerpt": "Không phơi được lúa vì mưa ẩm, nông dân Điện Bàn Bắc được kết nối với doanh nghiệp giống cây trồng để sấy lúa khẩn cấp, tránh nảy mầm.",
     "featured": false,
     "fieldNote": null,
     "follow": null,
@@ -2081,7 +2017,7 @@ const ARTICLES = [
     "category": "Văn hóa - Đời sống",
     "date": "2026-09-13",
     "dateDisplay": "13/09/2026",
-    "excerpt": "Từ vùng núi cao Nam Trà My, những củ sâm Ngọc Linh cùng nhiều sản vật đặc trưng của đồng bào miền núi đang từng bước tìm được chỗ đứng trên thị trường, với các cơ sở kinh doanh địa phương như Huỳnh Sâm làm mắt xích kết nối.",
+    "excerpt": "Huỳnh Sâm phát triển sâm ngâm mật ong, rượu sâm và trà sâm bên cạnh sâm củ tươi, đưa sản vật Nam Trà My tới gần người tiêu dùng hơn.",
     "featured": false,
     "fieldNote": null,
     "follow": null,
@@ -2128,7 +2064,7 @@ const ARTICLES = [
     "category": "Giao thông - Hạ tầng",
     "date": "2026-09-11",
     "dateDisplay": "11/09/2026",
-    "excerpt": "Sau thời gian dài đình trệ do vướng mặt bằng, dự án cầu Nghĩa Tự bắc qua sông Cổ Cò được tái khởi động, hướng đến thông xe kỹ thuật vào tháng 11/2026.",
+    "excerpt": "Phần cầu đã hợp long từ tháng 12/2024; nay công nhân và máy móc thi công hai đầu đường dẫn sau thời gian vướng mặt bằng, trong dự án trị giá 315 tỷ đồng.",
     "featured": false,
     "fieldNote": null,
     "follow": null,
@@ -2361,7 +2297,7 @@ const ARTICLES = [
     "category": "Văn hóa - Đời sống",
     "date": "2026-09-07",
     "dateDisplay": "07/09/2026",
-    "excerpt": "Sáng 5/9, hòa cùng không khí tựu trường của học sinh cả nước, thầy và trò tại 4 trường tiểu học trên địa bàn Đặc khu Trường Sa, tỉnh Khánh Hòa tổ chức lễ khai giảng năm học 2026 - 2027 trong không khí trang nghiêm, ấm áp và đầy phấn khởi.",
+    "excerpt": "Bốn trường tiểu học ở Song Tử Tây, Sinh Tồn, Trường Sa và Đá Tây khai giảng năm học 2026–2027 cùng học sinh cả nước sáng 5/9.",
     "featured": false,
     "fieldNote": null,
     "follow": null,
@@ -2970,7 +2906,7 @@ const ARTICLES = [
     "category": "Giao thông - Hạ tầng",
     "date": "2026-08-17",
     "dateDisplay": "17/08/2026",
-    "excerpt": "Đà Nẵng và Quảng Ngãi xác định giao thông phải đi trước một bước để hình thành không gian liên kết Chu Lai – Dung Quất – Nam Giang, kết nối thông suốt giữa biển, đồng bằng và miền núi.",
+    "excerpt": "Quốc lộ 40B, 14B, 14D cùng đường Hồ Chí Minh được kỳ vọng nối ven biển với miền núi phía Tây, cửa khẩu Nam Giang và khu Chu Lai – Dung Quất.",
     "featured": false,
     "fieldNote": null,
     "follow": null,
@@ -3204,7 +3140,7 @@ const ARTICLES = [
     "category": "Nông nghiệp - Môi trường",
     "date": "2026-08-12",
     "dateDisplay": "12/08/2026",
-    "excerpt": "UBND thành phố Đà Nẵng vừa ban hành Quy chế quản lý và sử dụng chỉ dẫn địa lý “Ngọc Linh” đối với sản phẩm sâm củ. Theo quy định mới, chỉ những sản phẩm đáp ứng đầy đủ yêu cầu về độ tuổi, nguồn gốc vùng trồng, giống, chất lượng và quy trình sản xuất mới được ghi nhận quyền sử dụng.",
+    "excerpt": "Theo Quyết định 3558/QĐ-UBND, sâm củ từ 4 năm tuổi trồng ở Trà Linh, Nam Trà My, Trà Leng và Trà Tập mới đủ điều kiện dùng chỉ dẫn địa lý “Ngọc Linh”.",
     "featured": false,
     "fieldNote": null,
     "follow": null,
@@ -3298,7 +3234,7 @@ const ARTICLES = [
     "category": "Nông nghiệp - Môi trường",
     "date": "2026-08-08",
     "dateDisplay": "08/08/2026",
-    "excerpt": "Nắng nóng kéo dài cùng lượng mưa thiếu hụt khiến hàng loạt hồ chứa tại khu vực phía Đông tỉnh Quảng Ngãi rơi xuống mực nước chết, nhiều hồ cạn trơ đáy, trong khi lúa Hè Thu đang bước vào giai đoạn trổ bông, làm hạt.",
+    "excerpt": "Ở xã Đông Sơn, 7 trong 14 hồ chứa đã xuống mực nước chết; hồ An Hội cạn đến mức máy bơm cứu 25 ha lúa phải dừng sau bốn ngày vận hành.",
     "featured": false,
     "fieldNote": null,
     "follow": null,
@@ -3345,7 +3281,7 @@ const ARTICLES = [
     "category": "Văn hóa - Đời sống",
     "date": "2026-08-08",
     "dateDisplay": "08/08/2026",
-    "excerpt": "Từ ngày 28/8 đến 2/9/2026, Tuần lễ Sáng tạo Hội An 2026 với chủ đề “Hành trình chạm Di sản, chạm Sáng tạo” sẽ diễn ra tại nhiều không gian văn hóa đặc trưng của Hội An, Đà Nẵng.",
+    "excerpt": "Tuần lễ từ 28/8 đến 2/9/2026 do Sở Văn hóa, Thể thao và Du lịch chủ trì, phối hợp UNESCO Hà Nội và UN-Habitat, hướng tới Đô thị Di sản Sáng tạo bền vững.",
     "featured": false,
     "fieldNote": null,
     "follow": null,
@@ -3626,7 +3562,7 @@ const ARTICLES = [
     "category": "Văn hóa - Đời sống",
     "date": "2026-08-03",
     "dateDisplay": "03/08/2026",
-    "excerpt": "Dù mưa lớn kéo dài trong suốt chương trình tối 1/8, hàng nghìn người dân và du khách vẫn tập trung kín khu vực Công viên Biển Đông để theo dõi lễ khai mạc Vòng chung kết Hội thao quân sự, võ thuật và thể thao Công an nhân dân năm 2026.",
+    "excerpt": "Hơn 4.700 vận động viên thuộc 27 đội quân sự, võ thuật và 81 đội thể thao dự vòng chung kết Hội thao Công an nhân dân năm 2026 tại Đà Nẵng.",
     "featured": false,
     "fieldNote": null,
     "follow": null,
@@ -4002,7 +3938,7 @@ const ARTICLES = [
     "category": "Nông nghiệp - Môi trường",
     "date": "2026-07-23",
     "dateDisplay": "23/07/2026",
-    "excerpt": "Phiên chợ quê Hòa Vang lần thứ 2 mang đến bức tranh đậm chất làng quê với nhiều sản vật địa phương, không chỉ là hoạt động xúc tiến thương mại mà còn góp phần quảng bá văn hóa bản địa và thúc đẩy phát triển kinh tế nông thôn.",
+    "excerpt": "Tối 18/7 tại chợ Túy Loan, hàng chục gian hàng OCOP, nông sản và làng nghề của Hòa Vang cùng các địa phương giới thiệu sản vật bản địa.",
     "featured": false,
     "fieldNote": null,
     "follow": null,
@@ -4330,7 +4266,7 @@ const ARTICLES = [
     "place": "Đà Nẵng",
     "date": "2026-07-17",
     "dateDisplay": "17/07/2026",
-    "excerpt": "UBND TP Đà Nẵng vừa ban hành Chỉ thị 13 về tăng cường quản lý, bảo vệ kết cấu hạ tầng giao thông đường bộ, đường sắt, yêu cầu xử lý dứt điểm tình trạng lấn chiếm hành lang an toàn giao thông.",
+    "excerpt": "Chỉ thị 13 yêu cầu rà soát mốc lộ giới, thống kê vi phạm và lập lộ trình giải tỏa dứt điểm tình trạng lấn chiếm hành lang đường bộ, đường sắt.",
     "image": "images/siet-quan-ly-hanh-lang-giao-thong.webp",
     "caption": "Đà Nẵng triển khai đợt cao điểm siết chặt quản lý, bảo vệ hành lang an toàn giao thông đường bộ, đường sắt; tập trung xử lý các trường hợp lấn chiếm, rà soát mốc lộ giới và từng bước xóa bỏ các lối đi tự mở qua đường sắt. Ảnh: Diệu Bình",
     "featured": false,
