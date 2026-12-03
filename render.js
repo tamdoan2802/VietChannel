@@ -18,10 +18,46 @@
     if (!s) return '';
     return '<a class="source-link" href="' + esc(s.url) + '">Đọc bài gốc<span class="sr-only">: ' + esc(a.title) + ', ' + esc(s.name) + '</span></a>';
   }
+  function photoCredit(caption) {
+    var m = /\(Ảnh:\s*([^)]*)\)\s*$/.exec(caption || '');
+    return m ? m[1].trim() : '';
+  }
+  function captionDisplay(caption) {
+    return String(caption || '').replace(/\s*\(Ảnh:[^)]*\)\s*$/, '').trim();
+  }
+  function readingMinutes(a) {
+    var words = (a.body || []).join(' ').split(/\s+/).filter(Boolean).length;
+    return Math.max(1, Math.round(words / 200));
+  }
   function sourceBlock(a) {
     var s = a.sources && a.sources[0];
     if (!s) return '';
-    return '<div class="story-source-block"><span class="story-source-name">Nguồn: ' + esc(s.name) + '</span><a class="editorial-button story-source-btn" href="' + esc(s.url) + '">Đọc bài gốc</a></div>';
+    var credit = photoCredit(a.caption);
+    return '<p class="story-source-line reading">Tóm tắt từ <strong>' + esc(s.name) + '</strong>'
+      + (credit ? ' · Ảnh: ' + esc(credit) : '')
+      + ' · <a href="' + esc(s.url) + '">Đọc bài gốc ↗</a></p>';
+  }
+  function breadcrumbHTML(a) {
+    return '<nav class="breadcrumb reading" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">›</span>'
+      + '<a href="/chuyen-muc/' + esc(a.topic) + '/">' + esc(a.category) + '</a><span aria-hidden="true">›</span>'
+      + '<a href="' + venueHref(a.place) + '">' + esc(a.place) + '</a></nav>';
+  }
+  function toolsHTML(a) {
+    return '<div class="story-tools reading"><button class="tool-btn" type="button" data-back>← Quay lại</button><span class="story-tools-spacer"></span>'
+      + '<button class="tool-btn" type="button" data-font="-1" aria-label="Giảm cỡ chữ">A−</button>'
+      + '<button class="tool-btn" type="button" data-font="1" aria-label="Tăng cỡ chữ">A+</button>'
+      + '<button class="tool-btn" type="button" data-share="/bai/' + esc(a.id) + '.html"><span data-share-label>Chia sẻ</span></button>'
+      + '<button class="tool-btn" type="button" data-save="' + esc(a.id) + '" aria-pressed="false"><span data-save-label>Lưu bài</span></button></div>';
+  }
+  function samePlaceHTML(a) {
+    var list = ARTICLES.filter(function (x) { return x.place === a.place && x.id !== a.id; })
+      .sort(function (x, y) { return y.date.localeCompare(x.date); })
+      .slice(0, 4);
+    if (!list.length) return '';
+    var items = list.map(function (x) {
+      return '<li><a href="/bai/' + esc(x.id) + '.html">' + esc(x.title) + '</a><p>' + esc(x.place) + ' · ' + esc(x.dateDisplay) + '</p></li>';
+    }).join('');
+    return '<section class="story-related"><h2>Bài liên quan cùng địa danh</h2><ul>' + items + '</ul></section>';
   }
   function cardSource(a) {
     var s = a.sources && a.sources[0];
@@ -110,15 +146,16 @@
     var body = (a.body || []).map(function (p) {
       return '<p>' + esc(p) + '</p>';
     }).join('');
-    return '<div data-view="' + esc(a.slug) + '" hidden><a class="skip" href="#' + esc(a.slug) + '-main">Đến nội dung chính</a>'
-      + '<header class="masthead"><div class="shell story-top"><a class="brand" href="#top" aria-label="VietChannel, trang chủ"><img src="images/logo.webp" width="400" height="260" alt="Viet Channel"></a><a class="text-link" href="#journal">Tin bài</a></div></header>'
+    return '<div data-view="' + esc(a.slug) + '" hidden><div class="read-progress" aria-hidden="true"></div><a class="skip" href="#' + esc(a.slug) + '-main">Đến nội dung chính</a>'
+      + '<header class="masthead story-masthead"><div class="shell story-top"><a class="brand" href="#top" aria-label="VietChannel, trang chủ"><img src="images/logo.webp" width="400" height="260" alt="Viet Channel"></a><div class="story-top-actions"><a class="text-link" href="#journal">Tất cả tin</a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Chuyển chế độ tối hoặc sáng" aria-pressed="false"><svg class="icon-moon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div></div></header>'
       + '<main id="' + esc(a.slug) + '-main" class="shell story-shell"><article>'
-      + '<header class="reading story-heading"><div class="eyebrow"><span></span> ' + esc(a.category) + '</div><h1>' + esc(a.title) + '</h1>'
+      + breadcrumbHTML(a)
+      + '<header class="reading story-heading"><h1>' + esc(a.title) + '</h1>'
       + '<p class="story-lead">' + esc(a.excerpt) + '</p>'
-      + '<div class="meta"><a class="venue-link" href="' + venueHref(a.place) + '">' + esc(a.place) + '</a><time datetime="' + esc(a.date) + '">' + esc(a.dateDisplay) + '</time><span class="summary-badge">Tóm tắt của VietChannel</span></div>'
-      + sourceBlock(a) + '</header>'
-      + '<figure class="story-photo"><img src="' + esc(a.image) + '" alt="" width="720" height="480" fetchpriority="high">' + (a.caption ? '<figcaption>' + esc(a.caption) + '</figcaption>' : '') + '</figure>'
-      + '<div class="reading story-copy">' + body + fieldNoteHTML(a) + followHTML(a) + sameCategoryHTML(a) + '</div>'
+      + '<div class="meta"><a class="venue-link" href="' + venueHref(a.place) + '">' + esc(a.place) + '</a><time datetime="' + esc(a.date) + '">' + esc(a.dateDisplay) + '</time><span class="read-time">' + readingMinutes(a) + ' phút đọc</span></div>'
+      + toolsHTML(a) + sourceBlock(a) + '</header>'
+      + '<figure class="story-photo"><img src="' + esc(a.image) + '" alt="" width="720" height="480" fetchpriority="high">' + (a.caption ? '<figcaption>' + esc(captionDisplay(a.caption)) + '</figcaption>' : '') + '</figure>'
+      + '<div class="reading story-copy">' + body + fieldNoteHTML(a) + followHTML(a) + samePlaceHTML(a) + sameCategoryHTML(a) + '</div>'
       + '</article>' + feedbackHTML(a) + '</main>'
       + '<footer><div class="shell foot"><div><a class="brand foot-brand" href="#top"><span>VietChannel</span></a><p>Viết về Việt Nam.</p></div><p>Viết là nghề. Việt là nơi mỗi câu chuyện bắt đầu.</p><div class="foot-links"><a href="#dia-danh">Theo địa danh</a></div></div></footer>'
       + '</div>';
