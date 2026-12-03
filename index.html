@@ -190,6 +190,8 @@ footer{background:#26352f;color:#fff8e9}
 .place-links a{display:inline-block;background:rgba(255,252,245,.94);color:#243d38;border-radius:999px;padding:.32rem .75rem;font-size:.85rem;font-weight:700;text-decoration:none}
 .place-links a:hover{background:#fff}
 .result-title{font:700 1.15rem/1.3 "Noto Serif","Viet Head",Georgia,serif;margin:.25rem 0 .5rem}
+.venue-field{position:relative}.venue-btn{display:flex;align-items:center;justify-content:space-between;gap:.5rem;width:100%;min-width:0;padding:.43rem .62rem;border-radius:2px;background:var(--light);color:inherit;font:inherit;cursor:pointer;text-align:left}.venue-btn svg{flex:none;color:var(--muted)}.venue-btn:focus-visible{outline:3px solid #a74535;outline-offset:3px}.venue-overlay{display:none}.venue-panel{position:absolute;top:calc(100% + .4rem);left:0;right:0;min-width:290px;max-height:min(62vh,520px);display:flex;flex-direction:column;background:var(--light);border:1px solid var(--rule);border-radius:12px;box-shadow:0 16px 40px rgba(36,43,39,.22);z-index:56;overflow:hidden}.venue-panel[hidden]{display:none}.venue-panel-head{display:flex;gap:.5rem;align-items:center;padding:.6rem;border-bottom:1px solid var(--rule)}.venue-panel-head input{flex:1;min-width:0;min-height:44px;padding:.45rem .65rem;border:1px solid #a49b8b;border-radius:8px;background:var(--paper);color:inherit;font:inherit}.venue-panel-head button{flex:none;width:44px;height:44px;border:0;background:none;font-size:1.4rem;line-height:1;cursor:pointer;color:var(--muted);border-radius:8px}.venue-list{overflow:auto;padding:.4rem}.venue-group h4{position:sticky;top:-.4rem;margin:0;padding:.55rem .7rem .3rem;background:var(--light);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}.venue-option{display:flex;align-items:center;justify-content:space-between;gap:.75rem;width:100%;min-height:44px;padding:.5rem .7rem;border:0;background:none;border-radius:8px;font:inherit;color:inherit;text-align:left;cursor:pointer}.venue-option:hover{background:#f3e9dc}.venue-option.selected{background:#eee3d0;font-weight:700}.venue-count{flex:none;color:var(--muted);font-size:.85em;font-weight:400}.venue-empty{padding:1rem .7rem;color:var(--muted)}
+@media(max-width:820px){.venue-overlay{display:block;position:fixed;inset:0;background:rgba(20,24,21,.45);z-index:69}.venue-overlay[hidden]{display:none}.venue-panel{position:fixed;left:0;right:0;bottom:0;top:auto;min-width:0;max-height:78vh;border-radius:16px 16px 0 0;z-index:70}}
 .active-filters{position:sticky;top:calc(var(--nav-h,0px) + .5rem);z-index:50;display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:.25rem 0 1rem;background:var(--paper);border:1px solid var(--rule);border-radius:12px;padding:.55rem .7rem;box-shadow:0 8px 22px rgba(36,43,39,.13)}.cat-fab-wrap{position:fixed;right:1rem;bottom:4.6rem;z-index:60;display:flex;flex-direction:column;align-items:flex-end;gap:.6rem;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,visibility .2s,transform .2s}.cat-fab-wrap.show{opacity:1;visibility:visible;transform:none}.cat-fab{display:inline-flex;align-items:center;justify-content:center;width:3rem;height:3rem;padding:0;border-radius:50%;border:1px solid var(--rule);background:#fffcf5;color:var(--ink);cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.22)}.cat-fab svg{color:var(--red);flex:none}.cat-fab:hover{border-color:#cbb894}.cat-fab:focus-visible{outline:2px solid var(--deep-red);outline-offset:2px}.cat-fab-panel{background:#fffcf5;border:1px solid var(--rule);border-radius:14px;box-shadow:0 14px 36px rgba(36,43,39,.2);padding:.45rem;min-width:15rem;max-width:min(18rem,calc(100vw - 2rem))}.cat-fab-panel[hidden]{display:none}.cat-fab-panel a,.cat-fab-panel button{display:flex;align-items:center;gap:.5rem;width:100%;min-height:44px;padding:.55rem .7rem;border:0;background:none;border-radius:9px;font:600 .95rem var(--sans);color:var(--ink);text-align:left;text-decoration:none;cursor:pointer}.cat-fab-panel a:hover,.cat-fab-panel button:hover{background:#f3e9dc}.cat-fab-panel .hot-icon{color:var(--red);flex:none}@media(min-width:768px){.cat-fab-wrap{right:1.5rem;bottom:5.1rem}}
 .filter-chip{display:inline-flex;align-items:center;gap:.35rem;background:var(--light);border:1px solid var(--rule);border-radius:999px;padding:.25rem .35rem .25rem .7rem;font-size:.85rem}
 .filter-chip button{border:0;background:none;color:var(--red);font-size:1.1rem;line-height:1;cursor:pointer;padding:.1rem .35rem;border-radius:50%}
@@ -273,48 +275,15 @@ footer{background:#26352f;color:#fff8e9}
 <div id="archive-tools" class="archive-tools" hidden>
 <form role="search" id="search-form"><label for="search">Tìm trong tin bài</label><div class="input-wrap"><input type="search" id="search" placeholder="Ví dụ: Hội An, Phước Trà…"><button type="submit">Tìm</button></div></form>
 <div class="select-field"><label for="topic-select">Chuyên mục</label><select id="topic-select"><option value="">Tất cả chuyên mục</option><option value="nong-nghiep-moi-truong">Nông nghiệp - Môi trường</option><option value="khoa-hoc-cong-nghe">Khoa học công nghệ</option><option value="giao-thong-ha-tang">Giao thông - Hạ tầng</option><option value="van-hoa-doi-song">Văn hóa - Đời sống</option><option value="kinh-te-xa-hoi">Kinh tế - Xã hội</option><option value="doanh-nghiep-doanh-nhan">Doanh nghiệp, Doanh nhân</option><option value="goc-nhin">Góc nhìn</option></select></div>
-<div class="select-field">
-<label for="venue-select">Địa danh</label>
-<select id="venue-select">
-<option value="">Tất cả địa danh</option>
-<option value="Đà Nẵng">Đà Nẵng</option>
-<option value="An Thắng, Đà Nẵng">An Thắng, Đà Nẵng</option>
-<option value="Bà Nà, Đà Nẵng">Bà Nà, Đà Nẵng</option>
-<option value="Bến Giằng, Đà Nẵng">Bến Giằng, Đà Nẵng</option>
-<option value="Cù Lao Chàm">Cù Lao Chàm</option>
-<option value="Dung Quất, Quảng Ngãi">Dung Quất, Quảng Ngãi</option>
-<option value="Gia Lai">Gia Lai</option>
-<option value="Hà Nha">Hà Nha</option>
-<option value="Hiệp Đức">Hiệp Đức</option>
-<option value="Hòa Vang">Hòa Vang</option>
-<option value="Hòa Xuân">Hòa Xuân</option>
-<option value="Hội An">Hội An</option>
-<option value="Huế">Huế</option>
-<option value="Huế – Đà Nẵng">Huế – Đà Nẵng</option>
-<option value="Điện Bàn">Điện Bàn</option>
-<option value="Điện Bàn Bắc">Điện Bàn Bắc</option>
-<option value="Lý Sơn">Lý Sơn</option>
-<option value="Miền núi Đà Nẵng">Miền núi Đà Nẵng</option>
-<option value="Nam Giang">Nam Giang</option>
-<option value="Nam Phước, Đà Nẵng">Nam Phước, Đà Nẵng</option>
-<option value="Nam Trà My">Nam Trà My</option>
-<option value="Nông Sơn">Nông Sơn</option>
-<option value="Đông Giang">Đông Giang</option>
-<option value="Phước Năng, Đà Nẵng">Phước Năng, Đà Nẵng</option>
-<option value="Phước Trà">Phước Trà</option>
-<option value="Quảng Ngãi">Quảng Ngãi</option>
-<option value="Quế Phước">Quế Phước</option>
-<option value="Quế Sơn, Đà Nẵng">Quế Sơn, Đà Nẵng</option>
-<option value="Sơn Trà">Sơn Trà</option>
-<option value="Tây Giang">Tây Giang</option>
-<option value="Thăng Bình">Thăng Bình</option>
-<option value="Thăng Bình, Đà Nẵng">Thăng Bình, Đà Nẵng</option>
-<option value="Thăng Trường">Thăng Trường</option>
-<option value="Tiên Phước">Tiên Phước</option>
-<option value="Trà Linh">Trà Linh</option>
-<option value="Trường Sa">Trường Sa</option>
-<option value="Vu Gia">Vu Gia</option>
-</select>
+<div class="select-field venue-field">
+<label id="venue-label">Địa danh</label>
+<button class="venue-btn" id="venue-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="venue-panel" aria-describedby="venue-label"><span id="venue-btn-text">Tất cả địa danh</span><svg viewBox="0 0 16 10" width="16" height="10" aria-hidden="true" focusable="false"><path d="M2 2l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+<select id="venue-select" hidden aria-hidden="true" tabindex="-1"><option value="">Tất cả địa danh</option></select>
+<div class="venue-overlay" id="venue-overlay" hidden></div>
+<div class="venue-panel" id="venue-panel" role="dialog" aria-labelledby="venue-label" hidden>
+<div class="venue-panel-head"><input type="search" id="venue-search" placeholder="Tìm địa danh…" aria-label="Tìm địa danh"><button type="button" id="venue-close" aria-label="Đóng bộ lọc địa danh">×</button></div>
+<div class="venue-list" id="venue-list"></div>
+</div>
 </div>
 <button class="reset" type="button" id="reset-search">Bỏ lọc</button></div>
 <h3 id="result-title" class="result-title" hidden></h3>
@@ -467,7 +436,7 @@ function update(){
  else{emptyTitle.textContent='Không tìm thấy bài phù hợp.';emptyText.textContent='Thử một địa danh khác hoặc bỏ bớt bộ lọc.';}
  empty.hidden=n!==0;
  empty.querySelector('.empty-actions').hidden=emptyTopic||n!==0;
- document.querySelector('#reset-search').disabled=!search.value&&!topic.value&&!region.value&&!exact;
+ document.querySelector('#reset-search').disabled=!search.value&&!topic.value&&!region.value&&!exact;if(window.vcVenueSync)window.vcVenueSync();
 }
 tools.hidden=false;
 const open=document.querySelector('#open-search');
@@ -518,7 +487,86 @@ window.vcGoTopic=t=>{reset();shown=10;update();writeURL(true);const sec=document
 const navShell=document.querySelector('.nav-shell');const mobBar=document.querySelector('.mobile-shortcuts');const setNavH=()=>{document.documentElement.style.setProperty('--nav-h',((navShell?navShell.offsetHeight:0)+(mobBar?mobBar.offsetHeight:0))+'px');};setNavH();window.addEventListener('resize',setNavH);window.addEventListener('load',setNavH);
 readURL();
 update();
-})();</script><script>(()=>{const titles={"bai-duong-vung-cao": "Đường lên vùng cao sau mùa mưa | VietChannel", "bai-hoi-an-den-long": "Hội An thắp đèn bên sông Hoài | VietChannel", "bai-hoi-an-vi-han": "Một cuối tuần vị Hàn ở Hội An | VietChannel", "bai-ly-son": "Chả cá Lý Sơn, chuyện từ mẻ cá tươi | VietChannel", "bai-phuoc-tra": "Theo nhịp cồng chiêng ở Phước Trà | VietChannel", "bai-que-phuoc": "Dấu chân của đàn voi Quế Phước | VietChannel", "bai-tien-phuoc": "Qua những khu vườn ở Tiên Phước | VietChannel"};
+})();</script>
+<script>
+(function(){
+'use strict';
+var btn=document.getElementById('venue-btn'),panel=document.getElementById('venue-panel'),overlay=document.getElementById('venue-overlay'),list=document.getElementById('venue-list'),search=document.getElementById('venue-search'),sel=document.getElementById('venue-select'),btnText=document.getElementById('venue-btn-text');
+if(!btn||!panel||!sel)return;
+var REGIONS=[['pho-ven-song','Phố ven sông'],['mien-nui','Miền núi'],['mien-bien','Miền biển']];
+var norm=function(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\u0111/g,'d');};
+var stats={};
+ARTICLES.forEach(function(a){
+  var s=stats[a.place]||(stats[a.place]={count:0,regions:{}});
+  s.count++;s.regions[a.region]=(s.regions[a.region]||0)+1;
+});
+var places=Object.keys(stats).map(function(name){
+  var s=stats[name],best=REGIONS[0][0],bestN=-1;
+  REGIONS.forEach(function(r){var n=s.regions[r[0]]||0;if(n>bestN){bestN=n;best=r[0];}});
+  return {name:name,count:s.count,region:best};
+});
+sel.innerHTML='<option value="">Tất cả địa danh</option>'+places.slice().sort(function(a,b){return a.name.localeCompare(b.name,'vi');}).map(function(p){return '<option value="'+p.name.replace(/"/g,'&quot;')+'">'+p.name+'</option>';}).join('');
+function optionHTML(p){
+  return '<button type="button" class="venue-option" data-place="'+p.name.replace(/"/g,'&quot;')+'" data-norm="'+norm(p.name)+'"><span>'+p.name+'</span><span class="venue-count">'+p.count+' bài</span></button>';
+}
+var html='<button type="button" class="venue-option" data-place="" data-norm=""><span>Tất cả địa danh</span><span class="venue-count">'+ARTICLES.length+' bài</span></button>';
+REGIONS.forEach(function(r){
+  var group=places.filter(function(p){return p.region===r[0];}).sort(function(a,b){return b.count-a.count||a.name.localeCompare(b.name,'vi');});
+  if(!group.length)return;
+  html+='<div class="venue-group" data-group><h4>'+r[1]+'</h4>'+group.map(optionHTML).join('')+'</div>';
+});
+html+='<p class="venue-empty" hidden>Không tìm thấy địa danh phù hợp.</p>';
+list.innerHTML=html;
+function sync(){
+  var v=sel.value||'';
+  btnText.textContent=v||'Tất cả địa danh';
+  list.querySelectorAll('.venue-option').forEach(function(o){
+    var on=o.dataset.place===v;
+    o.classList.toggle('selected',on);
+    if(on)o.setAttribute('aria-current','true');else o.removeAttribute('aria-current');
+  });
+}
+window.vcVenueSync=sync;
+function open(){
+  panel.hidden=false;overlay.hidden=false;btn.setAttribute('aria-expanded','true');
+  search.value='';filterList();
+  if(window.innerWidth>820)search.focus({preventScroll:true});
+}
+function close(focusBtn){
+  panel.hidden=true;overlay.hidden=true;btn.setAttribute('aria-expanded','false');
+  if(focusBtn)btn.focus();
+}
+function filterList(){
+  var q=norm(search.value.trim()),visible=0;
+  list.querySelectorAll('.venue-option').forEach(function(o){
+    var show=!q||o.dataset.norm.indexOf(q)>-1||o.dataset.place==='';
+    o.hidden=!show;if(show&&o.dataset.place)visible++;
+  });
+  list.querySelectorAll('[data-group]').forEach(function(g){
+    g.hidden=![].some.call(g.querySelectorAll('.venue-option'),function(o){return !o.hidden;});
+  });
+  list.querySelector('.venue-empty').hidden=visible>0;
+}
+btn.addEventListener('click',function(){panel.hidden?open():close(false);});
+document.getElementById('venue-close').addEventListener('click',function(){close(true);});
+overlay.addEventListener('click',function(){close(false);});
+search.addEventListener('input',filterList);
+list.addEventListener('click',function(e){
+  var o=e.target.closest('.venue-option');if(!o)return;
+  sel.value=o.dataset.place;
+  sel.dispatchEvent(new Event('change',{bubbles:true}));
+  close(true);
+});
+document.addEventListener('click',function(e){
+  if(!panel.hidden&&!e.target.closest('.venue-field'))close(false);
+});
+document.addEventListener('keydown',function(e){
+  if(e.key==='Escape'&&!panel.hidden)close(true);
+});
+sync();
+})();
+</script>
+<script>(()=>{const titles={"bai-duong-vung-cao": "Đường lên vùng cao sau mùa mưa | VietChannel", "bai-hoi-an-den-long": "Hội An thắp đèn bên sông Hoài | VietChannel", "bai-hoi-an-vi-han": "Một cuối tuần vị Hàn ở Hội An | VietChannel", "bai-ly-son": "Chả cá Lý Sơn, chuyện từ mẻ cá tươi | VietChannel", "bai-phuoc-tra": "Theo nhịp cồng chiêng ở Phước Trà | VietChannel", "bai-que-phuoc": "Dấu chân của đàn voi Quế Phước | VietChannel", "bai-tien-phuoc": "Qua những khu vườn ở Tiên Phước | VietChannel"};
 
 const views=[...document.querySelectorAll('[data-view]')];
 let previous;
