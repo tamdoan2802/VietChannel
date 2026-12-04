@@ -13,6 +13,133 @@
   function venueHref(place) { return '#o-noi-' + encodeURIComponent(place); }
   function articleUrl(href) { return href && href.indexOf('#bai-') === 0 ? '/bai/' + href.slice(5) + '.html' : href; }
 
+  function slugifyPlace(place) {
+    return String(place || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+      .toLowerCase().replace(/\u0111/g, 'd').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  }
+  var PLACE_COUNTS = {};
+  ARTICLES.forEach(function (a) { PLACE_COUNTS[a.place] = (PLACE_COUNTS[a.place] || 0) + 1; });
+  function placeHref(place) {
+    return (PLACE_COUNTS[place] || 0) >= 2 ? '/dia-danh/' + slugifyPlace(place) + '/' : venueHref(place);
+  }
+  function journeyHTML(a) {
+    var used = {};
+    used[a.id] = true;
+    function pick(filterFn) {
+      var list = ARTICLES.filter(function (x) { return !used[x.id] && filterFn(x); })
+        .sort(function (x, y) { return y.date.localeCompare(x.date); }).slice(0, 4);
+      list.forEach(function (x) { used[x.id] = true; });
+      return list;
+    }
+    function section(title, list) {
+      if (!list.length) return '';
+      var items = list.map(function (x) {
+        return '<li><a href="/bai/' + esc(x.id) + '.html">' + esc(x.title) + '</a><p>' + esc(x.place) + ' · ' + esc(x.dateDisplay) + '</p></li>';
+      }).join('');
+      return '<section class="story-related"><h3>' + title + '</h3><ul>' + items + '</ul></section>';
+    }
+    var html = section('Cùng vùng đất', pick(function (x) { return x.place === a.place; }))
+      + section('Cùng chủ đề', pick(function (x) { return x.topic === a.topic; }));
+    if (!html) return '';
+    return '<div class="story-journey"><h2>Câu chuyện chưa dừng lại ở đây</h2>' + html + '</div>';
+  }
+  function collectionHTML() {
+    var sorted = ARTICLES.slice().sort(function (x, y) { return y.date.localeCompare(x.date); });
+    var picked = [], seenCombo = {};
+    sorted.forEach(function (a) {
+      if (picked.length >= 6 || a.featured) return;
+      var combo = a.region + '|' + a.topic;
+      if (seenCombo[combo]) return;
+      seenCombo[combo] = true;
+      picked.push(a);
+    });
+    if (picked.length < 6) {
+      sorted.forEach(function (a) {
+        if (picked.length >= 6 || a.featured || picked.indexOf(a) > -1) return;
+        picked.push(a);
+      });
+    }
+    return picked.map(function (a) {
+      return '<article class="editorial-card"><figure><img src="' + esc(a.image) + '" alt="" width="720" height="480" loading="lazy"></figure>'
+        + '<div class="card-content"><div class="kicker">' + esc(a.category) + '</div>'
+        + '<h3><a href="/bai/' + esc(a.id) + '.html">' + esc(a.title) + '</a></h3>'
+        + '<p class="article-summary">' + esc(a.excerpt) + '</p>'
+        + '<div class="meta"><a class="venue-link" href="' + placeHref(a.place) + '">' + esc(a.place) + '</a><time datetime="' + esc(a.date) + '">' + esc(a.dateDisplay) + '</time></div>'
+        + '</div></article>';
+    }).join('');
+  }
+  function placeChipsHTML() {
+    return Object.keys(PLACE_COUNTS).filter(function (place) { return PLACE_COUNTS[place] >= 2; })
+      .sort(function (x, y) { return PLACE_COUNTS[y] - PLACE_COUNTS[x] || x.localeCompare(y, 'vi'); })
+      .map(function (place) {
+        return '<a class="chip-link" href="/dia-danh/' + slugifyPlace(place) + '/">' + esc(place)
+          + '<span class="venue-count">' + PLACE_COUNTS[place] + ' bài</span></a>';
+      }).join('');
+  }
+  function lsGet(key, fallback) {
+    try { var v = JSON.parse(localStorage.getItem(key) || 'null'); return v == null ? fallback : v; }
+    catch (e) { return fallback; }
+  }
+  function personalHTML() {
+    var saved = lsGet('vc-saved', []);
+    var history = lsGet('vc-history', []);
+    var progress = lsGet('vc-progress', {});
+    var followPlaces = lsGet('vc-follow-places', []);
+    var followTopics = lsGet('vc-follow-topics', []);
+    var byId = {};
+    ARTICLES.forEach(function (a) { byId[a.id] = a; });
+    function articleItem(a, note) {
+      return '<li><a href="/bai/' + esc(a.id) + '.html">' + esc(a.title) + '</a><small>' + esc(note || a.place) + '</small></li>';
+    }
+    var groups = [];
+    var cont = history.filter(function (h) {
+      var pct = progress[h.id] || 0;
+      return byId[h.id] && pct >= 5 && pct <= 95;
+    }).slice(0, 4);
+    if (cont.length) {
+      groups.push('<div class="personal-group"><h3>Tiếp tục đọc</h3><ul>'
+        + cont.map(function (h) { return articleItem(byId[h.id], 'Đã đọc ' + Math.round(progress[h.id]) + '%'); }).join('')
+        + '</ul></div>');
+    }
+    var savedArts = saved.map(function (id) { return byId[id]; }).filter(Boolean).slice(0, 6);
+    if (savedArts.length) {
+      groups.push('<div class="personal-group"><h3>Bài đã lưu</h3><ul>'
+        + savedArts.map(function (a) {
+            return '<li><a href="/bai/' + esc(a.id) + '.html">' + esc(a.title) + '</a>'
+              + '<button class="tool-btn" type="button" data-unsave="' + esc(a.id) + '">Bỏ lưu</button></li>';
+          }).join('')
+        + '</ul></div>');
+    }
+    var recent = history.filter(function (h) { return byId[h.id]; }).slice(0, 6);
+    if (recent.length) {
+      groups.push('<div class="personal-group"><h3>Đọc gần đây</h3><ul>'
+        + recent.map(function (h) { return articleItem(byId[h.id]); }).join('')
+        + '</ul></div>');
+    }
+    if (followPlaces.length || followTopics.length) {
+      var related = ARTICLES.filter(function (a) {
+        return followPlaces.indexOf(a.place) > -1 || followTopics.indexOf(a.topic) > -1;
+      }).sort(function (x, y) { return y.date.localeCompare(x.date); }).slice(0, 4);
+      var labels = followPlaces.concat(followTopics.map(function (topic) {
+        var found = ARTICLES.find(function (a) { return a.topic === topic; });
+        return found ? found.category : topic;
+      }));
+      groups.push('<div class="personal-group"><h3>Đang theo dõi</h3><p class="personal-empty">'
+        + esc(labels.join(' · ')) + '</p>'
+        + (related.length ? '<ul>' + related.map(function (a) { return articleItem(a); }).join('') + '</ul>' : '')
+        + '</div>');
+    }
+    if (!groups.length) {
+      return '<p class="personal-empty">Bài bạn lưu, bài đọc gần đây và địa danh bạn theo dõi sẽ hiện ở đây, ngay trên thiết bị này.</p>';
+    }
+    return '<div class="personal-grid">' + groups.join('') + '</div>'
+      + '<div class="personal-actions"><button class="tool-btn" type="button" data-clear-personal>Xóa dữ liệu đọc trên thiết bị</button></div>';
+  }
+  function renderPersonal() {
+    var slot = document.getElementById('personal-slot');
+    if (slot) slot.innerHTML = personalHTML();
+  }
+
   function sourceLink(a) {
     var s = a.sources && a.sources[0];
     if (!s) return '';
@@ -40,7 +167,7 @@
   function breadcrumbHTML(a) {
     return '<nav class="breadcrumb reading" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">›</span>'
       + '<a href="/chuyen-muc/' + esc(a.topic) + '/">' + esc(a.category) + '</a><span aria-hidden="true">›</span>'
-      + '<a href="' + venueHref(a.place) + '">' + esc(a.place) + '</a></nav>';
+      + '<a href="' + placeHref(a.place) + '">' + esc(a.place) + '</a></nav>';
   }
   function toolsHTML(a) {
     return '<div class="story-tools reading"><button class="tool-btn" type="button" data-back>← Quay lại</button><span class="story-tools-spacer"></span>'
@@ -131,13 +258,23 @@
     var slug = a.slug;
     return '<section class="reading story-feedback" id="' + esc(slug) + '-gop-y" aria-labelledby="' + esc(slug) + '-feedback-heading">'
       + '<div class="eyebrow"><span></span> TỪ BẠN ĐỌC</div><h2 id="' + esc(slug) + '-feedback-heading">Gửi chuyện từ vùng đất này</h2>'
-      + '<form id="' + esc(slug) + '-feedback-form" class="offline-feedback" data-story="' + esc(a.id) + '">'
+      + '<form id="' + esc(slug) + '-feedback-form" class="offline-feedback" data-story="' + esc(a.id) + '" data-place="' + esc(a.place) + '">'
       + '<input type="hidden" name="article" value="' + esc(a.id) + '">'
+      + '<p class="hint">Bạn có câu chuyện về vùng đất này? Có những điều chỉ người từng sống, từng đi qua mới biết. Hãy kể cho VietChannel nghe.</p>'
+      + '<div class="feedback-type"><label for="' + esc(slug) + '-contribution-type">Loại đóng góp</label>'
+      + '<select id="' + esc(slug) + '-contribution-type" name="contribution-type">'
+      + '<option value="Chia sẻ trải nghiệm cá nhân">Chia sẻ trải nghiệm cá nhân</option>'
+      + '<option value="Gợi ý đề tài">Gợi ý đề tài</option>'
+      + '<option value="Bổ sung thông tin">Bổ sung thông tin</option>'
+      + '<option value="Đính chính thông tin">Đính chính thông tin</option>'
+      + '<option value="Gửi hình ảnh hoặc tư liệu">Gửi hình ảnh hoặc tư liệu</option>'
+      + '</select></div>'
       + '<label for="' + esc(slug) + '-story-message">Trải nghiệm hoặc góp ý của bạn</label>'
       + '<textarea id="' + esc(slug) + '-story-message" name="message" rows="5" required minlength="20" maxlength="2500" aria-describedby="' + esc(slug) + '-story-hint" placeholder="Chuyện xảy ra ở đâu, khi nào? Điều gì khiến bạn nhớ?"></textarea>'
       + '<p id="' + esc(slug) + '-story-hint" class="hint">20–2.500 ký tự.</p>'
       + '<div class="story-fields"><div><label for="' + esc(slug) + '-story-name">Tên hoặc bút danh <small>(không bắt buộc)</small></label><input id="' + esc(slug) + '-story-name" name="name" maxlength="80" autocomplete="nickname"></div>'
       + '<div><label for="' + esc(slug) + '-story-email">Email nếu bạn muốn được liên hệ <small>(không bắt buộc)</small></label><input id="' + esc(slug) + '-story-email" name="email" type="email" maxlength="160" autocomplete="email"></div></div>'
+      + '<label class="feedback-consent"><input type="checkbox" name="consent" required><span>Tôi đồng ý để VietChannel tiếp nhận và xử lý nội dung này cho mục đích biên tập.</span></label>'
       + '<button class="editorial-button" type="submit">Tải góp ý (.txt)</button><p id="' + esc(slug) + '-feedback-status" class="hint" role="status" aria-live="polite"></p>'
       + '</form></section>';
   }
@@ -155,7 +292,7 @@
       + '<div class="meta"><a class="venue-link" href="' + venueHref(a.place) + '">' + esc(a.place) + '</a><time datetime="' + esc(a.date) + '">' + esc(a.dateDisplay) + '</time><span class="read-time">' + readingMinutes(a) + ' phút đọc</span></div>'
       + toolsHTML(a) + sourceBlock(a) + '</header>'
       + '<figure class="story-photo"><img src="' + esc(a.image) + '" alt="" width="720" height="480" fetchpriority="high">' + (a.caption ? '<figcaption>' + esc(captionDisplay(a.caption)) + '</figcaption>' : '') + '</figure>'
-      + '<div class="reading story-copy">' + body + fieldNoteHTML(a) + followHTML(a) + samePlaceHTML(a) + sameCategoryHTML(a) + '</div>'
+      + '<div class="reading story-copy">' + body + fieldNoteHTML(a) + followHTML(a) + journeyHTML(a) + '</div>'
       + '</article>' + feedbackHTML(a) + '</main>'
       + '<footer><div class="shell foot"><div><a class="brand foot-brand" href="#top"><span>VietChannel</span></a><p>Viết về Việt Nam.</p></div><p>Viết là nghề. Việt là nơi mỗi câu chuyện bắt đầu.</p><div class="foot-links"><a href="#dia-danh">Theo địa danh</a></div></div></footer>'
       + '</div>';
@@ -173,6 +310,28 @@
 
     var latest = document.getElementById('latest-slot');
     if (latest) latest.innerHTML = latestHTML(byDate.slice(0, 4));
+
+    var collection = document.getElementById('collection-slot');
+    if (collection) collection.innerHTML = collectionHTML();
+
+    var chips = document.getElementById('place-chips');
+    if (chips) chips.innerHTML = placeChipsHTML();
+
+    renderPersonal();
+    document.addEventListener('click', function (e) {
+      var unsave = e.target.closest('[data-unsave]');
+      if (unsave) {
+        var saved = lsGet('vc-saved', []).filter(function (id) { return id !== unsave.dataset.unsave; });
+        try { localStorage.setItem('vc-saved', JSON.stringify(saved)); } catch (err) {}
+        renderPersonal();
+        return;
+      }
+      if (e.target.closest('[data-clear-personal]')) {
+        ['vc-saved', 'vc-history', 'vc-progress', 'vc-follow-places', 'vc-follow-topics', 'vc-recent-searches']
+          .forEach(function (key) { try { localStorage.removeItem(key); } catch (err) {} });
+        renderPersonal();
+      }
+    });
 
     var wrap = document.createElement('div');
     wrap.innerHTML = ARTICLES.map(viewHTML).join('');
