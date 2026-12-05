@@ -44,13 +44,13 @@
   </url>
   <url>
     <loc>https://vietchannel.vn/chuyen-muc/goc-nhin/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://vietchannel.vn/dia-danh/da-nang/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -113,6 +113,12 @@
     <lastmod>2026-09-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://vietchannel.vn/bai/bai-kiem-tra-he-thong-dang-bai-vietchannel.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://vietchannel.vn/bai/nha-may-o-to-newcity.html</loc>
