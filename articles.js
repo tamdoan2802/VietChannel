@@ -5,36 +5,6 @@
 // dateDisplay, excerpt, image, body. Các trường khác có thể để null / [].
 const ARTICLES = [
   {
-    "id": "bai-kiem-tra-he-thong-dang-bai-vietchannel",
-    "slug": "bai-bai-kiem-tra-he-thong-dang-bai-vietchannel",
-    "title": "Bài kiểm tra hệ thống đăng bài VietChannel",
-    "category": "Góc nhìn",
-    "topic": "goc-nhin",
-    "region": "pho-ven-song",
-    "regionLabel": "Phố ven sông",
-    "place": "Đà Nẵng",
-    "date": "2026-12-05",
-    "dateDisplay": "05/12/2026",
-    "excerpt": "Bài viết kiểm tra quy trình đăng bài trực tiếp của VietChannel, sẽ được gỡ sau khi kiểm chứng.",
-    "image": "images/bai-kiem-tra-he-thong-dang-bai-vietchannel.png",
-    "caption": "Ảnh kiểm tra hệ thống đăng bài.",
-    "featured": false,
-    "body": [
-      "Đây là bài kiểm tra hệ thống đăng bài trực tiếp của VietChannel.",
-      "Bài viết này dùng để kiểm chứng toàn bộ quy trình: đăng nhập, điền nội dung, tải ảnh và hiển thị trên website.",
-      "Sau khi kiểm chứng xong, bài kiểm tra sẽ được gỡ khỏi website."
-    ],
-    "fieldNote": null,
-    "follow": null,
-    "related": [],
-    "sources": [
-      {
-        "name": "VietChannel",
-        "url": ""
-      }
-    ]
-  },
-  {
     "id": "nha-may-o-to-newcity",
     "slug": "bai-nha-may-o-to-newcity",
     "title": "Đà Nẵng khởi công nhà máy ô tô công suất 150.000 xe mỗi năm",
