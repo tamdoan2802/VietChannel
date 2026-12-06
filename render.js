@@ -300,13 +300,15 @@
 
   function renderAll() {
     var byDate = ARTICLES.slice().sort(function (x, y) { return y.date.localeCompare(x.date); });
-    var featured = ARTICLES.find(function (a) { return a.featured; }) || byDate[0];
+    var featuredList = ARTICLES.filter(function (a) { return a.featured; })
+      .sort(function (x, y) { return (x.featuredOrder || 999) - (y.featuredOrder || 999); });
+    if (!featuredList.length) featuredList = [byDate[0]];
 
     var grid = document.getElementById('archive-grid');
     if (grid) grid.innerHTML = TOPIC_ORDER.map(groupHTML).join('');
 
     var slot = document.getElementById('feature-slot');
-    if (slot) slot.outerHTML = featureHTML(featured);
+    if (slot) slot.outerHTML = '<div class="feature-list">' + featuredList.map(featureHTML).join('') + '</div>';
 
     var latest = document.getElementById('latest-slot');
     if (latest) latest.innerHTML = latestHTML(byDate.slice(0, 4));

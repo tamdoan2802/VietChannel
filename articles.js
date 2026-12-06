@@ -4430,7 +4430,8 @@ const ARTICLES = [
     "assignment": "",
     "submittedBy": "dang-bai",
     "approvedBy": null,
-    "approvedAt": null
+    "approvedAt": null,
+    "featuredOrder": 2
   },
   {
     "id": "ky-1-dat-rung-phuong-nam-hay-dot-rung-phuong-nam",
@@ -4446,7 +4447,7 @@ const ARTICLES = [
     "excerpt": "Vừa ra rạp, “Đất rừng phương Nam” đã gây tranh luận về cách dựng bối cảnh và những chi tiết bị cho là xa rời lịch sử, văn hóa Nam Bộ.",
     "image": "images/ky-1-dat-rung-phuong-nam-hay-dot-rung-phuong-nam.webp",
     "caption": "Đại cảnh hoành tráng trong phim, được cho là phục dựng lại khu chợ nổi miền Tây từ Rừng tràm Trà Sư. Ảnh: Cáp Vương",
-    "featured": false,
+    "featured": true,
     "body": [
       "Bài viết cho rằng sáng tạo khi chuyển thể văn học là cần thiết, nhưng tác phẩm lấy bối cảnh lịch sử và văn hóa dân tộc vẫn phải được xử lý cẩn trọng. Tác giả đối chiếu tiểu thuyết của Đoàn Giỏi, kể hành trình của cậu bé An trong bối cảnh kháng chiến Nam Bộ sau năm 1945, với bản phim được cho là đã dịch chuyển thời gian và đưa các tổ chức Thiên Địa hội, Nghĩa Hòa đoàn vào trung tâm câu chuyện.",
       "Phần lớn bài viết chất vấn cơ sở lịch sử của hai tổ chức này trong bối cảnh Nam Bộ những năm 1930. Theo tác giả, việc đưa những tên gọi gắn với lịch sử Trung Quốc vào câu chuyện Việt Nam khiến một bộ phận khán giả lo ngại phim không chỉ hư cấu mà còn làm sai lệch nhận thức lịch sử.",
@@ -4466,6 +4467,7 @@ const ARTICLES = [
     "assignment": "",
     "submittedBy": "dang-bai",
     "approvedBy": null,
-    "approvedAt": null
+    "approvedAt": null,
+    "featuredOrder": 1
   }
 ];

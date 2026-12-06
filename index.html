@@ -40,7 +40,7 @@ section,article[id]{scroll-margin-top:20px}
 .section-line{display:flex;align-items:center;justify-content:space-between;gap:.5rem;border-bottom:1px solid var(--rule);padding-bottom:.5rem;margin-bottom:1rem}
 .section-line h2{font:700 1.7rem/1.1 var(--serif);letter-spacing:-.024em}.hot-heading{display:flex;align-items:center;gap:.5rem}.hot-heading .hot-icon{flex:none;color:var(--red);animation:hot-pulse 1.6s ease-in-out infinite}@keyframes hot-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.14)}}@media(prefers-reduced-motion:reduce){.hot-heading .hot-icon,.nav-hot .hot-icon,.latest i{animation:none}}
 .front-grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(1.5rem,2vw,2rem);align-items:stretch}
-.feature{min-width:0;background:#f0e7d6;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);border:1px solid var(--rule);overflow:hidden}
+.feature-list{display:grid;gap:1rem;min-width:0}.feature{min-width:0;background:#f0e7d6;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);border:1px solid var(--rule);overflow:hidden}
 .feature-photo{position:relative;min-height:390px;background:var(--teal);border-radius:12px;overflow:hidden}
 .feature-photo img,.place-card img,.article-card figure img{display:block;width:100%;height:100%;object-fit:cover}
 .feature-photo img{position:absolute;inset:0;object-position:48% center}
@@ -385,8 +385,8 @@ footer{background:#26352f;color:#fff8e9}
 <section id="ve-vietchannel" class="manifesto"><div class="shell manifesto-inner"><h2>Về Viet Channel</h2><div class="manifesto-copy"><p>Viet Channel mang đến những thông tin chọn lọc về đời sống Việt Nam, được tổng hợp từ các nguồn đáng tin cậy và ghi dẫn nguồn minh bạch. Chúng tôi hướng đến việc giúp bạn đọc tiếp cận thông tin nhanh chóng, nắm bắt nội dung chính xác và dễ dàng kiểm chứng, để mỗi thông tin đều hữu ích và đáng tin cậy.</p></div></div></section>
 </main>
 <footer><div class="shell foot"><div><a class="brand foot-brand" href="#top"><img src="images/logo.webp" alt="Viet Channel" width="35" height="35"></a><p>Truyền thông · Thông tin · Đời sống.</p></div><p>VietChannel giới thiệu và tóm lược các bài được tuyển chọn. Nguồn và ngày đăng được ghi ở mỗi bài; ảnh trên trang là ảnh minh họa.</p><div class="foot-links"><a href="https://www.vietchannel.vn/">Viet Channel gốc</a><a href="#top">Về đầu trang</a></div></div></footer>
-</div><script src="articles.js"></script>
-<script src="render.js"></script>
+</div><script src="articles.js?v=20261206-2"></script>
+<script src="render.js?v=20261206-2"></script>
 <script>(()=>{'use strict';
 const tools=document.querySelector('#archive-tools');
 const search=document.querySelector('#search');
