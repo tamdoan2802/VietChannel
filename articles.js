@@ -261,7 +261,7 @@ const ARTICLES = [
     "dateDisplay": "18/11/2026",
     "excerpt": "Lễ hội đèn lồng quốc tế dự kiến diễn ra từ 3 đến 6/12/2026 ở phố cổ và Quảng trường sông Hoài; khách định ghé nên kiểm tra lại lịch trước khi đi.",
     "image": "images/hoi-an-den-long.webp",
-    "featured": true,
+    "featured": false,
     "body": [
       "Phố cổ và Quảng trường sông Hoài dự kiến đón lễ hội đèn lồng quốc tế từ 3 đến 6/12/2026. Một dịp nhìn Hội An kể chuyện di sản bằng ánh sáng. Nếu định ghé, hãy xem lại lịch trước khi đi."
     ],
@@ -4395,5 +4395,41 @@ const ARTICLES = [
     ],
     "title": "Đà Nẵng: Phấn đấu hoàn thành nâng cấp đường Võ Duy Ninh trong tháng 7",
     "topic": "giao-thong-ha-tang"
+  },
+  {
+    "id": "ky-1-dat-rung-phuong-nam-hay-dot-rung-phuong-nam",
+    "slug": "bai-ky-1-dat-rung-phuong-nam-hay-dot-rung-phuong-nam",
+    "title": "Kỳ 1: Đất rừng phương Nam hay “đốt” rừng phương Nam?",
+    "category": "Văn hóa - Đời sống",
+    "topic": "van-hoa-doi-song",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "place": "Nam Bộ",
+    "date": "2023-10-19",
+    "dateDisplay": "19/10/2023",
+    "excerpt": "Vừa ra rạp, “Đất rừng phương Nam” đã gây tranh luận về cách dựng bối cảnh và những chi tiết bị cho là xa rời lịch sử, văn hóa Nam Bộ.",
+    "image": "images/ky-1-dat-rung-phuong-nam-hay-dot-rung-phuong-nam.webp",
+    "caption": "Đại cảnh hoành tráng trong phim, được cho là phục dựng lại khu chợ nổi miền Tây từ Rừng tràm Trà Sư. Ảnh: Cáp Vương",
+    "featured": true,
+    "body": [
+      "Bài viết cho rằng sáng tạo khi chuyển thể văn học là cần thiết, nhưng tác phẩm lấy bối cảnh lịch sử và văn hóa dân tộc vẫn phải được xử lý cẩn trọng. Tác giả đối chiếu tiểu thuyết của Đoàn Giỏi, kể hành trình của cậu bé An trong bối cảnh kháng chiến Nam Bộ sau năm 1945, với bản phim được cho là đã dịch chuyển thời gian và đưa các tổ chức Thiên Địa hội, Nghĩa Hòa đoàn vào trung tâm câu chuyện.",
+      "Phần lớn bài viết chất vấn cơ sở lịch sử của hai tổ chức này trong bối cảnh Nam Bộ những năm 1930. Theo tác giả, việc đưa những tên gọi gắn với lịch sử Trung Quốc vào câu chuyện Việt Nam khiến một bộ phận khán giả lo ngại phim không chỉ hư cấu mà còn làm sai lệch nhận thức lịch sử.",
+      "Bối cảnh chợ nổi, trang phục và cách xây dựng nhân vật cũng bị đặt dấu hỏi. Bài viết ghi nhận ý kiến cho rằng một số hình ảnh trong phim gợi không gian phim cổ trang Trung Quốc hoặc chợ nổi Thái Lan hơn là miền Tây Nam Bộ; áo bà ba xuất hiện ít và gắn với nhân vật phản diện, trong khi nhân vật An bị lu mờ trước tuyến nhân vật phụ.",
+      "Từ so sánh với bản truyền hình “Đất Phương Nam” trước đây, tác giả đặt câu hỏi vì sao bộ phim giữ một tên gọi nổi tiếng nếu nội dung đã đi xa nguyên tác. Bài viết khép lại bằng lời nhắc về trách nhiệm gìn giữ văn hóa dân tộc khi khai thác đề tài lịch sử."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [],
+    "sources": [
+      {
+        "name": "Tạp chí Doanh nghiệp & Kinh tế xanh",
+        "url": "https://doanhnghiepkinhtexanh.vn/ky-1-dat-rung-phuong-nam-hay-dot-rung-phuong-nam-a19716.html"
+      }
+    ],
+    "originType": "dang-lai",
+    "assignment": "",
+    "submittedBy": "dang-bai",
+    "approvedBy": null,
+    "approvedAt": null
   }
 ];
