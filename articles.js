@@ -5,6 +5,47 @@
 // dateDisplay, excerpt, image, body. Các trường khác có thể để null / [].
 const ARTICLES = [
   {
+    "id": "khai-mac-le-hoi-den-long-quoc-te-hoi-an-lung-linh-sac-mau-di-san",
+    "slug": "bai-khai-mac-le-hoi-den-long-quoc-te-hoi-an-lung-linh-sac-mau-di-san",
+    "title": "Khai mạc Lễ hội Đèn lồng Quốc tế: Hội An lung linh “Sắc màu Di sản”",
+    "category": "Văn hóa - Đời sống",
+    "topic": "van-hoa-doi-song",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "place": "Hị An",
+    "date": "2026-12-06",
+    "dateDisplay": "06/12/2026",
+    "excerpt": "Tối 3/12, Lễ hội Đèn lồng Quốc tế Hội An lần thứ Nhất năm 2026 với chủ đề “Sắc màu Di sản” chính thức khai mạc tại Quảng trường Sông Hoài (TP Đà Nẵng), quy tụ nghệ nhân từ 8 quốc gia cùng hơn 30 cụm đèn lồng độc bản.",
+    "image": "images/khai-mac-le-hoi-den-long-quoc-te-hoi-an-lung-linh-sac-mau-di-san.jpg",
+    "caption": "Hơn 30 cụm đèn lồng độc bản sẽ được trình làng trong Lễ hội Đèn lồng Quốc tế lần đầu tiên, đồng thời được trưng bày đến hết Tết Nguyên tiêu 2027.",
+    "featured": true,
+    "body": [
+      "Tối ngày 3/12, Lễ hội Đèn lồng Quốc tế Hội An lần thứ Nhất năm 2026 với chủ đề “Sắc màu Di sản” chính thức khai mạc tại Quảng trường Sông Hoài (TP Đà Nẵng), quy tụ nghệ nhân từ 8 quốc gia cùng hơn 30 cụm đèn lồng độc bản.",
+      "Hơn 30 cụm đèn lồng độc bản sẽ được trình làng trong Lễ hội Đèn lồng Quốc tế lần đầu tiên, đồng thời được trưng bày đến hết Tết Nguyên tiêu 2027.",
+      "Sự kiện do UBND TP Đà Nẵng chỉ đạo, Sở Văn hóa, Thể thao và Du lịch chủ trì, phối hợp Trung tâm Bảo tồn Di sản Văn hóa Thế giới Hội An tổ chức từ ngày 3 đến 6/12. Đây là hoạt động trọng điểm thực hiện cam kết của Đô thị Di sản sáng tạo Hội An trong Mạng lưới các Thành phố Sáng tạo UNESCO, đồng thời hướng tới kỷ niệm 27 năm Đô thị cổ Hội An được UNESCO ghi danh Di sản Văn hóa thế giới (4/12/1999 - 4/12/2026) và hưởng ứng Ngày Văn hóa Việt Nam 24/11.",
+      "Dự lễ khai mạc có Phó Bí thư Thành ủy, Chủ tịch Ủy ban Mặt trận Tổ quốc Việt Nam TP Đà Nẵng Nguyễn Đình Vĩnh; Phó Chủ tịch UBND TP Đà Nẵng Nguyễn Thị Anh Thi; đại diện cơ quan ngoại giao nước ngoài cùng đông đảo nghệ nhân, nhân dân và du khách.",
+      "Phát biểu trong buổi lễ khai mạc, bà Nguyễn Thị Anh Thi nhấn mạnh đèn lồng đã vượt lên giá trị sản phẩm thủ công truyền thống để trở thành biểu tượng văn hóa kết nối quá khứ với hiện tại. “Thành phố xác định văn hóa và di sản là nền tảng, là tài sản đặc biệt để phát triển công nghiệp văn hóa, kinh tế sáng tạo và du lịch bền vững”, bà Nguyễn Thị Anh Thi khẳng định.\nKhông khí đêm khai mạc thêm phần ý nghĩa với sự hiện diện của Nghệ nhân Ưu tú Huỳnh Văn Ba (sinh năm 1933, trú tại phường Hội An Tây). Ở tuổi 93, người nghệ nhân từng mày mò sáng tạo chiếc đèn lồng gấp gọn từ thập niên 1990 vẫn là biểu tượng sống động cho hành trình bền bỉ trao truyền nghề, giúp đèn lồng Hội An theo chân du khách vươn ra thế giới và tạo sinh kế bền vững cho cộng đồng.",
+      "Lễ hội Đèn lồng Quốc tế hướng tới 27 năm Đô thị cổ Hội An được UNESCO ghi danh Di sản Văn hóa thế giới (4/12/1999 - 4/12/2026).",
+      "Các đại biểu chụp hình lưu niệm tại Lễ hội Đèn lồng Quốc tế Hội An lần thứ Nhất năm 2026.",
+      "Lễ hội quy tụ các đoàn nghệ nhân đến từ 12 thành phố thuộc 8 quốc gia (Trung Quốc, Nhật Bản, Hàn Quốc, Thái Lan, Indonesia, Philippines, Lào, Singapore) cùng chủ nhà Hội An và Huế. Trong 4 ngày diễn ra, sự kiện còn có nghi thức khởi đăng, diễu hành “Minh Đăng Dạ Hành” đêm 4/12, triển lãm đèn lồng sinh thái “Nét mộc nét thanh”, cuộc thi thiết kế “Dệt ánh sáng” và trải nghiệm làm đèn cùng nghệ nhân.",
+      "Điểm nhấn của lễ hội là hơn 30 cụm đèn lồng nghệ thuật độc bản sắp đặt tại Quảng trường Sông Hoài, Vườn tượng An Hội, Đình Hội An, Khu phố cổ và Đảo Ký ức Hội An, trưng bày đến hết Tết Nguyên Tiêu 2027. Bên cạnh khu phố cổ, việc Đảo Ký ức Hội An trở thành không gian trưng bày quy mô lớn đã cụ thể hóa chủ trương huy động doanh nghiệp đồng hành bảo tồn di sản, gắn kết nghệ thuật truyền thống với tư duy sáng tạo đương đại để nâng tầm trải nghiệm du lịch quốc tế."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [],
+    "sources": [
+      {
+        "name": "Tạp chí Hữu cơ Việt Nam",
+        "url": "https://nongnghiephuuco.vn/khai-mac-le-hoi-den-long-quoc-te-hoi-an-lung-linh-sac-mau-di-san-18900.html"
+      }
+    ],
+    "originType": "dang-lai",
+    "assignment": "",
+    "submittedBy": "dang-bai",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  {
     "id": "nha-may-o-to-newcity",
     "slug": "bai-nha-may-o-to-newcity",
     "title": "Đà Nẵng khởi công nhà máy ô tô công suất 150.000 xe mỗi năm",
@@ -4410,7 +4451,7 @@ const ARTICLES = [
     "excerpt": "Giữa tranh luận về yếu tố lịch sử và bản sắc, việc “Đất rừng phương Nam” tranh giải Bông Sen Vàng tiếp tục làm dấy lên ý kiến cho rằng dư luận chưa được lắng nghe.",
     "image": "images/tranh-giai-bong-sen-vang-dat-rung-phuong-nam.webp",
     "caption": "Áo bà ba hiếm hoi trong phim, nhưng lại thuộc về nhân vật phản diện, người sẵn sàng cầm súng bắn đồng bào mình. Ảnh: Cáp Vương",
-    "featured": true,
+    "featured": false,
     "body": [
       "Bài viết phản ánh phản ứng của một bộ phận khán giả khi “Đất rừng phương Nam” tham gia tranh giải Bông Sen Vàng tại Liên hoan phim Việt Nam lần thứ 23, trong lúc những tranh luận về nội dung, bối cảnh và tính chính xác lịch sử của bộ phim vẫn chưa lắng xuống.",
       "Tác giả đặt quyết định này cạnh chủ đề xây dựng nền điện ảnh Việt Nam giàu bản sắc dân tộc. Theo bài viết, một tác phẩm tranh giải thưởng điện ảnh quốc gia cần được đánh giá không chỉ ở quy mô đầu tư hay doanh thu, mà còn ở giá trị văn hóa, tính nhân văn và trách nhiệm với lịch sử.",
@@ -4447,7 +4488,7 @@ const ARTICLES = [
     "excerpt": "Bên cạnh tranh luận về bối cảnh và nội dung, bài viết đặt câu hỏi liệu những yếu tố bị cho là “lật sử” trong phim có phục vụ mục đích thương mại nào khác.",
     "image": "images/phim-dat-rung-phuong-nam-nong-nac-yeu-to-lat-su-vi-tien.webp",
     "caption": "Trấn Thành trong vai bác Ba Phi, được thể hiện là một người dân xả thân vì nghĩa. Ảnh: Cáp Vương",
-    "featured": true,
+    "featured": false,
     "featuredOrder": 2,
     "body": [
       "Bài viết nhắc lại việc phim ra rạp sớm hơn lịch dự kiến và nhanh chóng nhận nhiều ý kiến trái chiều. Sau phản ứng của khán giả, nhà sản xuất thông báo đổi tên Thiên Địa hội thành Chính Nghĩa hội và Nghĩa Hòa đoàn thành Nam Hòa đoàn trong các suất chiếu từ ngày 16/10/2023.",
@@ -4485,7 +4526,7 @@ const ARTICLES = [
     "excerpt": "Vừa ra rạp, “Đất rừng phương Nam” đã gây tranh luận về cách dựng bối cảnh và những chi tiết bị cho là xa rời lịch sử, văn hóa Nam Bộ.",
     "image": "images/ky-1-dat-rung-phuong-nam-hay-dot-rung-phuong-nam.webp",
     "caption": "Đại cảnh hoành tráng trong phim, được cho là phục dựng lại khu chợ nổi miền Tây từ Rừng tràm Trà Sư. Ảnh: Cáp Vương",
-    "featured": true,
+    "featured": false,
     "body": [
       "Bài viết cho rằng sáng tạo khi chuyển thể văn học là cần thiết, nhưng tác phẩm lấy bối cảnh lịch sử và văn hóa dân tộc vẫn phải được xử lý cẩn trọng. Tác giả đối chiếu tiểu thuyết của Đoàn Giỏi, kể hành trình của cậu bé An trong bối cảnh kháng chiến Nam Bộ sau năm 1945, với bản phim được cho là đã dịch chuyển thời gian và đưa các tổ chức Thiên Địa hội, Nghĩa Hòa đoàn vào trung tâm câu chuyện.",
       "Phần lớn bài viết chất vấn cơ sở lịch sử của hai tổ chức này trong bối cảnh Nam Bộ những năm 1930. Theo tác giả, việc đưa những tên gọi gắn với lịch sử Trung Quốc vào câu chuyện Việt Nam khiến một bộ phận khán giả lo ngại phim không chỉ hư cấu mà còn làm sai lệch nhận thức lịch sử.",
