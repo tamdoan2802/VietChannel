@@ -599,6 +599,7 @@ def category_page(topic, arts):
     url = SITE + "/chuyen-muc/" + topic + "/"
     items = [a for a in arts if a.get("topic") == topic]
     items.sort(key=lambda x: x["date"], reverse=True)
+    items.sort(key=lambda x: x.get("featuredOrder", 999))
     if items:
         listing = (
             '<div class="topic-cards category-cards">' + "".join(card_html(a) for a in items) + "</div>"

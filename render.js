@@ -203,7 +203,8 @@
   }
 
   function groupHTML(topic) {
-    var list = ARTICLES.filter(function (a) { return a.topic === topic; });
+    var list = ARTICLES.filter(function (a) { return a.topic === topic; })
+      .sort(function (x, y) { return (x.featuredOrder || 999) - (y.featuredOrder || 999); });
     if (!list.length) return '';
     return '<section class="topic-group" data-topic="' + esc(topic) + '"><h3 class="topic-heading">' + esc(list[0].category) + '</h3><div class="topic-cards">'
       + list.map(cardHTML).join('') + '</div>'

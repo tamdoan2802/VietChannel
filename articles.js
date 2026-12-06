@@ -4431,7 +4431,45 @@ const ARTICLES = [
     "submittedBy": "dang-bai",
     "approvedBy": null,
     "approvedAt": null,
-    "featuredOrder": 2
+    "featuredOrder": 3
+  },
+  {
+    "id": "phim-dat-rung-phuong-nam-nong-nac-yeu-to-lat-su-vi-tien",
+    "slug": "bai-phim-dat-rung-phuong-nam-nong-nac-yeu-to-lat-su-vi-tien",
+    "title": "Phim \"Đất rừng phương Nam\": Nồng nặc yếu tố “lật sử” vì... tiền?",
+    "category": "Góc nhìn",
+    "topic": "goc-nhin",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "place": "Nam Bộ",
+    "date": "2023-10-21",
+    "dateDisplay": "21/10/2023",
+    "excerpt": "Bên cạnh tranh luận về bối cảnh và nội dung, bài viết đặt câu hỏi liệu những yếu tố bị cho là “lật sử” trong phim có phục vụ mục đích thương mại nào khác.",
+    "image": "images/phim-dat-rung-phuong-nam-nong-nac-yeu-to-lat-su-vi-tien.webp",
+    "caption": "Trấn Thành trong vai bác Ba Phi, được thể hiện là một người dân xả thân vì nghĩa. Ảnh: Cáp Vương",
+    "featured": true,
+    "featuredOrder": 2,
+    "body": [
+      "Bài viết nhắc lại việc phim ra rạp sớm hơn lịch dự kiến và nhanh chóng nhận nhiều ý kiến trái chiều. Sau phản ứng của khán giả, nhà sản xuất thông báo đổi tên Thiên Địa hội thành Chính Nghĩa hội và Nghĩa Hòa đoàn thành Nam Hòa đoàn trong các suất chiếu từ ngày 16/10/2023.",
+      "Theo tác giả, những điểm gây tranh luận tập trung ở bối cảnh, trang phục mang màu sắc Trung Quốc và tuyến truyện hội kín. Dù được giới thiệu là chuyển thể từ tác phẩm của Đoàn Giỏi, bộ phim bị cho là đã đi theo hướng khác đáng kể khi xây dựng hai tổ chức này như lực lượng chống Pháp có tổ chức.",
+      "Bài viết đặt nghi vấn tranh cãi có thể đã được dự liệu hoặc tận dụng để tạo chú ý, doanh thu và danh tiếng. Tác giả cho rằng các chi tiết gây tranh luận đủ nổi bật để ê-kíp nhận biết trước phản ứng, trong khi những điều chỉnh sau đó vẫn giúp phim tiếp tục chiếu và thu hút khán giả.",
+      "Một giả thuyết khác được nêu là các yếu tố mang màu sắc Trung Quốc có thể hỗ trợ phim tiếp cận thị trường nước ngoài, liên hoan phim và giải thưởng quốc tế. Bài viết nhắc phong cách hành động, trang phục, mô-típ hội kín và sức hút thương mại của Trấn Thành như những yếu tố khiến một bộ phận khán giả đặt câu hỏi về chiến lược thị trường.",
+      "Kết lại, tác giả cho rằng dù mục tiêu thương mại là gì, tác phẩm khai thác lịch sử và văn hóa Việt Nam vẫn cần tôn trọng lịch sử, bản sắc dân tộc và ý kiến công chúng."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [],
+    "sources": [
+      {
+        "name": "Tạp chí Doanh nghiệp & Kinh tế xanh",
+        "url": "https://doanhnghiepkinhtexanh.vn/phim-dat-rung-phuong-nam-nong-nac-yeu-to-lat-su-vi-tien-a19761.html"
+      }
+    ],
+    "originType": "dang-lai",
+    "assignment": "",
+    "submittedBy": "dang-bai",
+    "approvedBy": null,
+    "approvedAt": null
   },
   {
     "id": "ky-1-dat-rung-phuong-nam-hay-dot-rung-phuong-nam",
