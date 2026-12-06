@@ -4397,6 +4397,42 @@ const ARTICLES = [
     "topic": "giao-thong-ha-tang"
   },
   {
+    "id": "tranh-giai-bong-sen-vang-dat-rung-phuong-nam",
+    "slug": "bai-tranh-giai-bong-sen-vang-dat-rung-phuong-nam",
+    "title": "Tranh giải Bông Sen Vàng, Đất rừng phương Nam có đang coi thường dư luận?",
+    "category": "Văn hóa - Đời sống",
+    "topic": "van-hoa-doi-song",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "place": "Nam Bộ",
+    "date": "2023-10-31",
+    "dateDisplay": "31/10/2023",
+    "excerpt": "Giữa tranh luận về yếu tố lịch sử và bản sắc, việc “Đất rừng phương Nam” tranh giải Bông Sen Vàng tiếp tục làm dấy lên ý kiến cho rằng dư luận chưa được lắng nghe.",
+    "image": "images/tranh-giai-bong-sen-vang-dat-rung-phuong-nam.webp",
+    "caption": "Áo bà ba hiếm hoi trong phim, nhưng lại thuộc về nhân vật phản diện, người sẵn sàng cầm súng bắn đồng bào mình. Ảnh: Cáp Vương",
+    "featured": true,
+    "body": [
+      "Bài viết phản ánh phản ứng của một bộ phận khán giả khi “Đất rừng phương Nam” tham gia tranh giải Bông Sen Vàng tại Liên hoan phim Việt Nam lần thứ 23, trong lúc những tranh luận về nội dung, bối cảnh và tính chính xác lịch sử của bộ phim vẫn chưa lắng xuống.",
+      "Tác giả đặt quyết định này cạnh chủ đề xây dựng nền điện ảnh Việt Nam giàu bản sắc dân tộc. Theo bài viết, một tác phẩm tranh giải thưởng điện ảnh quốc gia cần được đánh giá không chỉ ở quy mô đầu tư hay doanh thu, mà còn ở giá trị văn hóa, tính nhân văn và trách nhiệm với lịch sử.",
+      "Bài viết cũng nhắc doanh thu khoảng 140 tỷ đồng sau hai tuần công chiếu, nhưng cho rằng thành công thương mại không tự nó bảo đảm một bộ phim xứng đáng với giải thưởng danh giá. Lập luận “hư cấu” được cho là chưa đủ để khép lại các chất vấn về bản sắc và lịch sử.",
+      "Ở phần cuối, tác giả dẫn phát biểu tại họp báo liên hoan phim và quan điểm khán giả là người chấm điểm cuối cùng của điện ảnh. Từ đó, bài viết kêu gọi nhà làm phim tôn trọng dư luận khi khai thác lịch sử, văn hóa Việt Nam cho khán giả Việt Nam."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [],
+    "sources": [
+      {
+        "name": "Tạp chí Doanh nghiệp & Kinh tế xanh",
+        "url": "https://doanhnghiepkinhtexanh.vn/tranh-giai-bong-sen-vang-dat-rung-phuong-nam-co-dang-coi-thuong-du-luan-a20184.html"
+      }
+    ],
+    "originType": "dang-lai",
+    "assignment": "",
+    "submittedBy": "dang-bai",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  {
     "id": "ky-1-dat-rung-phuong-nam-hay-dot-rung-phuong-nam",
     "slug": "bai-ky-1-dat-rung-phuong-nam-hay-dot-rung-phuong-nam",
     "title": "Kỳ 1: Đất rừng phương Nam hay “đốt” rừng phương Nam?",
@@ -4410,7 +4446,7 @@ const ARTICLES = [
     "excerpt": "Vừa ra rạp, “Đất rừng phương Nam” đã gây tranh luận về cách dựng bối cảnh và những chi tiết bị cho là xa rời lịch sử, văn hóa Nam Bộ.",
     "image": "images/ky-1-dat-rung-phuong-nam-hay-dot-rung-phuong-nam.webp",
     "caption": "Đại cảnh hoành tráng trong phim, được cho là phục dựng lại khu chợ nổi miền Tây từ Rừng tràm Trà Sư. Ảnh: Cáp Vương",
-    "featured": true,
+    "featured": false,
     "body": [
       "Bài viết cho rằng sáng tạo khi chuyển thể văn học là cần thiết, nhưng tác phẩm lấy bối cảnh lịch sử và văn hóa dân tộc vẫn phải được xử lý cẩn trọng. Tác giả đối chiếu tiểu thuyết của Đoàn Giỏi, kể hành trình của cậu bé An trong bối cảnh kháng chiến Nam Bộ sau năm 1945, với bản phim được cho là đã dịch chuyển thời gian và đưa các tổ chức Thiên Địa hội, Nghĩa Hòa đoàn vào trung tâm câu chuyện.",
       "Phần lớn bài viết chất vấn cơ sở lịch sử của hai tổ chức này trong bối cảnh Nam Bộ những năm 1930. Theo tác giả, việc đưa những tên gọi gắn với lịch sử Trung Quốc vào câu chuyện Việt Nam khiến một bộ phận khán giả lo ngại phim không chỉ hư cấu mà còn làm sai lệch nhận thức lịch sử.",
