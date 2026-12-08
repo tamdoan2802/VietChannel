@@ -5,6 +5,51 @@
 // dateDisplay, excerpt, image, body. Các trường khác có thể để null / [].
 const ARTICLES = [
   {
+    "id": "vinh-danh-lao-nong-dung-cam-cuu-nguoi-bat-tinh-truoc-mui-tau-hoa",
+    "slug": "bai-vinh-danh-lao-nong-dung-cam-cuu-nguoi-bat-tinh-truoc-mui-tau-hoa",
+    "title": "Vinh danh lão nông dũng cảm cứu người bất tỉnh trước mũi tàu hỏa",
+    "category": "Văn hóa - Đời sống",
+    "topic": "van-hoa-doi-song",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "place": "Đà Nẵng",
+    "date": "2026-12-08",
+    "dateDisplay": "08/12/2026",
+    "excerpt": "Hành động không quản hiểm nguy, kịp thời cứu người gặp nạn trên đường ray của ông Thân Nhơn (xã Tam Anh, TP Đà Nẵng) vừa được Chủ tịch nước ghi nhận bằng Huân chương Dũng cảm. Nghĩa cử ấy không chỉ cứu sống một người trong gang tấc mà còn lan tỏa tinh thần nhân ái, trách nhiệm với cộng đồng.",
+    "image": "images/vinh-danh-lao-nong-dung-cam-cuu-nguoi-bat-tinh-truoc-mui-tau-hoa.jpg",
+    "caption": "Chủ tịch UBND TP Đà Nẵng Nguyễn Mạnh Hùng trao Huân chương Dũng cảm của Chủ tịch nước tặng ông Thân Nhơn. (Ảnh: Trần Tĩnh/TTXVN)",
+    "featured": true,
+    "body": [
+      "Hành động không quản hiểm nguy, kịp thời cứu người gặp nạn trên đường ray của ông Thân Nhơn (xã Tam Anh, TP Đà Nẵng) vừa được Chủ tịch nước ghi nhận bằng Huân chương Dũng cảm. Nghĩa cử ấy không chỉ cứu sống một người trong gang tấc mà còn lan tỏa tinh thần nhân ái, trách nhiệm với cộng đồng.\nĐà Nẵng: Vinh danh người nông dân dũng cảm cứu người trước mũi tàu hỏa\nChủ tịch UBND TP Đà Nẵng Nguyễn Mạnh Hùng trao Huân chương Dũng cảm của Chủ tịch nước tặng ông Thân Nhơn. (Ảnh: Trần Tĩnh/TTXVN)\nNgày 6/12, Ban Thi đua – Khen thưởng Trung ương phối hợp với UBND TP Đà Nẵng tổ chức lễ trao tặng Huân chương Dũng cảm của Chủ tịch nước cho ông Thân Nhơn, 59 tuổi, trú tại xã Tam Anh, TP Đà Nẵng.",
+      "Tại buổi lễ, thừa ủy quyền của Chủ tịch nước, ông Nguyễn Mạnh Hùng, Chủ tịch UBND TP Đà Nẵng đã trao phần thưởng cao quý cho ông Nhơn. Theo Quyết định số 2104/QĐ-CTN ngày 5/12/2026, Chủ tịch nước quyết định tặng Huân chương Dũng cảm nhằm ghi nhận hành động cứu người trong tình huống đặc biệt nguy hiểm của ông.",
+      "Trước đó, vào khoảng trưa 2/12, tại khu vực đường ngang Km877+640, thuộc khu gian Tam Kỳ – Diêm Phổ, qua địa bàn xã Tam Anh, ông Nguyễn Đình Định (trú cùng địa phương) gặp tai nạn khi điều khiển xe máy qua đường ngang, va vào cần chắn và ngã xuống đường ray trong tình trạng bất tỉnh.",
+      "Đúng thời điểm đó, đoàn tàu khách SE2 đang di chuyển đến gần. Phát hiện người gặp nạn nằm bất động trên đường ray, ông Thân Nhơn lập tức dừng xe, nhờ cháu đi cùng giữ xe rồi chạy đến kéo nạn nhân ra khỏi khu vực nguy hiểm.",
+      "Tình huống diễn ra hết sức khẩn cấp. Nhờ phản ứng nhanh và quyết định dứt khoát của ông Nhơn, nạn nhân được đưa ra khỏi đường ray trước khi đoàn tàu đi qua. Bên cạnh đó, sự phát hiện kịp thời và xử lý tình huống của ban lái tàu cũng góp phần quan trọng ngăn chặn hậu quả đáng tiếc.",
+      "Sau khi được cứu, ông Định được đưa đến cơ sở y tế để cấp cứu, điều trị. Sức khỏe nạn nhân sau đó đã ổn định.",
+      "Hình ảnh ông Nhơn lao ra đường ray cứu người được camera ghi lại và nhanh chóng lan truyền trên các nền tảng mạng xã hội, thu hút sự quan tâm của dư luận. Nhiều người bày tỏ sự cảm phục trước hành động dũng cảm của người đàn ông làm nghề nông, sẵn sàng đối mặt với hiểm nguy để bảo vệ tính mạng người khác.",
+      "Ghi nhận nghĩa cử này, ngày 4/12, UBND TP Đà Nẵng đã quyết định tặng Bằng khen cho ông Thân Nhơn. Tập đoàn Đường sắt Việt Nam và chính quyền địa phương cũng có hình thức biểu dương, khen thưởng. Các thành viên ban lái tàu SE2 được khen thưởng vì tinh thần trách nhiệm, xử lý tình huống khẩn cấp.",
+      "Phát biểu tại buổi lễ, Chủ tịch UBND TP Đà Nẵng Nguyễn Mạnh Hùng nhấn mạnh, có những quyết định chỉ diễn ra trong khoảnh khắc nhưng giá trị để lại có thể được ghi nhớ lâu dài. Trong tình huống nguy hiểm, ông Thân Nhơn đã lựa chọn hành động để bảo vệ sự sống của người khác. Đây là việc làm xuất phát từ lòng nhân ái, tình thương con người và tinh thần quả cảm đáng trân trọng.",
+      "Theo lãnh đạo thành phố, dù ông Nhơn là người dân bình dị, quanh năm gắn bó với công việc đồng áng, nghĩa cử của ông lại mang ý nghĩa lớn lao, góp phần làm đẹp thêm truyền thống nhân nghĩa, nghĩa tình của người dân xứ Quảng.",
+      "Đón nhận Huân chương Dũng cảm, ông Thân Nhơn bày tỏ niềm xúc động và vinh dự khi hành động của mình được Đảng, Nhà nước ghi nhận. Tuy nhiên, ông cũng khiêm nhường cho rằng bản thân chỉ làm điều cần làm khi chứng kiến người khác gặp nạn.",
+      "Ông chia sẻ, cuộc sống thường ngày của mình gắn với công việc làm nông, vì vậy việc nhận phần thưởng cao quý khiến ông vừa vui mừng, vừa có phần hồi hộp và lo lắng. Với ông, cứu người xuất phát từ tình thương và trách nhiệm trước tính mạng của người khác.",
+      "Huân chương Dũng cảm là sự ghi nhận xứng đáng đối với hành động đẹp của ông Thân Nhơn. Qua câu chuyện này, tinh thần sẵn sàng giúp đỡ người gặp nạn, lòng nhân ái và trách nhiệm với cộng đồng tiếp tục được lan tỏa, góp phần nhân lên những giá trị tốt đẹp trong đời sống xã hội."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [],
+    "sources": [
+      {
+        "name": "Tạp chí Nông nghiệp Hữu cơ",
+        "url": "https://nongnghiephuuco.vn/vinh-danh-lao-nong-dung-cam-cuu-nguoi-bat-tinh-truoc-mui-tau-hoa-18980.html"
+      }
+    ],
+    "originType": "dang-lai",
+    "assignment": "",
+    "submittedBy": "dang-bai",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  {
     "id": "khai-mac-le-hoi-den-long-quoc-te-hoi-an-lung-linh-sac-mau-di-san",
     "slug": "bai-khai-mac-le-hoi-den-long-quoc-te-hoi-an-lung-linh-sac-mau-di-san",
     "title": "Khai mạc Lễ hội Đèn lồng Quốc tế: Hội An lung linh “Sắc màu Di sản”",
@@ -18,7 +63,7 @@ const ARTICLES = [
     "excerpt": "Tối 3/12, Lễ hội Đèn lồng Quốc tế Hội An lần thứ Nhất năm 2026 với chủ đề “Sắc màu Di sản” chính thức khai mạc tại Quảng trường Sông Hoài (TP Đà Nẵng), quy tụ nghệ nhân từ 8 quốc gia cùng hơn 30 cụm đèn lồng độc bản.",
     "image": "images/khai-mac-le-hoi-den-long-quoc-te-hoi-an-lung-linh-sac-mau-di-san.jpg",
     "caption": "Hơn 30 cụm đèn lồng độc bản sẽ được trình làng trong Lễ hội Đèn lồng Quốc tế lần đầu tiên, đồng thời được trưng bày đến hết Tết Nguyên tiêu 2027.",
-    "featured": true,
+    "featured": false,
     "body": [
       "Tối ngày 3/12, Lễ hội Đèn lồng Quốc tế Hội An lần thứ Nhất năm 2026 với chủ đề “Sắc màu Di sản” chính thức khai mạc tại Quảng trường Sông Hoài (TP Đà Nẵng), quy tụ nghệ nhân từ 8 quốc gia cùng hơn 30 cụm đèn lồng độc bản.",
       "Hơn 30 cụm đèn lồng độc bản sẽ được trình làng trong Lễ hội Đèn lồng Quốc tế lần đầu tiên, đồng thời được trưng bày đến hết Tết Nguyên tiêu 2027.",
