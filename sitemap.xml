@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://vietchannel.vn/chuyen-muc/van-hoa-doi-song/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://vietchannel.vn/dia-danh/da-nang/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -119,6 +119,12 @@
     <lastmod>2026-09-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://vietchannel.vn/bai/vinh-danh-lao-nong-dung-cam-cuu-nguoi-bat-tinh-truoc-mui-tau-hoa.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://vietchannel.vn/bai/khai-mac-le-hoi-den-long-quoc-te-hoi-an-lung-linh-sac-mau-di-san.html</loc>
