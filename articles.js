@@ -18,7 +18,7 @@ const ARTICLES = [
     "excerpt": "Hành động không quản hiểm nguy, kịp thời cứu người gặp nạn trên đường ray của ông Thân Nhơn (xã Tam Anh, TP Đà Nẵng) vừa được Chủ tịch nước ghi nhận bằng Huân chương Dũng cảm. Nghĩa cử ấy không chỉ cứu sống một người trong gang tấc mà còn lan tỏa tinh thần nhân ái, trách nhiệm với cộng đồng.",
     "image": "images/vinh-danh-lao-nong-dung-cam-cuu-nguoi-bat-tinh-truoc-mui-tau-hoa.jpg",
     "caption": "Chủ tịch UBND TP Đà Nẵng Nguyễn Mạnh Hùng trao Huân chương Dũng cảm của Chủ tịch nước tặng ông Thân Nhơn. (Ảnh: Trần Tĩnh/TTXVN)",
-    "featured": true,
+    "featured": false,
     "body": [
       "Hành động không quản hiểm nguy, kịp thời cứu người gặp nạn trên đường ray của ông Thân Nhơn (xã Tam Anh, TP Đà Nẵng) vừa được Chủ tịch nước ghi nhận bằng Huân chương Dũng cảm. Nghĩa cử ấy không chỉ cứu sống một người trong gang tấc mà còn lan tỏa tinh thần nhân ái, trách nhiệm với cộng đồng.\nĐà Nẵng: Vinh danh người nông dân dũng cảm cứu người trước mũi tàu hỏa\nChủ tịch UBND TP Đà Nẵng Nguyễn Mạnh Hùng trao Huân chương Dũng cảm của Chủ tịch nước tặng ông Thân Nhơn. (Ảnh: Trần Tĩnh/TTXVN)\nNgày 6/12, Ban Thi đua – Khen thưởng Trung ương phối hợp với UBND TP Đà Nẵng tổ chức lễ trao tặng Huân chương Dũng cảm của Chủ tịch nước cho ông Thân Nhơn, 59 tuổi, trú tại xã Tam Anh, TP Đà Nẵng.",
       "Tại buổi lễ, thừa ủy quyền của Chủ tịch nước, ông Nguyễn Mạnh Hùng, Chủ tịch UBND TP Đà Nẵng đã trao phần thưởng cao quý cho ông Nhơn. Theo Quyết định số 2104/QĐ-CTN ngày 5/12/2026, Chủ tịch nước quyết định tặng Huân chương Dũng cảm nhằm ghi nhận hành động cứu người trong tình huống đặc biệt nguy hiểm của ông.",
@@ -41,6 +41,59 @@ const ARTICLES = [
       {
         "name": "Tạp chí Nông nghiệp Hữu cơ",
         "url": "https://nongnghiephuuco.vn/vinh-danh-lao-nong-dung-cam-cuu-nguoi-bat-tinh-truoc-mui-tau-hoa-18980.html"
+      }
+    ],
+    "originType": "dang-lai",
+    "assignment": "",
+    "submittedBy": "dang-bai",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  {
+    "id": "da-nang-phat-dong-mua-khuyen-mai-cuoi-nam-giam-gia-den-100",
+    "slug": "bai-da-nang-phat-dong-mua-khuyen-mai-cuoi-nam-giam-gia-den-100",
+    "title": "Đà Nẵng phát động mùa khuyến mại cuối năm, giảm giá đến 100%",
+    "category": "Văn hóa - Đời sống",
+    "topic": "van-hoa-doi-song",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "place": "Đà Nẵng",
+    "date": "2026-12-08",
+    "dateDisplay": "08/12/2026",
+    "excerpt": "Ngày 3/12, Sở Công Thương TP. Đà Nẵng phát động Mùa khuyến mại cuối năm 2026, đồng thời khai mạc Ngày hội khuyến mại hàng hiệu – Đà Nẵng Holiday Mega Sale 2026. Chuỗi hoạt động kỳ vọng tạo động lực kích cầu tiêu dùng, hỗ trợ doanh nghiệp mở rộng thị trường và tăng cường quảng bá sản phẩm đặc trưng địa phương.",
+    "image": "images/da-nang-phat-dong-mua-khuyen-mai-cuoi-nam-giam-gia-den-100.jpg",
+    "caption": "Các sản phẩm OCOP, sản phẩm đặc trưng địa phương được giới thiệu đến đại biểu và khách tham quan tại ngày hội.",
+    "featured": true,
+    "body": [
+      "Mùa khuyến mại cuối năm – Đà Nẵng năm 2026 diễn ra từ ngày 1/12/2026 đến ngày 2/2/2027, hưởng ứng Chương trình khuyến mại tập trung quốc gia lần thứ 2 năm 2026 do Bộ Công Thương phát động.",
+      "Chương trình được triển khai trên phạm vi toàn thành phố, vận động các doanh nghiệp, đơn vị sản xuất, phân phối, trung tâm thương mại, siêu thị, chuỗi cửa hàng và chợ đồng loạt tổ chức các hoạt động giảm giá, ưu đãi mua sắm. Theo quy định của chương trình, hạn mức tối đa về giá trị hàng hóa, dịch vụ dùng để khuyến mại có thể lên đến 100%.",
+      "Các hình thức khuyến mại được triển khai đa dạng như giảm giá trực tiếp, tặng quà, voucher, bốc thăm trúng thưởng, khuyến mại trực tuyến và các chương trình ưu đãi khác. Qua đó, tạo thêm lựa chọn mua sắm cho người dân, du khách, đồng thời hỗ trợ doanh nghiệp tiêu thụ hàng hóa, quảng bá thương hiệu và mở rộng thị trường.",
+      "Đáng chú ý, chương trình được kết nối với nhiều hoạt động xúc tiến thương mại, hội chợ, triển lãm, giới thiệu sản phẩm và bình ổn thị trường trong những tháng cuối năm, hướng đến phục vụ nhu cầu mua sắm trước Tết Nguyên đán 2027.",
+      "Theo kế hoạch, từ ngày 3 – 6/12, tại Quảng trường Sông Hoài, phường Hội An sẽ diễn ra chương trình giới thiệu, quảng bá sản phẩm OCOP, sản phẩm đặc trưng và sản phẩm công nghiệp nông thôn tiêu biểu của thành phố trong khuôn khổ Lễ hội đèn lồng quốc tế Hội An 2026.",
+      "Tiếp đó, từ ngày 11 – 13/12, các hoạt động quảng bá sản phẩm “Made in Đà Nẵng” năm 2026 (đợt 3) được tổ chức tại Trung tâm thương mại Lotte Việt Nam – Chi nhánh Đà Nẵng. Cùng thời gian này, tại Công viên Bờ Đông Cầu Rồng sẽ diễn ra chương trình giới thiệu, quảng bá sản phẩm sâm Ngọc Linh, dược liệu, sản phẩm OCOP và sản phẩm đặc trưng của đồng bào miền núi, kết hợp kết nối giao thương.",
+      "Đà Nẵng phát động mùa khuyến mại cuối năm, giảm giá đến 100%\nCác sản phẩm OCOP, sản phẩm đặc trưng địa phương được giới thiệu đến đại biểu và khách tham quan tại ngày hội.\nCác hoạt động tiếp tục được nối dài với chương trình “Made in Đà Nẵng” (đợt 4) tại Co.opMart Đà Nẵng từ ngày 25 – 27/12; Hội chợ Xuân 2027 tại Trung tâm Hội chợ Triển lãm Đà Nẵng và Hội chợ Xuân Bàn Thạch – Đà Nẵng 2027 vào tháng 1/2027.",
+      "Bên cạnh đó, chương trình bán hàng bình ổn thị trường được triển khai từ tháng 11/2026 đến tháng 2/2027 tại các trung tâm thương mại, siêu thị, điểm bán hàng và khu vực miền núi, vùng sâu, vùng xa trên địa bàn thành phố.",
+      "Là một trong những hoạt động trọng điểm của Mùa khuyến mại cuối năm, Ngày hội khuyến mại hàng hiệu – Đà Nẵng Holiday Mega Sale 2026 diễn ra từ ngày 3 – 6/12 tại Furama Resort Đà Nẵng, mở cửa tự do từ 9h đến 22h hằng ngày.",
+      "Sự kiện được tổ chức lần thứ 4 liên tiếp, với quy mô khoảng 120 gian hàng, quy tụ hơn 300 thương hiệu trong nước và quốc tế. Các ngành hàng tham gia tập trung vào thời trang, mỹ phẩm, nước hoa, phụ kiện, hàng tiêu dùng và nhiều sản phẩm khác.",
+      "Trong thời gian diễn ra ngày hội, các doanh nghiệp triển khai nhiều chương trình ưu đãi, mức giảm giá sâu lên đến 80%, đi kèm quà tặng và các chính sách khuyến mại dành cho khách hàng.",
+      "Bên cạnh không gian mua sắm hàng hiệu, Ban Tổ chức còn bố trí khu vực trưng bày, giới thiệu sản phẩm OCOP, sản phẩm đặc trưng, sản phẩm khởi nghiệp và sản phẩm công nghiệp nông thôn tiêu biểu của Đà Nẵng như sâm Ngọc Linh, yến sào, trầm, lụa…",
+      "Đây là điểm nhấn đáng chú ý khi sản phẩm địa phương được đặt trong cùng không gian với các thương hiệu thời trang, mỹ phẩm và hàng tiêu dùng. Qua đó, mở rộng cơ hội tiếp cận người tiêu dùng, giới thiệu giá trị sản phẩm và hỗ trợ doanh nghiệp địa phương tìm kiếm khách hàng, đối tác phân phối.",
+      "Không chỉ tập trung vào hoạt động mua sắm, ngày hội còn kết hợp các chương trình ưu đãi dịch vụ vận chuyển và thanh toán không dùng tiền mặt. Cụ thể, khách hàng có thể nhận mã giảm giá từ 20 – 25%, tối đa 50.000 đồng khi sử dụng dịch vụ xe điện Green SM để di chuyển đến sự kiện; đồng thời có thêm ưu đãi khi thanh toán bằng VNPAY-QR theo điều kiện của chương trình.",
+      "Theo Sở Công Thương TP. Đà Nẵng, thương mại, dịch vụ, du lịch và tiêu dùng nội địa tiếp tục là những động lực quan trọng đóng góp vào tăng trưởng kinh tế thành phố.",
+      "Năm 2026, doanh thu bán lẻ hàng hóa toàn thành phố ước đạt 168.387 tỷ đồng, tăng 21,06% so với năm 2025. Kim ngạch xuất khẩu ước đạt 5,08 tỷ USD, tăng 11%; kim ngạch nhập khẩu ước đạt 4,85 tỷ USD, tăng 7,7%.",
+      "Trong bối cảnh thành phố đặt mục tiêu thúc đẩy tăng trưởng kinh tế hai con số, việc tổ chức các chương trình xúc tiến thương mại quy mô lớn được kỳ vọng góp phần tăng sức mua, hỗ trợ hoạt động sản xuất, kinh doanh và tạo thêm động lực cho thị trường nội địa.",
+      "Đáng chú ý, việc tổ chức Đà Nẵng Holiday Mega Sale 2026 tại Furama Resort Đà Nẵng trong thời điểm thành phố bước vào mùa lễ hội cuối năm còn mở ra hướng kết nối giữa thương mại và du lịch. Người dân và du khách có thêm không gian mua sắm, trải nghiệm; trong khi các doanh nghiệp có cơ hội tiếp cận nhóm khách hàng rộng hơn.",
+      "Cùng với việc thúc đẩy tiêu dùng, công tác kiểm soát chất lượng hàng hóa và bảo vệ quyền lợi người tiêu dùng cũng được đặt ra. Các doanh nghiệp tham gia phải bảo đảm nguồn gốc, xuất xứ rõ ràng, chất lượng hàng hóa đúng cam kết và tuân thủ quy định về khuyến mại, sở hữu trí tuệ, bảo vệ quyền lợi người tiêu dùng.",
+      "Ban Tổ chức phối hợp với Chi cục Quản lý thị trường thành phố theo dõi, kiểm tra, giám sát hoạt động kinh doanh tại sự kiện; kịp thời phát hiện, xử lý các hành vi vi phạm liên quan đến hàng giả, hàng hóa xâm phạm quyền sở hữu trí tuệ và gian lận thương mại nếu có.",
+      "Thông qua Mùa khuyến mại cuối năm và Đà Nẵng Holiday Mega Sale 2026, thành phố hướng đến xây dựng môi trường mua sắm hiện đại, minh bạch, đồng thời tăng cường kết nối giữa doanh nghiệp, nhà phân phối và người tiêu dùng. Việc đưa sản phẩm OCOP, sản phẩm khởi nghiệp và sản phẩm công nghiệp nông thôn tiêu biểu vào các hoạt động xúc tiến thương mại cũng góp phần mở rộng đầu ra cho sản phẩm địa phương, nâng cao khả năng cạnh tranh và từng bước khẳng định thương hiệu hàng hóa Đà Nẵng trên thị trường."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [],
+    "sources": [
+      {
+        "name": "Tạp chí Hữu cơ Việt Nam",
+        "url": "https://nongnghiephuuco.vn/da-nang-phat-dong-mua-khuyen-mai-cuoi-nam-giam-gia-den-100-18894.html"
       }
     ],
     "originType": "dang-lai",
