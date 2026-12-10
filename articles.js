@@ -5,6 +5,44 @@
 // dateDisplay, excerpt, image, body. Các trường khác có thể để null / [].
 const ARTICLES = [
   {
+    "id": "da-nang-lan-dau-mo-diem-dung-chan-mien-phi-cho-lao-dong-tu-do",
+    "slug": "bai-da-nang-lan-dau-mo-diem-dung-chan-mien-phi-cho-lao-dong-tu-do",
+    "title": "Đà Nẵng lần đầu mở điểm dừng chân miễn phí cho lao động tự do",
+    "category": "Văn hóa - Đời sống",
+    "topic": "van-hoa-doi-song",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "place": "Đà Nẵng",
+    "date": "2026-12-10",
+    "dateDisplay": "10/12/2026",
+    "excerpt": "Chiều 8/12, Liên đoàn Lao động (LĐLĐ) thành phố Đà Nẵng đã tổ chức khai trương Điểm dừng chân, nghỉ ngơi miễn phí cho đoàn viên, người lao động phi chính thức tại Nhà Văn hóa Lao động thành phố.",
+    "image": "images/da-nang-lan-dau-mo-diem-dung-chan-mien-phi-cho-lao-dong-tu-do.jpg",
+    "caption": "Phó Chủ tịch Thường trực Liên đoàn Lao động thành phố Đà Nẵng Lê Văn Đại mong muốn mô hình này sẽ được nhân rộng hơn trong tương lai. (Ảnh: Đỗ Phi)",
+    "featured": true,
+    "body": [
+      "Chia sẻ Facebook\nBình luận\nIn bài viết\nChiều 8/12, Liên đoàn Lao động (LĐLĐ) thành phố Đà Nẵng đã tổ chức khai trương Điểm dừng chân, nghỉ ngơi miễn phí cho đoàn viên, người lao động phi chính thức tại Nhà Văn hóa Lao động thành phố.\nĐà Nẵng lần đầu mở điểm dừng chân miễn phí cho lao động tự do\nPhó Chủ tịch Thường trực Liên đoàn Lao động thành phố Đà Nẵng Lê Văn Đại mong muốn mô hình này sẽ được nhân rộng hơn trong tương lai. (Ảnh: Đỗ Phi)\nBuổi lễ diễn ra dưới sự chủ trì của Phó Chủ tịch Thường trực Liên đoàn Lao động thành phố Đà Nẵng Lê Văn Đại, với sự tham dự của đại diện công đoàn các phường Hòa Cường, Cẩm Lệ, Hòa Xuân, đơn vị tài trợ Công ty TNHH Number One Chu Lai cùng Ban Chấp hành và 50 đoàn viên Nghiệp đoàn lái xe công nghệ Grab. Đây là mô hình thí điểm đầu tiên được triển khai trên địa bàn thành phố nhằm hỗ trợ thiết thực cho lực lượng lái xe công nghệ, shipper, người bán vé số, bán hàng rong và lao động tự do.",
+      "Phát biểu tại lễ khai trương, ông Lê Văn Đại cho biết, mỗi ngày trên các tuyến phố, lực lượng lao động phi chính thức đang lặng lẽ góp phần làm nên nhịp sống đô thị nhưng phải mưu sinh vất vả dưới nắng mưa, thu nhập bấp bênh và thường xuyên thiếu chỗ uống nước, ngả lưng buổi trưa hay sạc chiếc điện thoại – vốn là “cần câu cơm” hằng ngày.",
+      "“Không gian nhỏ, nhưng ý nghĩa không nhỏ. Đây là sự sẻ chia nhân văn, đúng chỗ, đúng lúc với nhóm lao động yếu thế; đồng thời là bước đổi mới phương thức hoạt động khi Công đoàn chủ động đến gần người lao động, kể cả những người chưa có quan hệ lao động theo tinh thần Luật Công đoàn năm 2024”, Phó Chủ tịch Thường trực LĐLĐ thành phố nhấn mạnh.",
+      "Về quy mô, Điểm dừng chân được xây dựng trên hiện trạng hành lang và tiểu hoa viên Nhà Văn hóa Lao động mặt đường Lê Sát (phường Hòa Cường), tiếp giáp với vách tường khoảng 54m², theo hình thức nhà lắp ráp bán kiên cố với khung sắt, mái bạt và nền bê tông lát gạch. Để phục vụ công cộng và giúp người lao động dễ dàng tiếp cận bất cứ lúc nào, công trình được thiết kế không gian mở, không bố trí cửa khóa.",
+      "Điểm dừng chân mở cửa hoạt động từ 8h00 đến 17h00 hằng ngày và có thể kéo dài linh hoạt theo nhu cầu thực tế. Tại đây cung cấp hoàn toàn miễn phí các tiện ích thiết yếu gồm 2 máy lọc nước nóng lạnh, nước uống đóng chai do doanh nghiệp tài trợ hỗ trợ, Wifi, 5 ổ cắm sạc điện thoại an toàn và sử dụng chung khu vệ sinh của Nhà Văn hóa. Không gian nghỉ ngơi còn được trang bị 4 ghế xếp phục vụ chợp mắt buổi trưa, 5 bộ bàn ghế gỗ và nhựa, 6 quạt điện, 3 camera an ninh, kệ tài liệu pháp luật lao động, kỹ năng sống cùng hệ thống 3 mã QR giúp người lao động tra cứu thông tin Công đoàn, gửi ý kiến phản ánh trực tiếp và kết nối nguồn lực xã hội hóa.",
+      "Theo lãnh đạo LĐLĐ thành phố Đà Nẵng, mô hình này không chỉ là điểm tựa sinh hoạt mà còn đóng vai trò là “cánh cửa mở” để tổ chức Công đoàn lắng nghe trực tiếp, thu hút lao động phi chính thức gia nhập nghiệp đoàn và lan tỏa trách nhiệm chung tay từ cộng đồng doanh nghiệp. Thời gian tới, đơn vị sẽ theo dõi sát số lượt sử dụng, mức độ phù hợp của các tiện ích cũng như ý kiến phản ánh thực tế của người lao động để đánh giá, hoàn thiện, làm cơ sở nghiên cứu nhân rộng thêm nhiều điểm dừng chân tại các khu vực phù hợp trên địa bàn thành phố."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [],
+    "sources": [
+      {
+        "name": "Tạp chí Hữu cơ Việt Nam",
+        "url": "https://nongnghiephuuco.vn/da-nang-lan-dau-mo-diem-dung-chan-mien-phi-cho-lao-dong-tu-do-19002.html"
+      }
+    ],
+    "originType": "dang-lai",
+    "assignment": "",
+    "submittedBy": "dang-bai",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  {
     "id": "vinh-danh-lao-nong-dung-cam-cuu-nguoi-bat-tinh-truoc-mui-tau-hoa",
     "slug": "bai-vinh-danh-lao-nong-dung-cam-cuu-nguoi-bat-tinh-truoc-mui-tau-hoa",
     "title": "Vinh danh lão nông dũng cảm cứu người bất tỉnh trước mũi tàu hỏa",
@@ -63,7 +101,7 @@ const ARTICLES = [
     "excerpt": "Ngày 3/12, Sở Công Thương TP. Đà Nẵng phát động Mùa khuyến mại cuối năm 2026, đồng thời khai mạc Ngày hội khuyến mại hàng hiệu – Đà Nẵng Holiday Mega Sale 2026. Chuỗi hoạt động kỳ vọng tạo động lực kích cầu tiêu dùng, hỗ trợ doanh nghiệp mở rộng thị trường và tăng cường quảng bá sản phẩm đặc trưng địa phương.",
     "image": "images/da-nang-phat-dong-mua-khuyen-mai-cuoi-nam-giam-gia-den-100.jpg",
     "caption": "Các sản phẩm OCOP, sản phẩm đặc trưng địa phương được giới thiệu đến đại biểu và khách tham quan tại ngày hội.",
-    "featured": true,
+    "featured": false,
     "body": [
       "Mùa khuyến mại cuối năm – Đà Nẵng năm 2026 diễn ra từ ngày 1/12/2026 đến ngày 2/2/2027, hưởng ứng Chương trình khuyến mại tập trung quốc gia lần thứ 2 năm 2026 do Bộ Công Thương phát động.",
       "Chương trình được triển khai trên phạm vi toàn thành phố, vận động các doanh nghiệp, đơn vị sản xuất, phân phối, trung tâm thương mại, siêu thị, chuỗi cửa hàng và chợ đồng loạt tổ chức các hoạt động giảm giá, ưu đãi mua sắm. Theo quy định của chương trình, hạn mức tối đa về giá trị hàng hóa, dịch vụ dùng để khuyến mại có thể lên đến 100%.",
