@@ -56,7 +56,7 @@ const ARTICLES = [
     "excerpt": "Với nền tảng tăng trưởng GRDP ước đạt 11,29% trong năm 2026, Đà Nẵng đặt mục tiêu tăng trưởng từ 11,5-12% trong năm 2027, tập trung khai thác các động lực mới từ khu thương mại tự do, trung tâm tài chính quốc tế, công nghiệp công nghệ cao và hạ tầng chiến lược.",
     "image": "images/da-nang-dat-muc-tieu-tang-truong-grdp-tu-11-5-12-nam-2027.jpg",
     "caption": "Kinh tế thành phố năm 2026 ước tăng trưởng GRDP 11,29%, đứng thứ 8/34 tỉnh, thành phố trên cả nước. (Ảnh: T.T - Q.H)",
-    "featured": true,
+    "featured": false,
     "body": [
       "Tại Kỳ họp thứ 7, HĐND TP Đà Nẵng khóa XI, diễn ra sáng 8/12, Phó Chủ tịch Thường trực UBND thành phố Hồ Kỳ Minh đã trình bày báo cáo tình hình phát triển kinh tế - xã hội năm 2026 và phương hướng, nhiệm vụ năm 2027. Theo đó, thành phố đặt mục tiêu tăng trưởng GRDP năm 2027 từ 11,5-12%, với kịch bản điều hành trọng tâm phấn đấu đạt 11,7%.",
       "Theo báo cáo của UBND thành phố, năm 2026, mặc dù phải triển khai nhiều nhiệm vụ sau sắp xếp đơn vị hành chính và vận hành mô hình chính quyền địa phương hai cấp, kinh tế Đà Nẵng vẫn ghi nhận những kết quả tích cực.",
@@ -88,6 +88,50 @@ const ARTICLES = [
       {
         "name": "Tạp chí Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/da-nang-dat-muc-tieu-tang-truong-grdp-tu-115-12-nam-2027-18999.html"
+      }
+    ],
+    "originType": "dang-lai",
+    "assignment": "",
+    "submittedBy": "dang-bai",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  {
+    "id": "da-nang-trong-gan-1-900-cay-dua-mo-rong-mang-xanh-ven-bien",
+    "slug": "bai-da-nang-trong-gan-1-900-cay-dua-mo-rong-mang-xanh-ven-bien",
+    "title": "Đà Nẵng trồng gần 1.900 cây dừa, mở rộng mảng xanh ven biển",
+    "category": "Nông nghiệp - Môi trường",
+    "topic": "nong-nghiep-moi-truong",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "place": "Đà Nẵng",
+    "date": "2026-12-10",
+    "dateDisplay": "10/12/2026",
+    "excerpt": "Giảm\nSao chép liên kết\nChia sẻ Facebook\nBình luận\nIn bài viết\nĐà Nẵng đã trồng được 1.862 cây dừa dọc các bãi biển du lịch, đạt hơn một nửa kế hoạch vận động. Việc tiếp tục bổ sung cây xanh được kỳ vọng cải thiện cảnh quan, nâng cao chất lượng không gian công cộng và hướng đến phát triển du lịch biển bền vững.",
+    "image": "images/da-nang-trong-gan-1-900-cay-dua-mo-rong-mang-xanh-ven-bien.jpg",
+    "caption": "Các đại biểu tham gia trồng cây dừa, góp phần mở rộng mảng xanh và cải thiện cảnh quan tại các bãi biển du lịch TP Đà Nẵng. (Ảnh: P.A)",
+    "featured": true,
+    "body": [
+      "Chiều 7/12, tại khu vực bãi biển Thanh Khê, TP Đà Nẵng tổ chức tiếp nhận và triển khai trồng 143 cây dừa do Công ty TNHH Nước giải khát Swire Coca-Cola Việt Nam tài trợ. Đây là hoạt động nằm trong chương trình vận động các cơ quan, tổ chức, doanh nghiệp và người dân chung tay phát triển không gian xanh tại các bãi biển du lịch trên địa bàn thành phố.",
+      "Theo Ban Quản lý bán đảo Sơn Trà và các bãi biển du lịch Đà Nẵng, số cây dừa được doanh nghiệp tài trợ sẽ góp phần bổ sung mảng xanh tại khu vực ven biển Nguyễn Tất Thành, từng bước cải thiện cảnh quan, tạo thêm không gian nghỉ ngơi, vui chơi cho người dân và du khách.",
+      "Hoạt động được triển khai theo Kế hoạch số 212/KH-UBND ngày 25/10/2024 của UBND TP Đà Nẵng về vận động các cơ quan, đơn vị, doanh nghiệp và người dân đóng góp cây dừa trồng tại các bãi biển du lịch.",
+      "Tính đến tháng 12/2026, Đà Nẵng đã triển khai trồng được 1.862 cây dừa trên tổng số 3.497 cây dự kiến vận động theo kế hoạch. Chương trình ghi nhận sự đồng hành của 71 cơ quan, tổ chức và doanh nghiệp.",
+      "Trong đó, tuyến biển Hoàng Sa – Võ Nguyên Giáp – Trường Sa đã được trồng 1.269 cây dừa; tuyến biển Nguyễn Tất Thành có 593 cây. Các hàng dừa đang từng bước hình thành không gian xanh dọc những trục ven biển, góp phần tạo diện mạo cảnh quan đồng bộ hơn cho các khu vực du lịch.",
+      "Với kết quả hiện tại, chương trình đã thực hiện hơn 53% mục tiêu đề ra. Số lượng cây còn lại cần vận động, triển khai trồng là 1.635 cây.",
+      "Việc huy động nguồn lực xã hội để phát triển cây xanh ven biển được xem là một trong những giải pháp góp phần nâng cao chất lượng môi trường du lịch. Không chỉ tạo bóng mát, cải thiện cảnh quan, hệ thống cây xanh còn góp phần hình thành không gian công cộng thân thiện, tăng trải nghiệm nghỉ ngơi và thư giãn cho cộng đồng.",
+      "Đà Nẵng có lợi thế về đường bờ biển, cảnh quan tự nhiên và hệ thống bãi tắm du lịch. Tuy nhiên, cùng với tốc độ phát triển đô thị và du lịch, yêu cầu bảo vệ môi trường, duy trì cảnh quan và nâng cao chất lượng không gian ven biển ngày càng được đặt ra.",
+      "Trong bối cảnh đó, chương trình trồng dừa không chỉ hướng đến việc bổ sung cây xanh mà còn khuyến khích sự tham gia của doanh nghiệp và cộng đồng vào các hoạt động bảo vệ môi trường. Đây cũng là cách huy động thêm nguồn lực xã hội, chia sẻ trách nhiệm trong quản lý và phát triển không gian công cộng.",
+      "Theo Ban Quản lý bán đảo Sơn Trà và các bãi biển du lịch Đà Nẵng, thời gian tới, đơn vị sẽ tiếp tục phối hợp với các cơ quan, tổ chức và doanh nghiệp vận động tài trợ, triển khai trồng bổ sung tại những khu vực bãi biển còn lại. Công tác chăm sóc, quản lý cây sau khi trồng cũng được chú trọng nhằm bảo đảm cây sinh trưởng tốt và phát huy hiệu quả lâu dài.",
+      "Việc từng bước hoàn thiện hệ thống cây xanh dọc các tuyến biển được kỳ vọng góp phần nâng cao chất lượng cảnh quan đô thị, tạo môi trường du lịch gần gũi với thiên nhiên, đồng thời tăng sức hấp dẫn của các điểm đến ven biển Đà Nẵng.",
+      "Qua đó, chương trình không chỉ mang ý nghĩa cải thiện diện mạo bãi biển mà còn góp phần cụ thể hóa định hướng phát triển đô thị xanh, gắn tăng trưởng du lịch với trách nhiệm bảo vệ môi trường và phát triển bền vững."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [],
+    "sources": [
+      {
+        "name": "Tạp chí Hữu cơ Việt Nam",
+        "url": "https://nongnghiephuuco.vn/da-nang-trong-gan-1900-cay-dua-mo-rong-mang-xanh-ven-bien-18998.html"
       }
     ],
     "originType": "dang-lai",
