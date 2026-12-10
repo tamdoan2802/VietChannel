@@ -18,7 +18,7 @@ const ARTICLES = [
     "excerpt": "Chiều 8/12, Liên đoàn Lao động (LĐLĐ) thành phố Đà Nẵng đã tổ chức khai trương Điểm dừng chân, nghỉ ngơi miễn phí cho đoàn viên, người lao động phi chính thức tại Nhà Văn hóa Lao động thành phố.",
     "image": "images/da-nang-lan-dau-mo-diem-dung-chan-mien-phi-cho-lao-dong-tu-do.jpg",
     "caption": "Phó Chủ tịch Thường trực Liên đoàn Lao động thành phố Đà Nẵng Lê Văn Đại mong muốn mô hình này sẽ được nhân rộng hơn trong tương lai. (Ảnh: Đỗ Phi)",
-    "featured": true,
+    "featured": false,
     "body": [
       "Chia sẻ Facebook\nBình luận\nIn bài viết\nChiều 8/12, Liên đoàn Lao động (LĐLĐ) thành phố Đà Nẵng đã tổ chức khai trương Điểm dừng chân, nghỉ ngơi miễn phí cho đoàn viên, người lao động phi chính thức tại Nhà Văn hóa Lao động thành phố.\nĐà Nẵng lần đầu mở điểm dừng chân miễn phí cho lao động tự do\nPhó Chủ tịch Thường trực Liên đoàn Lao động thành phố Đà Nẵng Lê Văn Đại mong muốn mô hình này sẽ được nhân rộng hơn trong tương lai. (Ảnh: Đỗ Phi)\nBuổi lễ diễn ra dưới sự chủ trì của Phó Chủ tịch Thường trực Liên đoàn Lao động thành phố Đà Nẵng Lê Văn Đại, với sự tham dự của đại diện công đoàn các phường Hòa Cường, Cẩm Lệ, Hòa Xuân, đơn vị tài trợ Công ty TNHH Number One Chu Lai cùng Ban Chấp hành và 50 đoàn viên Nghiệp đoàn lái xe công nghệ Grab. Đây là mô hình thí điểm đầu tiên được triển khai trên địa bàn thành phố nhằm hỗ trợ thiết thực cho lực lượng lái xe công nghệ, shipper, người bán vé số, bán hàng rong và lao động tự do.",
       "Phát biểu tại lễ khai trương, ông Lê Văn Đại cho biết, mỗi ngày trên các tuyến phố, lực lượng lao động phi chính thức đang lặng lẽ góp phần làm nên nhịp sống đô thị nhưng phải mưu sinh vất vả dưới nắng mưa, thu nhập bấp bênh và thường xuyên thiếu chỗ uống nước, ngả lưng buổi trưa hay sạc chiếc điện thoại – vốn là “cần câu cơm” hằng ngày.",
@@ -34,6 +34,60 @@ const ARTICLES = [
       {
         "name": "Tạp chí Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/da-nang-lan-dau-mo-diem-dung-chan-mien-phi-cho-lao-dong-tu-do-19002.html"
+      }
+    ],
+    "originType": "dang-lai",
+    "assignment": "",
+    "submittedBy": "dang-bai",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  {
+    "id": "da-nang-dat-muc-tieu-tang-truong-grdp-tu-11-5-12-nam-2027",
+    "slug": "bai-da-nang-dat-muc-tieu-tang-truong-grdp-tu-11-5-12-nam-2027",
+    "title": "Đà Nẵng đặt mục tiêu tăng trưởng GRDP từ 11,5-12% năm 2027",
+    "category": "Kinh tế - Xã hội",
+    "topic": "kinh-te-xa-hoi",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "place": "Đà Nẵng",
+    "date": "2026-12-10",
+    "dateDisplay": "10/12/2026",
+    "excerpt": "Với nền tảng tăng trưởng GRDP ước đạt 11,29% trong năm 2026, Đà Nẵng đặt mục tiêu tăng trưởng từ 11,5-12% trong năm 2027, tập trung khai thác các động lực mới từ khu thương mại tự do, trung tâm tài chính quốc tế, công nghiệp công nghệ cao và hạ tầng chiến lược.",
+    "image": "images/da-nang-dat-muc-tieu-tang-truong-grdp-tu-11-5-12-nam-2027.jpg",
+    "caption": "Kinh tế thành phố năm 2026 ước tăng trưởng GRDP 11,29%, đứng thứ 8/34 tỉnh, thành phố trên cả nước. (Ảnh: T.T - Q.H)",
+    "featured": true,
+    "body": [
+      "Tại Kỳ họp thứ 7, HĐND TP Đà Nẵng khóa XI, diễn ra sáng 8/12, Phó Chủ tịch Thường trực UBND thành phố Hồ Kỳ Minh đã trình bày báo cáo tình hình phát triển kinh tế - xã hội năm 2026 và phương hướng, nhiệm vụ năm 2027. Theo đó, thành phố đặt mục tiêu tăng trưởng GRDP năm 2027 từ 11,5-12%, với kịch bản điều hành trọng tâm phấn đấu đạt 11,7%.",
+      "Theo báo cáo của UBND thành phố, năm 2026, mặc dù phải triển khai nhiều nhiệm vụ sau sắp xếp đơn vị hành chính và vận hành mô hình chính quyền địa phương hai cấp, kinh tế Đà Nẵng vẫn ghi nhận những kết quả tích cực.",
+      "Đà Nẵng đặt mục tiêu tăng trưởng GRDP từ 11,5-12% năm 2027\nPhó Chủ tịch Thường trực UBND TP Đà Nẵng Hồ Kỳ Minh trình bày báo cáo tình hình phát triển kinh tế - xã hội tại kỳ họp HĐND thành phố. (Ảnh: T.T - Q.H)\nTốc độ tăng trưởng GRDP cả năm ước đạt 11,29%, vượt kế hoạch đề ra. Đáng chú ý, riêng quý IV/2026, GRDP ước tăng 13,93%, đưa Đà Nẵng vươn lên vị trí thứ hai trong số 34 tỉnh, thành phố. Quy mô nền kinh tế ước đạt khoảng 371.000 tỷ đồng, tăng gần 51.000 tỷ đồng so với năm 2025.",
+      "Trong cơ cấu kinh tế, khu vực dịch vụ tiếp tục giữ vai trò chủ lực khi tăng trưởng 11,86%, đóng góp 6,26 điểm phần trăm vào mức tăng GRDP chung. Du lịch tiếp tục phục hồi mạnh mẽ, với tổng lượt khách do các cơ sở lưu trú phục vụ trong 11 tháng ước đạt 18,34 triệu lượt, tăng 25% so với cùng kỳ.",
+      "Hoạt động thương mại và tiêu dùng cũng duy trì đà tăng trưởng. Tổng mức bán lẻ hàng hóa và doanh thu dịch vụ tiêu dùng đạt khoảng 294.430 tỷ đồng, tăng 27,72%. Trong khi đó, khu vực công nghiệp - xây dựng tăng 12,6%; chỉ số sản xuất công nghiệp 11 tháng tăng 10,28%.",
+      "Hoạt động xuất nhập khẩu tiếp tục mở rộng với tổng kim ngạch ước đạt 9,1 tỷ USD trong 11 tháng, tăng 11%. Thu ngân sách nhà nước trên địa bàn ước đạt 90.994 tỷ đồng, bằng 137,1% dự toán.",
+      "Một điểm sáng khác là khả năng thu hút nguồn lực đầu tư. Tổng vốn đầu tư phát triển toàn xã hội năm 2026 ước đạt 120.589 tỷ đồng, tăng 38,9%. Thành phố thu hút khoảng 1,05 tỷ USD vốn đầu tư trực tiếp nước ngoài (FDI), gấp khoảng 3 lần cùng kỳ; vốn đầu tư trong nước đạt hơn 208.658 tỷ đồng, tăng 61,9%.",
+      "Những kết quả trên tạo nền tảng quan trọng để Đà Nẵng tiếp tục duy trì tốc độ tăng trưởng cao, đồng thời mở rộng dư địa phát triển trong giai đoạn tiếp theo.",
+      "Trên cơ sở kết quả năm 2026, Đà Nẵng xây dựng kịch bản tăng trưởng GRDP năm 2027 từ 11,5-12%, cao hơn mức 11% Trung ương giao. Trong đó, phương án điều hành trọng tâm đặt mục tiêu tăng trưởng 11,7%.",
+      "Quy mô GRDP theo giá hiện hành dự kiến đạt khoảng 423.558 tỷ đồng; GRDP bình quân đầu người phấn đấu đạt 5.000-5.100 USD. Tổng vốn đầu tư phát triển toàn xã hội dự kiến tương đương 27-28% GRDP.",
+      "Để hiện thực hóa mục tiêu này, thành phố xác định cần chuyển mạnh từ việc duy trì các động lực tăng trưởng truyền thống sang khai thác hiệu quả những không gian và nguồn lực phát triển mới.",
+      "Trong đó, Khu thương mại tự do Đà Nẵng được kỳ vọng trở thành động lực quan trọng trong thu hút đầu tư, thúc đẩy thương mại, logistics và hoạt động sản xuất hướng đến xuất khẩu. Đến cuối năm 2026, thành phố đã hoàn thành thủ tục chấp thuận chủ trương đầu tư và nhà đầu tư tại 6/7 vị trí của khu thương mại tự do.",
+      "Cùng với đó, Trung tâm tài chính quốc tế Việt Nam tại Đà Nẵng sẽ được tập trung vận hành hiệu quả, từng bước hình thành hệ sinh thái dịch vụ tài chính, thu hút các định chế và nguồn vốn đầu tư trong nước, quốc tế.",
+      "Ở lĩnh vực công nghiệp, thành phố ưu tiên phát triển công nghiệp công nghệ cao, vi mạch bán dẫn, trí tuệ nhân tạo (AI), công nghệ số và các ngành có giá trị gia tăng lớn. Các khu công nghiệp mới như Hòa Ninh, VSIP và WHA được kỳ vọng góp phần mở rộng năng lực sản xuất, tạo thêm dư địa thu hút doanh nghiệp và nguồn vốn đầu tư.",
+      "Hệ thống hạ tầng chiến lược cũng là một trong những yếu tố quyết định khả năng tăng trưởng trong thời gian tới. Các dự án như Bến cảng Liên Chiểu, đường sắt đô thị, các tuyến giao thông kết nối và hạ tầng khu công nghiệp sẽ được tập trung thúc đẩy nhằm tăng cường năng lực liên kết vùng, phát triển logistics và nâng cao sức cạnh tranh của nền kinh tế.",
+      "Bên cạnh đó, thành phố tiếp tục khai thác tiềm năng du lịch, thương mại, dịch vụ chất lượng cao, gắn với cơ hội quảng bá và thu hút đầu tư từ sự kiện Năm APEC 2027.",
+      "Bên cạnh những kết quả tích cực, kinh tế Đà Nẵng vẫn còn một số khó khăn cần giải quyết. Tăng trưởng giữa các lĩnh vực chưa đồng đều; hoạt động sản xuất, kinh doanh của một bộ phận doanh nghiệp còn gặp trở ngại. Việc khai thác nguồn lực đất đai, tài sản công, giải phóng mặt bằng và triển khai một số dự án đầu tư công vẫn còn những điểm nghẽn.",
+      "Do đó, thành phố xác định cải thiện môi trường đầu tư, kinh doanh và tháo gỡ khó khăn cho doanh nghiệp là nhiệm vụ xuyên suốt. Đồng thời, tiếp tục xử lý các dự án tồn đọng, kéo dài, đưa nguồn lực đất đai và tài sản đang bị đình trệ trở lại phục vụ phát triển kinh tế.",
+      "Tính đến cuối tháng 11/2026, Đà Nẵng đã hoàn thành xử lý 251/360 dự án tồn đọng, kéo dài. Kết quả tháo gỡ các dự án thuộc phạm vi Kết luận số 77-KL/TW và Nghị quyết số 170/2024/QH15 đạt 97,8%.",
+      "Đối với đầu tư công, thành phố đặt yêu cầu đẩy nhanh tiến độ chuẩn bị dự án, giải phóng mặt bằng và tổ chức thi công ngay từ đầu năm 2027. Trách nhiệm của từng sở, ngành, địa phương và người đứng đầu cần được xác định cụ thể, hạn chế tình trạng chậm trễ, né tránh hoặc đùn đẩy trách nhiệm.",
+      "Cùng với nhiệm vụ phát triển kinh tế, Đà Nẵng tiếp tục chú trọng bảo đảm an sinh xã hội, nâng cao chất lượng đời sống người dân, thu hẹp khoảng cách phát triển giữa khu vực đô thị và miền núi; gắn tăng trưởng kinh tế với bảo vệ môi trường, chủ động ứng phó thiên tai và giữ vững quốc phòng, an ninh.",
+      "Mục tiêu tăng trưởng GRDP 11,5-12% trong năm 2027 đặt ra yêu cầu cao đối với năng lực điều hành và khả năng huy động nguồn lực của thành phố. Việc đưa các dự án chiến lược vào triển khai thực chất, khơi thông nguồn lực đầu tư và phát huy hiệu quả những động lực tăng trưởng mới sẽ là những yếu tố quan trọng để Đà Nẵng tạo bước chuyển mạnh mẽ trong năm tới."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [],
+    "sources": [
+      {
+        "name": "Tạp chí Hữu cơ Việt Nam",
+        "url": "https://nongnghiephuuco.vn/da-nang-dat-muc-tieu-tang-truong-grdp-tu-115-12-nam-2027-18999.html"
       }
     ],
     "originType": "dang-lai",
