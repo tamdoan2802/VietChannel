@@ -110,7 +110,7 @@ const ARTICLES = [
     "excerpt": "Giảm\nSao chép liên kết\nChia sẻ Facebook\nBình luận\nIn bài viết\nĐà Nẵng đã trồng được 1.862 cây dừa dọc các bãi biển du lịch, đạt hơn một nửa kế hoạch vận động. Việc tiếp tục bổ sung cây xanh được kỳ vọng cải thiện cảnh quan, nâng cao chất lượng không gian công cộng và hướng đến phát triển du lịch biển bền vững.",
     "image": "images/da-nang-trong-gan-1-900-cay-dua-mo-rong-mang-xanh-ven-bien.jpg",
     "caption": "Các đại biểu tham gia trồng cây dừa, góp phần mở rộng mảng xanh và cải thiện cảnh quan tại các bãi biển du lịch TP Đà Nẵng. (Ảnh: P.A)",
-    "featured": true,
+    "featured": false,
     "body": [
       "Chiều 7/12, tại khu vực bãi biển Thanh Khê, TP Đà Nẵng tổ chức tiếp nhận và triển khai trồng 143 cây dừa do Công ty TNHH Nước giải khát Swire Coca-Cola Việt Nam tài trợ. Đây là hoạt động nằm trong chương trình vận động các cơ quan, tổ chức, doanh nghiệp và người dân chung tay phát triển không gian xanh tại các bãi biển du lịch trên địa bàn thành phố.",
       "Theo Ban Quản lý bán đảo Sơn Trà và các bãi biển du lịch Đà Nẵng, số cây dừa được doanh nghiệp tài trợ sẽ góp phần bổ sung mảng xanh tại khu vực ven biển Nguyễn Tất Thành, từng bước cải thiện cảnh quan, tạo thêm không gian nghỉ ngơi, vui chơi cho người dân và du khách.",
@@ -132,6 +132,48 @@ const ARTICLES = [
       {
         "name": "Tạp chí Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/da-nang-trong-gan-1900-cay-dua-mo-rong-mang-xanh-ven-bien-18998.html"
+      }
+    ],
+    "originType": "dang-lai",
+    "assignment": "",
+    "submittedBy": "dang-bai",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  {
+    "id": "da-nang-day-nhanh-khac-phuc-sat-lo-bao-dam-giao-thong-sau-mua-lu",
+    "slug": "bai-da-nang-day-nhanh-khac-phuc-sat-lo-bao-dam-giao-thong-sau-mua-lu",
+    "title": "Đà Nẵng đẩy nhanh khắc phục sạt lở, bảo đảm giao thông sau mưa lũ",
+    "category": "Giao thông - Hạ tầng",
+    "topic": "giao-thong-ha-tang",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "place": "Đà Nẵng",
+    "date": "2026-12-10",
+    "dateDisplay": "10/12/2026",
+    "excerpt": "Trước tình trạng nhiều tuyến đường bị sạt lở, đất đá bồi lấp do mưa lũ, Đà Nẵng yêu cầu các sở, ngành và địa phương tập trung nhân lực, phương tiện khắc phục, sớm khôi phục giao thông và ổn định đời sống người dân.",
+    "image": "images/da-nang-day-nhanh-khac-phuc-sat-lo-bao-dam-giao-thong-sau-mua-lu.jpg",
+    "caption": "Các lực lượng chức năng khẩn trương huy động phương tiện, nhân lực khắc phục điểm sạt lở, từng bước khôi phục giao thông trên các tuyến đường bị ảnh hưởng bởi mưa lũ. (Ảnh: T.P)",
+    "featured": true,
+    "body": [
+      "Ngày 7/12, Chủ tịch UBND TP. Đà Nẵng ký ban hành Công văn số 13191/UBND-KT về việc chủ động ứng phó, khắc phục hậu quả mưa lũ, trong đó nhấn mạnh yêu cầu xử lý các tuyến giao thông bị hư hỏng, sạt lở và bồi lấp trên địa bàn.",
+      "Theo chỉ đạo của UBND thành phố, các lực lượng vũ trang, sở, ban, ngành, chính quyền địa phương và đơn vị liên quan cần khẩn trương triển khai các giải pháp khắc phục hậu quả thiên tai. Cùng với việc sửa chữa hạ tầng, các đơn vị phải rà soát, thống kê, đánh giá thiệt hại, tổng hợp báo cáo theo quy định, góp phần sớm đưa các hoạt động dân sinh và sản xuất trở lại bình thường.",
+      "Các lực lượng chức năng khẩn trương huy động phương tiện, nhân lực khắc phục điểm sạt lở, từng bước khôi phục giao thông trên các tuyến đường bị ảnh hưởng bởi mưa lũ. (Ảnh: T.P)",
+      "Trong đó, Sở Xây dựng được giao tập trung xử lý những tuyến đường bị sạt lở, đất đá vùi lấp thuộc phạm vi quản lý. Công tác khắc phục phải gắn với yêu cầu bảo đảm an toàn giao thông, hạn chế tình trạng chia cắt và gián đoạn việc đi lại của người dân.",
+      "Đối với những khu vực chưa bảo đảm điều kiện lưu thông, ngành chức năng cần chủ động bố trí lực lượng ứng trực, phương tiện, vật tư dự phòng; tăng cường hệ thống cảnh báo và tổ chức phân luồng phù hợp. Việc kiểm soát các điểm có nguy cơ tiếp tục sạt trượt cũng được đặt ra nhằm hạn chế những sự cố phát sinh trong quá trình khắc phục.",
+      "Song song với nhiệm vụ giao thông, Sở Nông nghiệp và Môi trường cùng Sở Công Thương có trách nhiệm tăng cường kiểm tra an toàn hồ đập, công trình thủy lợi và giám sát việc vận hành, điều tiết hồ chứa theo đúng quy định. Qua đó, chủ động phòng ngừa nguy cơ mất an toàn công trình, bảo vệ khu vực hạ du.",
+      "Các đơn vị chức năng triển khai máy móc, khẩn trương xử lý điểm sạt lở tại Km68+400, đoạn qua xã Trà Tân. (Ảnh: Sở Xây dựng)",
+      "Ở cấp cơ sở, UBND các xã, phường và đặc khu được yêu cầu huy động tối đa nguồn lực để sửa chữa các công trình, tuyến đường hư hỏng thuộc địa bàn quản lý. Các địa phương đồng thời triển khai vệ sinh môi trường, phòng chống dịch bệnh sau mưa lũ; hỗ trợ người dân sửa chữa nhà cửa, khôi phục sản xuất, kinh doanh và kịp thời trợ giúp những hộ chịu thiệt hại.",
+      "Việc triển khai đồng bộ các nhiệm vụ khắc phục không chỉ nhằm sớm khôi phục hạ tầng giao thông mà còn góp phần giảm thiểu những tác động kéo dài của thiên tai đối với đời sống, sinh kế của người dân.",
+      "Trong bối cảnh mưa lũ có thể tiếp tục gây áp lực lên hệ thống giao thông, công trình hạ tầng tại các khu vực miền núi và vùng có địa hình phức tạp, công tác kiểm tra, cảnh báo và xử lý các điểm mất an toàn cần được duy trì thường xuyên, bảo đảm an toàn cho người và phương tiện."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [],
+    "sources": [
+      {
+        "name": "Tạp chí Bạn đường",
+        "url": "https://banduong.vn/Da-Nang-day-nhanh-khac-phuc-sat-lo-bao-dam-giao-thong-sau-mua-lu-d30016.html"
       }
     ],
     "originType": "dang-lai",
