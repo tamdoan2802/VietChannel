@@ -176,7 +176,7 @@ const ARTICLES = [
     "excerpt": "Giảm\nSao chép liên kết\nChia sẻ Facebook\nBình luận\nIn bài viết\nSáng 16/12, xã Tu Mơ Rông (tỉnh Quảng Ngãi) tổ chức ra quân “Hành trình thực hiện ước mơ xanh”, huy động khoảng 200 cán bộ, chiến sĩ và các lực lượng địa phương tham gia hỗ trợ người dân phát triển sản xuất, chăm lo gia đình chính sách và xây dựng môi trường xanh, sạch, đẹp.",
     "image": "images/quang-ngai-tu-mo-rong-trien-khai-hanh-trinh-thuc-hien-uoc-mo-xanh.jpg",
     "caption": "Lễ ra quân “Hành trình thực hiện ước mơ xanh” huy động cán bộ, chiến sĩ và các lực lượng địa phương chung tay hỗ trợ người dân phát triển sản xuất, xây dựng quê hương.",
-    "featured": true,
+    "featured": false,
     "body": [
       "Tại Quảng trường Trung tâm xã Tu Mơ Rông, Đảng ủy, HĐND, UBND, Ủy ban MTTQ Việt Nam xã Tu Mơ Rông phối hợp với Trung đoàn 990 tổ chức lễ ra quân chương trình “Hành trình thực hiện ước mơ xanh”.",
       "Chương trình thu hút khoảng 200 người tham gia, gồm cán bộ, chiến sĩ Trung đoàn 990, đoàn viên, thanh niên, hội viên phụ nữ, nông dân và các lực lượng địa phương. Theo kế hoạch, từ ngày 15 đến 28/12, các lực lượng sẽ phối hợp triển khai nhiều hoạt động thiết thực, hướng về cơ sở, góp phần cải thiện đời sống người dân.",
@@ -196,6 +196,56 @@ const ARTICLES = [
       {
         "name": "Tạp chí Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/quang-ngai-tu-mo-rong-trien-khai-hanh-trinh-thuc-hien-uoc-mo-xanh-19137.html"
+      }
+    ],
+    "originType": "dang-lai",
+    "assignment": "",
+    "submittedBy": "dang-bai",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  {
+    "id": "bai-toan-tang-truong-xanh-cua-da-nang-tu-khong-gian-quy-hoach-moi",
+    "slug": "bai-bai-toan-tang-truong-xanh-cua-da-nang-tu-khong-gian-quy-hoach-moi",
+    "title": "Bài toán tăng trưởng xanh của Đà Nẵng từ không gian quy hoạch mới",
+    "category": "Văn hóa - Đời sống",
+    "topic": "van-hoa-doi-song",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "place": "Đà Nẵng",
+    "date": "2026-12-28",
+    "dateDisplay": "28/12/2026",
+    "excerpt": "Ngày 15/12, Đà Nẵng công bố Quy hoạch chung thành phố đến năm 2050, tầm nhìn đến năm 2075 gắn với xúc tiến đầu tư năm 2026, mở ra một không gian phát triển rộng lớn sau hợp nhất. Thế nhưng, đằng sau những con số tăng trưởng đầy kỳ vọng là trăn trở làm sao để thành phố bứt phá bằng công nghệ cao mà không đánh đổi môi trường sống xanh. Lời giải cho bài toán ấy nằm ở sự gặp gỡ giữa những quyết sách vĩ mô, sức sống của doanh nghiệp bản địa và khát vọng lập nghiệp của thế hệ trẻ hôm nay.",
+    "image": "images/bai-toan-tang-truong-xanh-cua-da-nang-tu-khong-gian-quy-hoach-moi.jpg",
+    "caption": "Đà Nẵng quyết tâm nói đi đôi với làm, làm là làm đến cùng.",
+    "featured": true,
+    "body": [
+      "Ngày 15/12, Đà Nẵng công bố Quy hoạch chung thành phố đến năm 2050, tầm nhìn đến năm 2075 gắn với xúc tiến đầu tư năm 2026, mở ra một không gian phát triển rộng lớn sau hợp nhất. Thế nhưng, đằng sau những con số tăng trưởng đầy kỳ vọng là trăn trở làm sao để thành phố bứt phá bằng công nghệ cao mà không đánh đổi môi trường sống xanh. Lời giải cho bài toán ấy nằm ở sự gặp gỡ giữa những quyết sách vĩ mô, sức sống của doanh nghiệp bản địa và khát vọng lập nghiệp của thế hệ trẻ hôm nay.\nBài toán tăng trưởng xanh của Đà Nẵng từ không gian quy hoạch mới\nThủ tướng Chính phủ trao Quyết định phê duyệt Quy hoạch chung Đà Nẵng đến năm 2050, tầm nhìn đến năm 2075 cho lãnh đạo thành phố.\nPhá thế phân tán, giữ “lằn ranh” xanh",
+      "Sau hợp nhất, không gian phát triển của Đà Nẵng được mở rộng lên hơn 11.800 km², trải dài từ biên giới phía tây ra tận đặc khu Hoàng Sa. Cộng thêm mức tăng trưởng GRDP năm 2026 ước đạt 11,29% và vốn FDI đăng ký trong 11 tháng tăng gấp hơn 3,1 lần cùng kỳ, thành phố đang nắm giữ những lợi thế không nhỏ. Tuy nhiên, tại hội nghị sáng 15/12, Thủ tướng Chính phủ Lê Minh Hưng đã thẳng thắn chỉ ra rằng vị trí địa lý, tài nguyên hay quỹ đất chỉ tạo nên dư địa ban đầu. Nút thắt lớn nhất mà thành phố phải giải quyết được người đứng đầu Chính phủ gói gọn trong một yêu cầu: “Quy hoạch phải đi trước một bước, dẫn dắt phát triển, không để tình trạng sáp nhập địa giới nhưng tổ chức không gian vẫn phân tán”.",
+      "Chỉ đạo ấy đồng nghĩa Đà Nẵng không thể đi tiếp bằng cách khai thác những lợi thế sẵn có. Muốn duy trì mục tiêu tăng trưởng hai con số bền vững, thành phố phải chuyển hẳn sang mô hình dựa trên năng suất, công nghệ, đổi mới sáng tạo và chất lượng nguồn nhân lực. Thay vì đầu tư dàn trải hay điều chỉnh quy hoạch cục bộ theo từng dự án, Đà Nẵng tập trung vận dụng tối đa các cơ chế, chính sách đặc thù được Quốc hội trao quyền. Đây là đòn bẩy thể chế để thành phố hiện thực hóa Khu thương mại tự do, Trung tâm tài chính quốc tế, đồng thời thu hút dòng vốn vào công nghệ bán dẫn và trí tuệ nhân tạo.",
+      "Đi cùng với thể chế, cảng Liên Chiểu, hai sân bay Đà Nẵng và Chu Lai cũng được kết nối thành một mạng lưới liên thông. Hàng hóa, vốn và công nghệ nhờ vậy có thể lưu chuyển thông suốt, khắc phục lối phát triển bó hẹp theo địa giới hành chính cũ.",
+      "Điều đáng nói là khát vọng tăng tốc ấy không tách rời nguyên tắc phát triển bền vững. Thành phố chọn hướng đi xanh, gắn việc mở rộng không gian đô thị với phòng chống ngập lụt, sạt lở. Tại hội nghị, Bí thư Thành ủy Đà Nẵng Lê Ngọc Quang cũng nêu rõ quan điểm: “Kiên định mục tiêu phát triển hài hòa, bền vững, lấy người dân làm trung tâm; phát triển kinh tế, đô thị phải gắn với bảo vệ môi trường”.",
+      "Bài toán tăng trưởng xanh của Đà Nẵng từ không gian quy hoạch mới\nĐà Nẵng quyết tâm nói đi đôi với làm, làm là làm đến cùng.\nSự tỉnh táo này càng thể hiện rõ qua chỉ đạo của Thủ tướng đối với các ý tưởng đô thị lấn biển đang nghiên cứu. Theo đó, mọi đề xuất đều phải được đánh giá toàn diện về pháp lý, hiệu quả kinh tế – xã hội, tác động môi trường lẫn quốc phòng, an ninh. Người đứng đầu Chính phủ cũng nêu rõ nguyên tắc không coi các đề xuất nghiên cứu là dự án đã được chấp thuận.",
+      "Phép thử kinh tế tuần hoàn từ doanh nghiệp bản địa",
+      "Định hướng tăng trưởng xanh của thành phố sẽ chỉ thực sự có sức sống khi đi vào thực chất hoạt động sản xuất, kinh doanh của từng doanh nghiệp cơ sở. Nhìn từ thực tiễn vận hành Leaf Village & Farm – Làng Lá, một mô hình du lịch gắn với sinh thái và nông nghiệp bản địa, Giám đốc điều hành Bùi Văn Xuân thẳng thắn chia sẻ: “Tăng trưởng kinh tế và bảo vệ môi trường không nên được xem là hai mục tiêu đối lập, mà phải là hai điều kiện song hành để doanh nghiệp phát triển bền vững”.",
+      "Nhận định ấy chạm đúng vào bài toán cốt lõi của ngành dịch vụ, du lịch Đà Nẵng trong không gian mới. Khi thành phố sở hữu chuỗi di sản và hệ sinh thái trải dài từ biển lên rừng, cách làm ăn chạy theo số lượng khách hay doanh thu thuần túy bằng mọi giá sẽ tự bào mòn lợi thế cạnh tranh.",
+      "Bài toán tăng trưởng xanh của Đà Nẵng từ không gian quy hoạch mới\nCác đại biểu tham quan khu vực trưng bày sa bàn quy hoạch Đà Nẵng đến 2050, tầm nhìn đến năm 2075.\nThực tế tại Làng Lá cho thấy một lối đi khác. Thay vì coi bảo vệ môi trường là khoản chi phí phát sinh, doanh nghiệp đưa việc tiết kiệm điện, nước, giảm nhựa dùng một lần và tái chế chất thải vào thẳng quy trình quản trị. Quan trọng hơn, việc ưu tiên sử dụng nông sản, sản phẩm OCOP tại chỗ và đồng hành cùng nông dân, nghệ nhân bản địa đã tạo nên một vòng tuần hoàn giá trị. Như một chủ doanh nghiệp trên địa bàn đúc kết: “Khi doanh nghiệp phát triển, người dân có sinh kế và môi trường được bảo vệ thì đó mới là tăng trưởng có ý nghĩa”.",
+      "Dẫu vậy, không thể trông chờ kinh tế xanh lan tỏa chỉ bằng sự tự giác của một vài mô hình tiên phong. Thực tế cho thấy khối doanh nghiệp vừa và nhỏ chiếm số đông trong nền kinh tế địa phương, nhưng lại hạn chế nhất về nguồn lực khi chuyển đổi xanh. Nếu thiếu cơ chế hỗ trợ cụ thể về vốn, thuế, đào tạo, chuyển giao công nghệ hay một bộ tiêu chí đánh giá doanh nghiệp xanh rõ ràng, nhiều đơn vị rất dễ hụt hơi ngay trên sân nhà. Do đó, việc tiếp sức cho khu vực doanh nghiệp này chính là phép thử thiết thực nhất cho cam kết chuyển từ tư duy quản lý sang phục vụ, đồng hành và tháo gỡ vướng mắc đến cùng như lãnh đạo thành phố đã đưa ra.",
+      "Giữ chân người trẻ trong không gian phát triển mới",
+      "Một nền kinh tế hiện đại với Trung tâm tài chính quốc tế, Khu thương mại tự do hay dịch vụ chất lượng cao sẽ khó vận hành trơn tru nếu thiếu đi lớp nhân lực bản địa đủ sức hội nhập. Quy hoạch tầm nhìn đến năm 2050 thực chất là câu chuyện của thế hệ trẻ hôm nay, những người sẽ trực tiếp kiến tạo và thụ hưởng diện mạo mới của thành phố.",
+      "Nguyễn Doãn Minh Tâm, quê ở phường Hội An, vừa tốt nghiệp ngành Ngôn ngữ Anh, Trường Đại học Ngoại ngữ - Đại học Đà Nẵng, tin rằng quê hương mình hoàn toàn có thể hình thành một môi trường chuẩn quốc tế – nơi văn hóa truyền thống lâu đời gặp gỡ những làn gió mới từ bên ngoài. Để hiện thực hóa điều đó, theo Tâm, cả chính quyền lẫn người dân đều cần sự chuẩn bị bài bản về cơ sở vật chất cùng một thái độ cởi mở để đón nhận cái mới. Tâm chia sẻ: “Điều quan trọng là cách tiếp cận và tổ chức hoạt động sao cho hòa hợp được cả hai yếu tố, vừa tôn vinh bản sắc quê hương, vừa tôn trọng văn hóa nước bạn mà không làm mất đi cái chất vốn có”.",
+      "Góc nhìn ấy chạm đúng điểm giao thoa của cấu trúc không gian mới, khi trung tâm Đà Nẵng, Điện Bàn và Hội An cùng hợp thành cực tăng trưởng phía bắc. Ở đó, nhịp sống tài chính, công nghệ năng động bổ trợ cho chiều sâu di sản văn hóa, tạo môi trường thuận lợi để người trẻ phát huy lợi thế ngoại ngữ và tư duy hội nhập. Xa hơn, giữ chân được lớp nhân lực trẻ ở lại lập nghiệp cũng chính là lời giải thiết thực cho yêu cầu nâng cao chất lượng nguồn nhân lực mà Thủ tướng đặt ra.",
+      "Bài toán tăng trưởng xanh của Đà Nẵng từ không gian quy hoạch mới\nĐại biểu chứng kiến lễ trao biên bản ghi nhớ hợp tác cho 7 dự án với tổng vốn đầu tư dự kiến hơn 264.800 tỷ đồng.\nMột đô thị hiện đại và đáng sống không chỉ được dựng nên từ những cảng biển lớn hay trung tâm tài chính. Đà Nẵng còn cần những doanh nghiệp làm kinh tế xanh tử tế với môi trường và một thế hệ trẻ tìm thấy cơ hội vươn tầm toàn cầu ngay trên quê hương.",
+      "Để những kỳ vọng ấy đi vào cuộc sống, bài toán cốt lõi lúc này là hiệu quả tổ chức thực hiện. Như Bí thư Thành ủy Lê Ngọc Quang đã nhấn mạnh, thành phố cần “biến tầm nhìn quy hoạch thành hành động cụ thể, biến tiềm năng thành nguồn lực, biến cam kết thành kết quả”, lấy người dân làm trung tâm thụ hưởng. Khi chính quyền giữ vững kỷ luật “nói đi đôi với làm, làm đến cùng” như cam kết của Chủ tịch UBND thành phố Nguyễn Mạnh Hùng, Đà Nẵng sẽ có đủ nền tảng để tăng tốc bằng tri thức và công nghệ mà vẫn giữ trọn bản sắc xanh của mình./.",
+      "Quy hoạch chung đặt mục tiêu đến năm 2050 thành phố Đà Nẵng trở thành thành phố biển sinh thái, hiện đại, thông minh, giàu bản sắc, an toàn, đáng sống, có sức hấp dẫn và vị thế quốc tế, là một cực tăng trưởng quan trọng của quốc gia. Tầm nhìn đến năm 2075, Đà Nẵng kết nối toàn cầu, thuộc nhóm đô thị giàu bản sắc hàng đầu châu Á và từng bước đáp ứng tiêu chí của một đô thị đặc biệt."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [],
+    "sources": [
+      {
+        "name": "Tạp chí Hữu cơ Việt Nam",
+        "url": "https://nongnghiephuuco.vn/bai-toan-tang-truong-xanh-cua-da-nang-tu-khong-gian-quy-hoach-moi-19138.html"
       }
     ],
     "originType": "dang-lai",
