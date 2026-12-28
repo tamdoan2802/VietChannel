@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://vietchannel.vn/chuyen-muc/kinh-te-xa-hoi/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -158,6 +158,12 @@
   </url>
   <url>
     <loc>https://vietchannel.vn/bai/da-nang-21-san-pham-ocop-duoc-thong-nhat-xep-hang-3-4-sao.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vietchannel.vn/bai/da-nang-cong-bo-bo-chi-so-danh-gia-doanh-nghiep-kinh-doanh-co-trach-nhiem.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
