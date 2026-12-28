@@ -112,7 +112,7 @@ const ARTICLES = [
     "excerpt": "Giảm\nSao chép liên kết\nChia sẻ Facebook\nBình luận\nIn bài viết\nTừ tăng cường kiểm tra, giám sát của chính quyền đến nâng cao trách nhiệm của các cơ sở kinh doanh và thay đổi tập quán canh tác của người dân, xã Ia Krêl (tỉnh Gia Lai) đang từng bước cụ thể hóa các quy định về an toàn thực phẩm bằng những hành động thiết thực, hướng đến bảo vệ sức khỏe cộng đồng và phát triển nông nghiệp bền vững.",
     "image": "images/gia-lai-ia-krel-dua-quy-dinh-an-toan-thuc-pham-vao-thuc-tien-san-xuat.jpg",
     "caption": "Kiểm tra điều kiện vệ sinh, trang thiết bị và quy trình chế biến tại các cơ sở sản xuất, kinh doanh thực phẩm trên địa bàn xã Ia Krêl.",
-    "featured": true,
+    "featured": false,
     "body": [
       "Tăng cường kiểm tra, giám sát từ cơ sở",
       "Ia Krêl là địa phương có đời sống kinh tế gắn bó mật thiết với sản xuất nông nghiệp, chăn nuôi và hoạt động kinh doanh thực phẩm. Cùng với quá trình phát triển sản xuất, vấn đề bảo đảm an toàn thực phẩm ngày càng đặt ra yêu cầu cao hơn, không chỉ ở khâu tiêu thụ mà còn xuyên suốt từ sản xuất, chế biến đến bảo quản.",
@@ -154,6 +154,48 @@ const ARTICLES = [
       {
         "name": "Tạp chí Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/gia-lai-ia-krel-dua-quy-dinh-an-toan-thuc-pham-vao-thuc-tien-san-xuat-19197.html"
+      }
+    ],
+    "originType": "dang-lai",
+    "assignment": "",
+    "submittedBy": "dang-bai",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  {
+    "id": "quang-ngai-tu-mo-rong-trien-khai-hanh-trinh-thuc-hien-uoc-mo-xanh",
+    "slug": "bai-quang-ngai-tu-mo-rong-trien-khai-hanh-trinh-thuc-hien-uoc-mo-xanh",
+    "title": "Quảng Ngãi: Tu Mơ Rông triển khai “Hành trình thực hiện ước mơ xanh”",
+    "category": "Văn hóa - Đời sống",
+    "topic": "van-hoa-doi-song",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "place": "Quảng Ngãi",
+    "date": "2026-12-28",
+    "dateDisplay": "28/12/2026",
+    "excerpt": "Giảm\nSao chép liên kết\nChia sẻ Facebook\nBình luận\nIn bài viết\nSáng 16/12, xã Tu Mơ Rông (tỉnh Quảng Ngãi) tổ chức ra quân “Hành trình thực hiện ước mơ xanh”, huy động khoảng 200 cán bộ, chiến sĩ và các lực lượng địa phương tham gia hỗ trợ người dân phát triển sản xuất, chăm lo gia đình chính sách và xây dựng môi trường xanh, sạch, đẹp.",
+    "image": "images/quang-ngai-tu-mo-rong-trien-khai-hanh-trinh-thuc-hien-uoc-mo-xanh.jpg",
+    "caption": "Lễ ra quân “Hành trình thực hiện ước mơ xanh” huy động cán bộ, chiến sĩ và các lực lượng địa phương chung tay hỗ trợ người dân phát triển sản xuất, xây dựng quê hương.",
+    "featured": true,
+    "body": [
+      "Tại Quảng trường Trung tâm xã Tu Mơ Rông, Đảng ủy, HĐND, UBND, Ủy ban MTTQ Việt Nam xã Tu Mơ Rông phối hợp với Trung đoàn 990 tổ chức lễ ra quân chương trình “Hành trình thực hiện ước mơ xanh”.",
+      "Chương trình thu hút khoảng 200 người tham gia, gồm cán bộ, chiến sĩ Trung đoàn 990, đoàn viên, thanh niên, hội viên phụ nữ, nông dân và các lực lượng địa phương. Theo kế hoạch, từ ngày 15 đến 28/12, các lực lượng sẽ phối hợp triển khai nhiều hoạt động thiết thực, hướng về cơ sở, góp phần cải thiện đời sống người dân.",
+      "Một trong những nội dung trọng tâm là hỗ trợ xây dựng 14 vườn ươm tại 9 thôn, phấn đấu gieo ươm khoảng 1,1 triệu cây giống cà phê để cấp miễn phí cho người dân. Hoạt động này nhằm tạo nguồn cây giống phục vụ mục tiêu phát triển 300ha cà phê trên địa bàn vào năm 2027.",
+      "Cán bộ, chiến sĩ cùng đoàn viên, thanh niên và người dân trực tiếp tham gia chuẩn bị đất, đóng bầu, gieo ươm cây giống. Qua đó, không chỉ hỗ trợ người dân có thêm điều kiện phát triển sản xuất mà còn góp phần thúc đẩy chuyển đổi cơ cấu cây trồng, tạo sinh kế và nâng cao thu nhập.",
+      "Quảng Ngãi: Tu Mơ Rông triển khai “Hành trình thực hiện ước mơ xanh”\nCán bộ, chiến sĩ Trung đoàn 990 cùng các lực lượng địa phương chung tay cải tạo đất, phát quang khu vực trồng cây, góp phần triển khai “Hành trình thực hiện ước mơ xanh” tại xã Tu Mơ Rông.\nBên cạnh đó, chương trình bố trí ngày công hỗ trợ 31 hộ gia đình chính sách, thương binh, bệnh binh thông qua các hoạt động làm cỏ, cải tạo vườn và hỗ trợ lao động sản xuất. Đây là hoạt động thiết thực nhằm chia sẻ khó khăn, thể hiện đạo lý uống nước nhớ nguồn và trách nhiệm của các lực lượng đối với những gia đình có công với cách mạng.",
+      "Các hoạt động bảo vệ môi trường, chỉnh trang cảnh quan cũng được triển khai tại khu dân cư và trường học. Các lực lượng tổ chức thu gom rác thải, phát quang bụi rậm, khơi thông cống rãnh, vệ sinh đường làng, ngõ xóm và cải tạo khuôn viên trường học. Đồng thời, tổ chức vệ sinh, chỉnh trang nghĩa trang liệt sĩ, bia tưởng niệm nhằm thể hiện lòng tri ân đối với các thế hệ đi trước.",
+      "Điểm nhấn của chương trình là hoạt động giao lưu “Đêm lửa hồng – Chuyện kể người lính”. Bên ánh lửa, các chiến sĩ trẻ, đoàn viên, thanh niên cùng các cựu chiến binh có dịp gặp gỡ, lắng nghe những câu chuyện về quá trình tham gia cách mạng, chiến đấu và những kỷ niệm trong quân ngũ. Qua đó, góp phần giáo dục truyền thống, bồi đắp niềm tự hào và trách nhiệm của thế hệ trẻ trong sự nghiệp xây dựng, bảo vệ Tổ quốc.",
+      "Ông Võ Trung Mạnh, Bí thư Đảng ủy, Chủ tịch HĐND xã Tu Mơ Rông, cho biết chương trình được tổ chức nhân dịp kỷ niệm 80 năm Ngày Toàn quốc kháng chiến, 82 năm Ngày thành lập Quân đội nhân dân Việt Nam và 37 năm Ngày hội Quốc phòng toàn dân. Đây là dịp để phát huy tinh thần trách nhiệm, sức trẻ và truyền thống cống hiến vì nhân dân của cán bộ, chiến sĩ và các lực lượng địa phương.",
+      "Theo ông Mạnh, “Ước mơ xanh” không chỉ tượng trưng cho màu xanh của tuổi trẻ, nhiệt huyết của những người lính trẻ chung sức xây dựng quê hương mà còn là màu xanh của cây trồng, những vườn ươm và môi trường sống ngày càng xanh, sạch, đẹp. Xa hơn, đó là ước mơ về một tương lai tốt đẹp, nơi người dân có điều kiện phát triển sản xuất, nâng cao thu nhập và ổn định cuộc sống.",
+      "Lãnh đạo xã Tu Mơ Rông kỳ vọng những phần việc từ hành trình sẽ tiếp tục được duy trì và lan tỏa, góp phần thắt chặt tình đoàn kết quân dân, phát huy sức trẻ trong các hoạt động an sinh xã hội, phát triển kinh tế và xây dựng quê hương ngày càng khởi sắc."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [],
+    "sources": [
+      {
+        "name": "Tạp chí Hữu cơ Việt Nam",
+        "url": "https://nongnghiephuuco.vn/quang-ngai-tu-mo-rong-trien-khai-hanh-trinh-thuc-hien-uoc-mo-xanh-19137.html"
       }
     ],
     "originType": "dang-lai",
