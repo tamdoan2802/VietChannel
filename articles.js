@@ -5,6 +5,43 @@
 // dateDisplay, excerpt, image, body. Các trường khác có thể để null / [].
 const ARTICLES = [
   {
+    "id": "da-nang-tong-ket-hanh-trinh-thuc-day-thanh-nien-cong-dong-phat-trien-do-thi-ben",
+    "slug": "bai-da-nang-tong-ket-hanh-trinh-thuc-day-thanh-nien-cong-dong-phat-trien-do-thi-ben",
+    "title": "Đà Nẵng tổng kết hành trình thúc đẩy thanh niên, cộng đồng phát triển đô thị bền vững",
+    "category": "Văn hóa - Đời sống",
+    "topic": "van-hoa-doi-song",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "place": "Đà Nẵng",
+    "date": "2026-12-28",
+    "dateDisplay": "28/12/2026",
+    "excerpt": "Giảm\nSao chép liên kết\nChia sẻ Facebook\nBình luận\nIn bài viết\nCùng nhìn lại hành trình 3 năm thúc đẩy thanh niên, cộng đồng phát triển đô thị bền vững, sáng 26/12, lễ tổng kết dự án và diễn đàn đổi mới sáng tạo đã diễn ra tại Hội An, Đà Nẵng. Sự kiện là dịp các đơn vị, cộng đồng chia sẻ những kết quả nổi bật, sáng kiến thí điểm cùng những bài học kinh nghiệm từ thực tiễn.",
+    "image": "images/da-nang-tong-ket-hanh-trinh-thuc-day-thanh-nien-cong-dong-phat-trien-do-thi-ben.jpg",
+    "caption": "Tổng kết có 31 sáng kiến du lịch cộng đồng ở Quảng Phú và 63 ý tưởng thiết kế không gian sáng tạo tại Hội An. (Ảnh: Minh Tâm)",
+    "featured": true,
+    "body": [
+      "Theo đó, Trung tâm Bảo tồn Di sản Văn hoá Thế giới Hội An, UBND phường Quảng Phú cùng Chương trình Định cư Con người Liên Hợp Quốc (UN-Habitat) phối hợp tổ chức Lễ Tổng kết dự án “Thúc đẩy đổi mới sáng tạo cho thanh niên và cộng đồng vì phát triển đô thị bền vững” và Diễn đàn Đổi mới sáng tạo cho Thanh niên và Cộng đồng. Chương trình do Quỹ Fondation Botnar (Thụy Sĩ) tài trợ, dự kiến chào đón hơn 100 đại biểu đại diện cơ quan quản lý, các tổ chức, thanh niên và cộng đồng địa phương.",
+      "Triển khai từ năm 2024 đến tháng 12/2026 tại phường Quảng Phú (trước đây là Tam Kỳ), các phường Hội An, Hội An Đông, Hội An Tây và xã Tân Hiệp, dự án đã số hoá 675 giải pháp trên bản đồ số “Bản lĩnh Xứ Quảng” và hình thành 2 không gian sáng tạo. Bên cạnh 3 chương trình đào tạo (16 buổi, 140 học viên), 2 cuộc thi năm 2026 nhận về 31 sáng kiến du lịch cộng đồng ở Quảng Phú và 63 ý tưởng thiết kế không gian sáng tạo tại Hội An. Từ đó, hai sáng kiến đạt giải Nhất tại Quảng Phú là Tam Thanh Footprints, Tam Thanh Ayo! cùng dự án Bến Tái sinh được lựa chọn làm thí điểm.",
+      "Ông Kiều Việt Cường, Quyền Trưởng đại diện UN-Habitat tại Việt Nam, ghi nhận sự thay đổi vượt bậc trong tư duy người trẻ, “từ nhận thức rằng quê hương còn nhiều tiềm năng đến chủ động kết nối, cùng nhau hành động”. Ông mong địa phương duy trì Khung giờ Sáng tạo, Tuần lễ Sáng tạo và nhấn mạnh: “Quan trọng hơn, người trẻ cần được lắng nghe, trao cơ hội và tin tưởng để phát huy khả năng đóng góp cho sự phát triển bền vững tại chính quê hương mình”.",
+      "Dự án cũng kết nối thanh niên cùng các bên liên quan đồng sáng tạo 5 khuyến nghị định hướng phát triển thanh niên Đà Nẵng và cử đại diện dự diễn đàn quốc tế tại Ai Cập (2024), Đức (2026). Giai đoạn 2027-2028, bộ khung cuộc thi sáng kiến được hoàn thiện để chuyển giao cho UBND phường Quảng Phú; ở cấp thành phố, mô hình hợp tác “3 Nhà” (Nhà nước, Nhà trường, Nhà doanh nghiệp) được nghiên cứu cụ thể hoá và One-stop Creative/Innovation Hub được đề xuất nghiên cứu.",
+      "Dưới đây là một số hình ảnh của lễ tổng kết dự án:"
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [],
+    "sources": [
+      {
+        "name": "Tạp chí Hữu cơ Việt Nam",
+        "url": "https://nongnghiephuuco.vn/da-nang-tong-ket-hanh-trinh-thuc-day-thanh-nien-cong-dong-phat-trien-do-thi-ben-vung-19347.html"
+      }
+    ],
+    "originType": "dang-lai",
+    "assignment": "",
+    "submittedBy": "dang-bai",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  {
     "id": "da-nang-lan-dau-mo-diem-dung-chan-mien-phi-cho-lao-dong-tu-do",
     "slug": "bai-da-nang-lan-dau-mo-diem-dung-chan-mien-phi-cho-lao-dong-tu-do",
     "title": "Đà Nẵng lần đầu mở điểm dừng chân miễn phí cho lao động tự do",
@@ -154,7 +191,7 @@ const ARTICLES = [
     "excerpt": "Trước tình trạng nhiều tuyến đường bị sạt lở, đất đá bồi lấp do mưa lũ, Đà Nẵng yêu cầu các sở, ngành và địa phương tập trung nhân lực, phương tiện khắc phục, sớm khôi phục giao thông và ổn định đời sống người dân.",
     "image": "images/da-nang-day-nhanh-khac-phuc-sat-lo-bao-dam-giao-thong-sau-mua-lu.jpg",
     "caption": "Các lực lượng chức năng khẩn trương huy động phương tiện, nhân lực khắc phục điểm sạt lở, từng bước khôi phục giao thông trên các tuyến đường bị ảnh hưởng bởi mưa lũ. (Ảnh: T.P)",
-    "featured": true,
+    "featured": false,
     "body": [
       "Ngày 7/12, Chủ tịch UBND TP. Đà Nẵng ký ban hành Công văn số 13191/UBND-KT về việc chủ động ứng phó, khắc phục hậu quả mưa lũ, trong đó nhấn mạnh yêu cầu xử lý các tuyến giao thông bị hư hỏng, sạt lở và bồi lấp trên địa bàn.",
       "Theo chỉ đạo của UBND thành phố, các lực lượng vũ trang, sở, ban, ngành, chính quyền địa phương và đơn vị liên quan cần khẩn trương triển khai các giải pháp khắc phục hậu quả thiên tai. Cùng với việc sửa chữa hạ tầng, các đơn vị phải rà soát, thống kê, đánh giá thiệt hại, tổng hợp báo cáo theo quy định, góp phần sớm đưa các hoạt động dân sinh và sản xuất trở lại bình thường.",
