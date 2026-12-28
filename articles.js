@@ -310,7 +310,7 @@ const ARTICLES = [
     "excerpt": "Trong đợt đánh giá, phân hạng OCOP lần thứ nhất năm 2026, Hội đồng thành phố đã thống nhất kết quả đối với 21/23 sản phẩm được đưa ra xem xét, trong đó có 10 sản phẩm đạt 4 sao và 11 sản phẩm đạt 3 sao.",
     "image": "images/da-nang-21-san-pham-ocop-duoc-thong-nhat-xep-hang-3-4-sao.jpg",
     "caption": "Các thành viên Hội đồng đánh giá, phân hạng sản phẩm OCOP TP Đà Nẵng kiểm tra, xem xét các sản phẩm tham gia dự thi. (Ảnh: M.P)",
-    "featured": true,
+    "featured": false,
     "body": [
       "Trong đợt đánh giá, phân hạng OCOP lần thứ nhất năm 2026, Hội đồng thành phố đã thống nhất kết quả đối với 21/23 sản phẩm được đưa ra xem xét, trong đó có 10 sản phẩm đạt 4 sao và 11 sản phẩm đạt 3 sao.\nĐà Nẵng: 21 sản phẩm OCOP được thống nhất xếp hạng 3-4 sao\nCác thành viên Hội đồng đánh giá, phân hạng sản phẩm OCOP TP Đà Nẵng kiểm tra, xem xét các sản phẩm tham gia dự thi. (Ảnh: M.P)\nChiều 10/12, tại phường Tam Kỳ, Hội đồng đánh giá, phân hạng sản phẩm thuộc Chương trình mỗi xã một sản phẩm (OCOP) TP Đà Nẵng tổ chức hội nghị đánh giá, phân hạng các sản phẩm đăng ký tham gia đợt 1 năm 2026.",
       "Theo thống kê, đợt đánh giá này ghi nhận 225 hồ sơ đăng ký của các chủ thể OCOP. Tuy nhiên, qua quá trình rà soát ban đầu, 121 hồ sơ chưa đáp ứng các điều kiện tối thiểu để tham gia đánh giá, phân hạng từ 3 sao trở lên do chưa có đầy đủ tài liệu chứng minh về sở hữu trí tuệ.",
@@ -330,6 +330,58 @@ const ARTICLES = [
       {
         "name": "Tạp chí Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/da-nang-21-san-pham-ocop-duoc-thong-nhat-xep-hang-3-4-sao-19044.html"
+      }
+    ],
+    "originType": "dang-lai",
+    "assignment": "",
+    "submittedBy": "dang-bai",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  {
+    "id": "da-nang-cong-bo-bo-chi-so-danh-gia-doanh-nghiep-kinh-doanh-co-trach-nhiem",
+    "slug": "bai-da-nang-cong-bo-bo-chi-so-danh-gia-doanh-nghiep-kinh-doanh-co-trach-nhiem",
+    "title": "Đà Nẵng công bố Bộ chỉ số đánh giá doanh nghiệp kinh doanh có trách nhiệm",
+    "category": "Kinh tế - Xã hội",
+    "topic": "kinh-te-xa-hoi",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "place": "Đà Nẵng",
+    "date": "2026-12-28",
+    "dateDisplay": "28/12/2026",
+    "excerpt": "Giảm\nSao chép liên kết\nChia sẻ Facebook\nBình luận\nIn bài viết\nDiễn đàn Kinh doanh có trách nhiệm Đà Nẵng 2026 công bố Bộ chỉ số RBP Index, đồng thời phát động chương trình công nhận doanh nghiệp uy tín nhằm thúc đẩy thực hành ESG và phát triển bền vững.",
+    "image": "images/da-nang-cong-bo-bo-chi-so-danh-gia-doanh-nghiep-kinh-doanh-co-trach-nhiem.jpg",
+    "caption": "Toàn cảnh Diễn đàn Kinh doanh có trách nhiệm thành phố Đà Nẵng 2026 diễn ra sáng 11/12. (Ảnh: Bình Nguyễn)",
+    "featured": true,
+    "body": [
+      "Sáng 11/12, tại khách sạn NALOD (TP. Đà Nẵng), Liên hiệp các tổ chức hữu nghị thành phố, Liên đoàn Thương mại và Công nghiệp Việt Nam – Chi nhánh miền Trung – Tây Nguyên (VCCI) và Tổ chức Catalyste+ (Canada) phối hợp tổ chức Diễn đàn Kinh doanh có trách nhiệm thành phố Đà Nẵng 2026.",
+      "Diễn đàn thu hút gần 200 đại biểu là lãnh đạo các cơ quan Trung ương, thành phố, đại diện cơ quan ngoại giao, tổ chức quốc tế, chuyên gia, nhà nghiên cứu và cộng đồng doanh nghiệp trong và ngoài nước.",
+      "Tham dự sự kiện có ông Đồng Huy Cương, Phó Chủ tịch Liên hiệp các tổ chức hữu nghị Việt Nam; bà Nguyễn Thị Anh Thi, Phó Chủ tịch UBND TP. Đà Nẵng; cùng đại diện các sở, ban, ngành, hiệp hội và doanh nghiệp trên địa bàn.",
+      "Diễn đàn được tổ chức trong khuôn khổ dự án hỗ trợ xây dựng năng lực cho doanh nghiệp, tổ chức và cộng đồng khởi nghiệp giai đoạn 2026-2029, đồng thời là hoạt động thuộc dự án Lãnh đạo Đổi mới vì sự phát triển bao trùm và bền vững (i-LEAD), do Bộ Các vấn đề Toàn cầu Canada tài trợ.",
+      "Tại phiên thảo luận đầu tiên với chủ đề “Chính sách phát triển kinh tế trong kỷ nguyên mới và yêu cầu về thực hành kinh doanh có trách nhiệm”, các đại biểu tập trung phân tích những yêu cầu mới đặt ra đối với doanh nghiệp trong bối cảnh kinh tế toàn cầu chuyển dịch theo hướng xanh hóa, số hóa và phát triển bền vững.",
+      "Đà Nẵng công bố Bộ chỉ số đánh giá doanh nghiệp kinh doanh có trách nhiệm\nÔng Nguyễn Ngọc Bình, Chủ tịch Liên hiệp các tổ chức hữu nghị, phát biểu tại Diễn đàn Kinh doanh có trách nhiệm thành phố Đà Nẵng 2026. (Ảnh: Bình Nguyễn)\nTheo đó, các tiêu chuẩn liên quan đến môi trường, quyền lợi người lao động, quyền con người, quản trị doanh nghiệp, minh bạch thông tin và trách nhiệm trong chuỗi cung ứng ngày càng có vai trò quan trọng. Đây không chỉ là điều kiện để doanh nghiệp tiếp cận thị trường quốc tế mà còn ảnh hưởng trực tiếp đến khả năng tham gia sâu vào chuỗi giá trị toàn cầu.",
+      "Đối với doanh nghiệp Đà Nẵng, thực hành kinh doanh có trách nhiệm được nhìn nhận không đơn thuần là yêu cầu tuân thủ quy định mà còn mở ra cơ hội đổi mới phương thức quản trị, sử dụng hiệu quả nguồn lực, nâng cao uy tín thương hiệu và củng cố niềm tin với đối tác, nhà đầu tư.",
+      "Trong định hướng xây dựng Đà Nẵng trở thành trung tâm kinh tế, thương mại, dịch vụ và đổi mới sáng tạo của khu vực, việc thúc đẩy mô hình kinh doanh gắn với trách nhiệm môi trường và xã hội được xem là một trong những giải pháp góp phần nâng cao chất lượng tăng trưởng.",
+      "Một trong những nội dung trọng tâm của diễn đàn là công bố Bộ chỉ số thực hành kinh doanh có trách nhiệm (RBP Index) thành phố Đà Nẵng và phát động Chương trình công nhận “Doanh nghiệp uy tín kinh doanh có trách nhiệm Đà Nẵng”.",
+      "Bộ chỉ số được xây dựng nhằm hỗ trợ doanh nghiệp tự đánh giá mức độ thực hiện các nguyên tắc kinh doanh có trách nhiệm, đồng thời nhận diện những nội dung cần cải thiện trong hoạt động sản xuất, kinh doanh và quản trị.",
+      "RBP Index được thiết kế để áp dụng cho nhiều ngành nghề, quy mô doanh nghiệp, với cấu trúc gồm 4 phần: thông tin chung của doanh nghiệp; 11 điều kiện sàn về tuân thủ các nghĩa vụ pháp luật cơ bản; 35 chỉ số tính điểm nền tảng trên thang điểm 100 và nhóm chỉ số thực hành nâng cao dành cho các doanh nghiệp có định hướng tiên phong.",
+      "Trong đó, 35 chỉ số tính điểm được phân thành 5 nhóm lĩnh vực gồm: quản trị, tuân thủ và liêm chính; môi trường và khí hậu; người lao động và cộng đồng; sản phẩm và người tiêu dùng; chuỗi cung ứng.",
+      "Các tiêu chí được xây dựng trên định hướng gắn hoạt động kinh doanh có trách nhiệm với ba trụ cột Môi trường – Xã hội – Quản trị (ESG), qua đó giúp doanh nghiệp có cơ sở theo dõi, đánh giá và từng bước hoàn thiện hoạt động theo hướng minh bạch, bền vững.",
+      "Cùng với việc công bố bộ chỉ số, chương trình công nhận “Doanh nghiệp uy tín kinh doanh có trách nhiệm Đà Nẵng” cũng chính thức được phát động. Chương trình hướng đến ghi nhận những doanh nghiệp có cam kết và kết quả thực chất trong thực hành kinh doanh có trách nhiệm, khuyến khích cộng đồng doanh nghiệp nâng cao năng lực quản trị, trách nhiệm xã hội và tính minh bạch.",
+      "Việc đánh giá, xét chọn doanh nghiệp được thực hiện theo quy trình và hệ thống tiêu chí cụ thể, hướng đến bảo đảm tính khách quan, minh bạch, đồng thời tạo động lực để doanh nghiệp chuyển các cam kết phát triển bền vững thành hành động trong thực tiễn.",
+      "Ở phiên thảo luận thứ ba, các chuyên gia, nhà quản lý và đại diện doanh nghiệp tập trung trao đổi về giải pháp triển khai thực hành kinh doanh có trách nhiệm trên ba trụ cột Môi trường – Xã hội – Quản trị.",
+      "Nhiều nội dung được đề cập như kết quả nghiên cứu về thực hành kinh doanh có trách nhiệm tại khu vực châu Á – Thái Bình Dương; lộ trình ứng dụng RBP Index Đà Nẵng để tích hợp ESG vào hoạt động doanh nghiệp; kinh nghiệm triển khai từ thực tiễn sản xuất, kinh doanh.",
+      "Bên cạnh đó, vai trò của tín dụng xanh và tài chính bền vững trong hỗ trợ doanh nghiệp tiếp cận nguồn vốn cũng được đưa ra thảo luận. Đáng chú ý, vấn đề kinh doanh bao trùm, tạo điều kiện để người khuyết tật tham gia và hòa nhập trong môi trường doanh nghiệp được đề cập như một yếu tố quan trọng của phát triển bền vững.",
+      "Trong khuôn khổ diễn đàn, Liên hiệp các tổ chức hữu nghị TP. Đà Nẵng và Tổ chức GRET đã ký kết Bản ghi nhớ hợp tác, hướng đến mở rộng mạng lưới kết nối, huy động nguồn lực và tăng cường hợp tác quốc tế phục vụ các mục tiêu phát triển bền vững của thành phố.",
+      "Đà Nẵng công bố Bộ chỉ số đánh giá doanh nghiệp kinh doanh có trách nhiệm\nCác đại biểu chụp ảnh lưu niệm tại Diễn đàn Kinh doanh có trách nhiệm thành phố Đà Nẵng 2026. (Ảnh: Bình Nguyễn)\nThông qua các nội dung trao đổi và hoạt động hợp tác, diễn đàn góp phần thúc đẩy nhận thức, chia sẻ kinh nghiệm và tạo thêm công cụ hỗ trợ doanh nghiệp Đà Nẵng từng bước chuyển đổi sang mô hình kinh doanh có trách nhiệm, đáp ứng yêu cầu phát triển trong giai đoạn mới."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [],
+    "sources": [
+      {
+        "name": "Tạp chí Hữu cơ Việt Nam",
+        "url": "https://nongnghiephuuco.vn/da-nang-cong-bo-bo-chi-so-danh-gia-doanh-nghiep-kinh-doanh-co-trach-nhiem-19058.html"
       }
     ],
     "originType": "dang-lai",
