@@ -268,7 +268,7 @@ const ARTICLES = [
     "excerpt": "Sau thời gian triển khai với tổng mức đầu tư hơn 1.848 tỷ đồng, dự án cải tạo, nâng cấp Quốc lộ 14E đoạn Km15+270 - Km89+700 tại Đà Nẵng đã cơ bản hoàn thành, góp phần tăng cường kết nối giao thông giữa khu vực đồng bằng và miền núi.",
     "image": "images/da-nang-quoc-lo-14e-dai-hon-71-km-co-ban-hoan-thanh-nang-cap.jpg",
     "caption": "Các đại biểu tham dự Lễ khánh thành cầu vượt đường sắt tại Km15+610 và dự án cải tạo, nâng cấp Quốc lộ 14E đoạn Km15+270 - Km89+700, TP. Đà Nẵng. (Ảnh: Bình Nguyễn)",
-    "featured": true,
+    "featured": false,
     "body": [
       "Quốc lộ 14E là tuyến giao thông ngang quan trọng, kết nối Quốc lộ 1 với đường Hồ Chí Minh, đi qua 7 xã của TP. Đà Nẵng gồm Thăng Bình, Đồng Dương, Việt An, Hiệp Đức, Phước Trà, Phước Hiệp và Khâm Đức. Tuyến đường giữ vai trò vận chuyển hàng hóa, nông sản, lâm sản từ khu vực Tây Nguyên, Nam Lào, Đông Bắc Campuchia và Thái Lan đến các tỉnh duyên hải Nam Trung Bộ.",
       "Trước khi được đầu tư nâng cấp, Quốc lộ 14E có mặt đường rộng khoảng 5,5 - 6m, nhiều đoạn cong cua, dốc lớn. Vào mùa mưa bão, tuyến thường xuyên xảy ra ngập lụt, sạt trượt, gây khó khăn cho việc đi lại và vận chuyển hàng hóa. Đặc biệt, vị trí giao cắt với đường sắt Bắc - Nam tại Km15+610 thường xuyên xảy ra ùn tắc, nhất là trong các dịp lễ, Tết.",
@@ -288,6 +288,48 @@ const ARTICLES = [
       {
         "name": "Tạp chí Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/da-nang-quoc-lo-14e-dai-hon-71-km-co-ban-hoan-thanh-nang-cap-19136.html"
+      }
+    ],
+    "originType": "dang-lai",
+    "assignment": "",
+    "submittedBy": "dang-bai",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  {
+    "id": "da-nang-21-san-pham-ocop-duoc-thong-nhat-xep-hang-3-4-sao",
+    "slug": "bai-da-nang-21-san-pham-ocop-duoc-thong-nhat-xep-hang-3-4-sao",
+    "title": "Đà Nẵng: 21 sản phẩm OCOP được thống nhất xếp hạng 3-4 sao",
+    "category": "Nông nghiệp - Môi trường",
+    "topic": "nong-nghiep-moi-truong",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "place": "Đà Nẵng",
+    "date": "2026-12-28",
+    "dateDisplay": "28/12/2026",
+    "excerpt": "Trong đợt đánh giá, phân hạng OCOP lần thứ nhất năm 2026, Hội đồng thành phố đã thống nhất kết quả đối với 21/23 sản phẩm được đưa ra xem xét, trong đó có 10 sản phẩm đạt 4 sao và 11 sản phẩm đạt 3 sao.",
+    "image": "images/da-nang-21-san-pham-ocop-duoc-thong-nhat-xep-hang-3-4-sao.jpg",
+    "caption": "Các thành viên Hội đồng đánh giá, phân hạng sản phẩm OCOP TP Đà Nẵng kiểm tra, xem xét các sản phẩm tham gia dự thi. (Ảnh: M.P)",
+    "featured": true,
+    "body": [
+      "Trong đợt đánh giá, phân hạng OCOP lần thứ nhất năm 2026, Hội đồng thành phố đã thống nhất kết quả đối với 21/23 sản phẩm được đưa ra xem xét, trong đó có 10 sản phẩm đạt 4 sao và 11 sản phẩm đạt 3 sao.\nĐà Nẵng: 21 sản phẩm OCOP được thống nhất xếp hạng 3-4 sao\nCác thành viên Hội đồng đánh giá, phân hạng sản phẩm OCOP TP Đà Nẵng kiểm tra, xem xét các sản phẩm tham gia dự thi. (Ảnh: M.P)\nChiều 10/12, tại phường Tam Kỳ, Hội đồng đánh giá, phân hạng sản phẩm thuộc Chương trình mỗi xã một sản phẩm (OCOP) TP Đà Nẵng tổ chức hội nghị đánh giá, phân hạng các sản phẩm đăng ký tham gia đợt 1 năm 2026.",
+      "Theo thống kê, đợt đánh giá này ghi nhận 225 hồ sơ đăng ký của các chủ thể OCOP. Tuy nhiên, qua quá trình rà soát ban đầu, 121 hồ sơ chưa đáp ứng các điều kiện tối thiểu để tham gia đánh giá, phân hạng từ 3 sao trở lên do chưa có đầy đủ tài liệu chứng minh về sở hữu trí tuệ.",
+      "Sau bước thẩm định, Tổ tư vấn đã tiến hành đánh giá chi tiết 88 sản phẩm. Trong số này, 23 sản phẩm được xác định đủ điều kiện trình Hội đồng thành phố xem xét, cho ý kiến và thống nhất kết quả phân hạng.",
+      "Các sản phẩm tham gia đợt đánh giá lần này đến từ 16 chủ thể thuộc 14 xã, phường. Trong đó, nhóm hợp tác xã chiếm số lượng lớn nhất với 8 đơn vị, có 13 sản phẩm; 6 hộ kinh doanh đóng góp 8 sản phẩm và 2 doanh nghiệp tham gia với 2 sản phẩm.",
+      "Xét theo lĩnh vực sản xuất, nhóm thực phẩm có 14 sản phẩm, chiếm số lượng chủ đạo. Bên cạnh đó, có 4 sản phẩm thuộc nhóm dược liệu và sản phẩm từ dược liệu, 4 sản phẩm thủ công mỹ nghệ cùng 1 sản phẩm đồ uống.",
+      "Về tình trạng đăng ký, danh sách gồm 13 sản phẩm tham gia đánh giá lần đầu, 9 sản phẩm đề nghị công nhận lại và 1 sản phẩm đăng ký nâng hạng.",
+      "Tại hội nghị, các thành viên Hội đồng tập trung xem xét hồ sơ, trao đổi và đánh giá những nội dung liên quan đến chất lượng, quy cách, mẫu mã, bao bì cũng như các tiêu chí theo quy định của chương trình OCOP.",
+      "Kết thúc quá trình xem xét, Hội đồng thống nhất xếp hạng đối với 21 trong tổng số 23 sản phẩm được trình. Cụ thể, có 10 sản phẩm đạt tiêu chuẩn OCOP 4 sao và 11 sản phẩm đạt 3 sao.",
+      "Để hoàn tất thủ tục công nhận, Hội đồng đề nghị Sở Nông nghiệp và Môi trường thành phố tiếp tục rà soát, hoàn thiện hồ sơ, trình Chủ tịch UBND TP Đà Nẵng xem xét, quyết định công nhận theo quy định.",
+      "Kết quả đánh giá đợt này là cơ sở để thành phố tiếp tục hoàn thiện công tác phát triển sản phẩm OCOP, đồng thời khuyến khích các hợp tác xã, hộ kinh doanh và doanh nghiệp chú trọng chất lượng, hoàn thiện hồ sơ pháp lý, đầu tư mẫu mã và nâng cao giá trị sản phẩm địa phương."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [],
+    "sources": [
+      {
+        "name": "Tạp chí Hữu cơ Việt Nam",
+        "url": "https://nongnghiephuuco.vn/da-nang-21-san-pham-ocop-duoc-thong-nhat-xep-hang-3-4-sao-19044.html"
       }
     ],
     "originType": "dang-lai",
