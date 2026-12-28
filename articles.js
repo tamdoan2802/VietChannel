@@ -18,7 +18,7 @@ const ARTICLES = [
     "excerpt": "Giảm\nSao chép liên kết\nChia sẻ Facebook\nBình luận\nIn bài viết\nCùng nhìn lại hành trình 3 năm thúc đẩy thanh niên, cộng đồng phát triển đô thị bền vững, sáng 26/12, lễ tổng kết dự án và diễn đàn đổi mới sáng tạo đã diễn ra tại Hội An, Đà Nẵng. Sự kiện là dịp các đơn vị, cộng đồng chia sẻ những kết quả nổi bật, sáng kiến thí điểm cùng những bài học kinh nghiệm từ thực tiễn.",
     "image": "images/da-nang-tong-ket-hanh-trinh-thuc-day-thanh-nien-cong-dong-phat-trien-do-thi-ben.jpg",
     "caption": "Tổng kết có 31 sáng kiến du lịch cộng đồng ở Quảng Phú và 63 ý tưởng thiết kế không gian sáng tạo tại Hội An. (Ảnh: Minh Tâm)",
-    "featured": true,
+    "featured": false,
     "body": [
       "Theo đó, Trung tâm Bảo tồn Di sản Văn hoá Thế giới Hội An, UBND phường Quảng Phú cùng Chương trình Định cư Con người Liên Hợp Quốc (UN-Habitat) phối hợp tổ chức Lễ Tổng kết dự án “Thúc đẩy đổi mới sáng tạo cho thanh niên và cộng đồng vì phát triển đô thị bền vững” và Diễn đàn Đổi mới sáng tạo cho Thanh niên và Cộng đồng. Chương trình do Quỹ Fondation Botnar (Thụy Sĩ) tài trợ, dự kiến chào đón hơn 100 đại biểu đại diện cơ quan quản lý, các tổ chức, thanh niên và cộng đồng địa phương.",
       "Triển khai từ năm 2024 đến tháng 12/2026 tại phường Quảng Phú (trước đây là Tam Kỳ), các phường Hội An, Hội An Đông, Hội An Tây và xã Tân Hiệp, dự án đã số hoá 675 giải pháp trên bản đồ số “Bản lĩnh Xứ Quảng” và hình thành 2 không gian sáng tạo. Bên cạnh 3 chương trình đào tạo (16 buổi, 140 học viên), 2 cuộc thi năm 2026 nhận về 31 sáng kiến du lịch cộng đồng ở Quảng Phú và 63 ý tưởng thiết kế không gian sáng tạo tại Hội An. Từ đó, hai sáng kiến đạt giải Nhất tại Quảng Phú là Tam Thanh Footprints, Tam Thanh Ayo! cùng dự án Bến Tái sinh được lựa chọn làm thí điểm.",
@@ -33,6 +33,63 @@ const ARTICLES = [
       {
         "name": "Tạp chí Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/da-nang-tong-ket-hanh-trinh-thuc-day-thanh-nien-cong-dong-phat-trien-do-thi-ben-vung-19347.html"
+      }
+    ],
+    "originType": "dang-lai",
+    "assignment": "",
+    "submittedBy": "dang-bai",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  {
+    "id": "da-nang-dam-bao-cung-cap-dien-cho-cac-dong-luc-tang-truong-moi",
+    "slug": "bai-da-nang-dam-bao-cung-cap-dien-cho-cac-dong-luc-tang-truong-moi",
+    "title": "Đà Nẵng: Đảm bảo cung cấp điện cho các động lực tăng trưởng mới",
+    "category": "Văn hóa - Đời sống",
+    "topic": "van-hoa-doi-song",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "place": "Đà Nẵng",
+    "date": "2026-12-28",
+    "dateDisplay": "28/12/2026",
+    "excerpt": "Chiều 18/12, tại thành phố Đà Nẵng, Công ty Điện lực Đà Nẵng (PC Đà Nẵng) tổ chức Lễ kỷ niệm 50 năm thành lập (28/12/1976 – 28/12/2026), cùng nhìn lại chặng đường nửa thế kỷ và tri ân các thế hệ người làm điện Quảng Nam – Đà Nẵng.",
+    "image": "images/da-nang-dam-bao-cung-cap-dien-cho-cac-dong-luc-tang-truong-moi.jpg",
+    "caption": "Quang cảnh Lễ kỷ niệm 50 năm Ngày thành lập Công ty Điện lực Đà Nẵng.",
+    "featured": true,
+    "body": [
+      "Chiều 18/12, tại thành phố Đà Nẵng, Công ty Điện lực Đà Nẵng (PC Đà Nẵng) tổ chức Lễ kỷ niệm 50 năm thành lập (28/12/1976 – 28/12/2026), cùng nhìn lại chặng đường nửa thế kỷ và tri ân các thế hệ người làm điện Quảng Nam – Đà Nẵng.\nĐà Nẵng: Đảm bảo cung cấp điện cho các động lực tăng trưởng mới\nQuang cảnh Lễ kỷ niệm 50 năm Ngày thành lập Công ty Điện lực Đà Nẵng.\nTham dự buổi lễ có ông Nguyễn Đức Dũng – Phó Bí thư Thành ủy, Chủ tịch HĐND thành phố; ông Trần Nam Hưng – Ủy viên Ban Thường vụ Thành ủy, Phó Chủ tịch UBND thành phố cùng đại diện lãnh đạo các sở, ban, ngành. Mở đầu chương trình, các đại biểu xem phim “Công ty Điện lực Đà Nẵng – 50 năm hành trình thắp sáng”, nhìn lại những dấu mốc của ngành Điện gắn với sự đổi thay của quê hương.",
+      "Nửa thế kỷ miệt mài đưa dòng điện vươn xa\nTrình bày diễn văn kỷ niệm, ông Lê Hồng Cương – Bí thư Đảng ủy, Giám đốc PC Đà Nẵng xúc động: “Lễ kỷ niệm năm nay mang ý nghĩa thật đặc biệt: sau 28 năm chia tách, những người thợ điện Đà Nẵng và Quảng Nam lại cùng ngồi bên nhau, đón ngày kỷ niệm dưới một mái nhà chung”.",
+      "Đà Nẵng: Đảm bảo cung cấp điện cho các động lực tăng trưởng mới\nÔng Lê Hồng Cương – Bí thư Đảng ủy, Giám đốc PC Đà Nẵng trình bày diễn văn kỷ niệm.\nNhững ngày đầu sau giải phóng, quê hương còn ngổn ngang dấu tích chiến tranh. Cả vùng Quảng Nam - Đà Nẵng khi ấy trông vào mấy cụm máy diesel cũ, chỉ đủ thắp sáng khu trung tâm và vài cơ sở quan trọng. Trong hoàn cảnh đầy thử thách ấy, ngày 28/12/1976, Bộ Điện và Than quyết định thành lập Sở Quản lý và Phân phối điện Quảng Nam - Đà Nẵng trên cơ sở Nhà máy điện Đà Nẵng và Nhà máy điện Tam Kỳ, tiền thân của Công ty Điện lực Đà Nẵng",
+      "Lớp thợ điện đầu tiên phần lớn là công nhân kỹ thuật và lao động phổ thông; người được học đại học, cao đẳng chỉ hơn chục người. Máy cũ, nguồn điện chập chờn. Chính từ trong gian khó, chủ trương “Điện đi trước một bước” trở thành một định hướng xuyên suốt cho việc mở rộng, liên kết hệ thống nguồn và lưới điện, phục vụ sản xuất và đời sống.",
+      "Những tuyến đường dây 15kV lần lượt đưa điện về trạm bơm, nhà xưởng, xóm làng. Năm 1994, dòng điện 500kV Bắc – Nam về đến Đà Nẵng, mở ra bước ngoặt về nguồn điện cho quê hương.",
+      "Năm 1997, tỉnh Quảng Nam – Đà Nẵng chia tách, ngành Điện hai địa phương bước vào hai hành trình riêng. Tại Đà Nẵng cùng với quá trình phát triển của thành phố trực thuộc Trung ương, ngành điện luôn chủ động đi trước một bước, đầu tư hạ tầng điện phục vụ phát triển công nghiệp, đô thị và du lịch; góp phần vào thành công của nhiều sự kiện quốc tế. Tại Quảng Nam, hành trình đưa điện về vùng sâu, vùng xa, miền núi và hải đảo là một chặng đường đầy gian nan; dòng điện đồng hành cùng Khu kinh tế mở Chu Lai và hai di sản văn hóa thế giới Hội An, Mỹ Sơn.",
+      "Từ nhiệm vụ bảo đảm đủ điện, ngành Điện không ngừng nâng cao chất lượng dịch vụ, lấy sự hài lòng của khách hàng làm thước đo. PC Đà Nẵng là đơn vị đầu tiên trong EVNCPC vận hành thành công hệ thống tự động hóa lưới điện phân phối thông minh ở chế độ hoàn toàn tự động. Mọi giao dịch về điện nay đều qua kênh điện tử; khách hàng có thể đăng ký dịch vụ, trả tiền điện ngay trên điện thoại.",
+      "Đà Nẵng: Đảm bảo cung cấp điện cho các động lực tăng trưởng mới\nCác đại biểu tham dự Lễ kỷ niệm.\nSau hợp nhất ngày 01/7/2025, PC Đà Nẵng hiện là đơn vị có quy mô lớn nhất trong Tổng Công ty Điện lực miền Trung, với hơn 1.600 cán bộ, công nhân viên, quản lý hệ thống điện trên địa bàn rộng gần 12 nghìn km², phục vụ đời sống và sản xuất của hơn 03 triệu người dân trên địa bàn thành phố. Năm 2026 – năm đầu tiên năm đầu tiên vận hành trọn vẹn sau hợp nhất, sản lượng điện thương phẩm ước đạt 7,6 tỷ kWh, cao gấp 260 lần so với năm đầu thành lập, tỷ lệ tổn thất điện năng giảm còn 3,15%. Hệ thống lưới điện do Công ty quản lý vận hành hiện có 38 trạm biến áp 110kV, gần 700 km đường dây 110kV, hơn 14 nghìn km đường dây trung, hạ áp và 10 nghìn trạm biến áp phụ tải.",
+      "Công ty cũng dành bình quân hơn 01 tỷ đồng mỗi năm cho công tác an sinh xã hội; riêng năm 2026 hỗ trợ xây dựng 15 ngôi nhà tình nghĩa tặng các hộ khó khăn, gia đình chính sách; phụng dưỡng Mẹ Việt Nam Anh hùng, chăm lo người có công với cách mạng và triển khai nhiều chương trình tri ân khách hàng ý nghĩa. Ghi nhận những đóng góp trong 50 năm qua, Đảng, Nhà nước đã trao tặng Công ty Huân chương Độc lập hạng Nhì, hạng Ba; 06 Huân chương Lao động hạng Nhất, Nhì, Ba cùng nhiều danh hiệu thi đua cao quý khác.",
+      "Đà Nẵng: Đảm bảo cung cấp điện cho các động lực tăng trưởng mới\nÔng Nguyễn Đức Dũng – Phó Bí thư Thành ủy, Chủ tịch HĐND thành phố Đà Nẵng phát biểu chúc mừng tại buổi lễ.\nBảo đảm điện cho các động lực tăng trưởng mới",
+      "Phát biểu chúc mừng Công ty, ông Nguyễn Đức Dũng – Phó Bí thư Thành ủy, Chủ tịch HĐND thành phố Đà Nẵng khẳng định 50 năm là chặng đường đáng tự hào, ghi dấu những đóng góp bền bỉ của nhiều thế hệ người làm điện đối với sự phát triển của vùng đất Quảng Nam – Đà Nẵng. Thành phố đặc biệt trân trọng tinh thần trách nhiệm, sự tận tụy của người làm điện trong những thời điểm khó khăn như: đại dịch, thiên tai… Ông cũng ghi nhận Công ty từng bước ổn định tổ chức bộ máy, bảo đảm cung ứng điện trên địa bàn rộng lớn hơn sau hợp nhất.",
+      "Theo Chủ tịch HĐND thành phố, những động lực tăng trưởng mới của Đà Nẵng đang từng bước hình thành, như Trung tâm Tài chính quốc tế Việt Nam tại Đà Nẵng, Khu thương mại tự do Đà Nẵng, cảng Liên Chiểu. Với mục tiêu tăng trưởng GRDP trên 11,5% trong năm 2027 và bình quân từ 11%/năm trở lên giai đoạn 2026 – 2030, nhu cầu điện của thành phố sẽ tăng rất nhanh. Thành phố kỳ vọng Công ty bảo đảm cung ứng điện an toàn, ổn định, liên tục, đáp ứng kịp thời nhu cầu của các dự án động lực, khu công nghiệp, Khu thương mại tự do; đẩy mạnh chuyển đổi số, phát triển lưới điện thông minh, năng lượng xanh.",
+      "Về phía chính quyền, thành phố sẽ tiếp tục đồng hành, tạo điều kiện thuận lợi để Công ty thực hiện tốt nhiệm vụ cung cấp điện phục vụ sự phát triển của thành phố. “Nửa thế kỷ là một dấu mốc đáng tự hào, nhưng cũng là điểm khởi đầu cho những kỳ vọng mới”, ông nhấn mạnh.",
+      "Đà Nẵng: Đảm bảo cung cấp điện cho các động lực tăng trưởng mới\nÔng Đặng Hoàng An – Bí thư Đảng ủy, Chủ tịch HĐTV EVN phát biểu tại buổi lễ.\nNgành Điện phải “đi trước một bước”",
+      "Thay mặt lãnh đạo EVN, ông Đặng Hoàng An – Bí thư Đảng ủy, Chủ tịch HĐTV Tập đoàn biểu dương những nỗ lực, đóng góp của PC Đà Nẵng trong suốt 50 năm qua. Từ quy mô nhỏ bé ban đầu, Công ty đã trở thành đơn vị nòng cốt của EVNCPC, phục vụ gần một triệu khách hàng, góp phần quan trọng vào sự phát triển kinh tế – xã hội của thành phố. Ông đánh giá cao việc Công ty đổi mới quản trị, chuyển đổi số và chuyển mạnh sang lấy khách hàng làm trung tâm.",
+      "Chủ tịch HĐTV EVN cho rằng, sau hợp nhất, Công ty có địa bàn rộng hơn, trách nhiệm nặng nề hơn; ngành Điện phải đi trước một bước, không chỉ bảo đảm đủ điện mà còn phải bảo đảm chất lượng, độ tin cậy. Ông đề nghị Công ty tập trung các nhiệm vụ: phối hợp quy hoạch, đầu tư hệ thống điện đồng bộ, hiện đại; đẩy mạnh chuyển đổi số, nâng cao chất lượng dịch vụ khách hàng; xây dựng đội ngũ chuyên nghiệp, trách nhiệm; gắn sản xuất kinh doanh với trách nhiệm xã hội, bảo vệ môi trường, sử dụng năng lượng tiết kiệm, hiệu quả.",
+      "Khẳng định EVN sẽ tiếp tục quan tâm, đồng hành cùng Công ty, ông bày tỏ sự tri ân các thế hệ cán bộ, công nhân viên. Theo ông, điều đáng trân trọng nhất sau 50 năm không chỉ là công trình điện, thành tựu kỹ thuật hay quy mô, mà “chính là con người và những giá trị truyền thống được các thế hệ người làm điện dày công vun đắp”.",
+      "Đà Nẵng: Đảm bảo cung cấp điện cho các động lực tăng trưởng mới\nÔng Đặng Hoàng An – Bí thư Đảng ủy, Chủ tịch HĐTV EVN thừa ủy nhiệm của Bộ Tài chính trao Bằng khen cho tập thể PC Đà Nẵng và ông Lê Hồng Cương – Giám đốc Công ty.\nHội tụ để vươn xa, đồng hành cùng thành phố Đà Nẵng",
+      "Giám đốc PC Đà Nẵng Lê Hồng Cương đáp từ, trân trọng cảm ơn sự quan tâm, đồng hành của lãnh đạo thành phố, EVN, EVNCPC, các cơ quan, đơn vị và khách hàng. “Tiếp nối truyền thống 50 năm, Công ty Điện lực Đà Nẵng sẽ tiếp tục phát huy tinh thần đoàn kết, trách nhiệm, không ngừng nâng cao năng lực quản trị, chất lượng dịch vụ, hoàn thành tốt nhiệm vụ được giao, xứng đáng với niềm tin của lãnh đạo các cấp và sự kỳ vọng của nhân dân, khách hàng”, ông khẳng định.",
+      "Tại buổi lễ, tập thể PC Đà Nẵng và ông Lê Hồng Cương được trao Bằng khen của Bộ Tài chính vì có thành tích xuất sắc trong thực hiện nhiệm vụ từ năm 2024 đến năm 2025.",
+      "Nhân dịp này, EVN tặng Giấy khen cho 07 tập thể và 14 cá nhân của Công ty. EVNCPC trao Cờ lưu niệm cho PC Đà Nẵng, đồng thời tặng Giấy khen cho 08 tập thể và 15 cá nhân.",
+      "Công đoàn Điện lực Việt Nam tặng Bằng khen cho ông Trần Đình Lành – Phó Bí thư Đảng ủy, Chủ tịch Công đoàn Công ty và ông Nguyễn Đình Tuân – Phó Giám đốc Công ty. Công đoàn EVNCPC tặng Giấy khen cho 05 tập thể và 09 cá nhân có thành tích xuất sắc trong phong trào công nhân viên chức lao động và xây dựng tổ chức Công đoàn vững mạnh.",
+      "Cũng nhân dịp này, PC Đà Nẵng tặng hoa và quà tri ân các nguyên lãnh đạo Công ty qua các thời kỳ, những người đã góp phần đặt nền móng cho sự phát triển ngày hôm nay.",
+      "Buổi lễ khép lại trong niềm xúc động và tự hào về chặng đường 50 năm mà các thế hệ cán bộ, công nhân viên PC Đà Nẵng đã dày công vun đắp. Mang theo động lực và tâm thế mới, tập thể PC Đà Nẵng vững tin bước vào giai đoạn phát triển tiếp theo, tiếp tục giữ dòng điện an toàn, ổn định, đồng hành cùng sự phát triển của thành phố.",
+      "Một số hình ảnh tại buổi lễ:"
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [],
+    "sources": [
+      {
+        "name": "Tạp chí Hữu cơ Việt Nam",
+        "url": "https://nongnghiephuuco.vn/da-nang-dam-bao-cung-cap-dien-cho-cac-dong-luc-tang-truong-moi-19202.html"
       }
     ],
     "originType": "dang-lai",
