@@ -56,7 +56,7 @@
   </url>
   <url>
     <loc>https://vietchannel.vn/dia-danh/quang-ngai/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -134,6 +134,12 @@
   </url>
   <url>
     <loc>https://vietchannel.vn/bai/gia-lai-ia-krel-dua-quy-dinh-an-toan-thuc-pham-vao-thuc-tien-san-xuat.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vietchannel.vn/bai/quang-ngai-tu-mo-rong-trien-khai-hanh-trinh-thuc-hien-uoc-mo-xanh.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
