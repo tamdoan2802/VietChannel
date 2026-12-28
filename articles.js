@@ -218,7 +218,7 @@ const ARTICLES = [
     "excerpt": "Ngày 15/12, Đà Nẵng công bố Quy hoạch chung thành phố đến năm 2050, tầm nhìn đến năm 2075 gắn với xúc tiến đầu tư năm 2026, mở ra một không gian phát triển rộng lớn sau hợp nhất. Thế nhưng, đằng sau những con số tăng trưởng đầy kỳ vọng là trăn trở làm sao để thành phố bứt phá bằng công nghệ cao mà không đánh đổi môi trường sống xanh. Lời giải cho bài toán ấy nằm ở sự gặp gỡ giữa những quyết sách vĩ mô, sức sống của doanh nghiệp bản địa và khát vọng lập nghiệp của thế hệ trẻ hôm nay.",
     "image": "images/bai-toan-tang-truong-xanh-cua-da-nang-tu-khong-gian-quy-hoach-moi.jpg",
     "caption": "Đà Nẵng quyết tâm nói đi đôi với làm, làm là làm đến cùng.",
-    "featured": true,
+    "featured": false,
     "body": [
       "Ngày 15/12, Đà Nẵng công bố Quy hoạch chung thành phố đến năm 2050, tầm nhìn đến năm 2075 gắn với xúc tiến đầu tư năm 2026, mở ra một không gian phát triển rộng lớn sau hợp nhất. Thế nhưng, đằng sau những con số tăng trưởng đầy kỳ vọng là trăn trở làm sao để thành phố bứt phá bằng công nghệ cao mà không đánh đổi môi trường sống xanh. Lời giải cho bài toán ấy nằm ở sự gặp gỡ giữa những quyết sách vĩ mô, sức sống của doanh nghiệp bản địa và khát vọng lập nghiệp của thế hệ trẻ hôm nay.\nBài toán tăng trưởng xanh của Đà Nẵng từ không gian quy hoạch mới\nThủ tướng Chính phủ trao Quyết định phê duyệt Quy hoạch chung Đà Nẵng đến năm 2050, tầm nhìn đến năm 2075 cho lãnh đạo thành phố.\nPhá thế phân tán, giữ “lằn ranh” xanh",
       "Sau hợp nhất, không gian phát triển của Đà Nẵng được mở rộng lên hơn 11.800 km², trải dài từ biên giới phía tây ra tận đặc khu Hoàng Sa. Cộng thêm mức tăng trưởng GRDP năm 2026 ước đạt 11,29% và vốn FDI đăng ký trong 11 tháng tăng gấp hơn 3,1 lần cùng kỳ, thành phố đang nắm giữ những lợi thế không nhỏ. Tuy nhiên, tại hội nghị sáng 15/12, Thủ tướng Chính phủ Lê Minh Hưng đã thẳng thắn chỉ ra rằng vị trí địa lý, tài nguyên hay quỹ đất chỉ tạo nên dư địa ban đầu. Nút thắt lớn nhất mà thành phố phải giải quyết được người đứng đầu Chính phủ gói gọn trong một yêu cầu: “Quy hoạch phải đi trước một bước, dẫn dắt phát triển, không để tình trạng sáp nhập địa giới nhưng tổ chức không gian vẫn phân tán”.",
@@ -246,6 +246,48 @@ const ARTICLES = [
       {
         "name": "Tạp chí Hữu cơ Việt Nam",
         "url": "https://nongnghiephuuco.vn/bai-toan-tang-truong-xanh-cua-da-nang-tu-khong-gian-quy-hoach-moi-19138.html"
+      }
+    ],
+    "originType": "dang-lai",
+    "assignment": "",
+    "submittedBy": "dang-bai",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  {
+    "id": "da-nang-quoc-lo-14e-dai-hon-71-km-co-ban-hoan-thanh-nang-cap",
+    "slug": "bai-da-nang-quoc-lo-14e-dai-hon-71-km-co-ban-hoan-thanh-nang-cap",
+    "title": "Đà Nẵng: Quốc lộ 14E dài hơn 71 km cơ bản hoàn thành nâng cấp",
+    "category": "Giao thông - Hạ tầng",
+    "topic": "giao-thong-ha-tang",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "place": "Đà Nẵng",
+    "date": "2026-12-28",
+    "dateDisplay": "28/12/2026",
+    "excerpt": "Sau thời gian triển khai với tổng mức đầu tư hơn 1.848 tỷ đồng, dự án cải tạo, nâng cấp Quốc lộ 14E đoạn Km15+270 - Km89+700 tại Đà Nẵng đã cơ bản hoàn thành, góp phần tăng cường kết nối giao thông giữa khu vực đồng bằng và miền núi.",
+    "image": "images/da-nang-quoc-lo-14e-dai-hon-71-km-co-ban-hoan-thanh-nang-cap.jpg",
+    "caption": "Các đại biểu tham dự Lễ khánh thành cầu vượt đường sắt tại Km15+610 và dự án cải tạo, nâng cấp Quốc lộ 14E đoạn Km15+270 - Km89+700, TP. Đà Nẵng. (Ảnh: Bình Nguyễn)",
+    "featured": true,
+    "body": [
+      "Quốc lộ 14E là tuyến giao thông ngang quan trọng, kết nối Quốc lộ 1 với đường Hồ Chí Minh, đi qua 7 xã của TP. Đà Nẵng gồm Thăng Bình, Đồng Dương, Việt An, Hiệp Đức, Phước Trà, Phước Hiệp và Khâm Đức. Tuyến đường giữ vai trò vận chuyển hàng hóa, nông sản, lâm sản từ khu vực Tây Nguyên, Nam Lào, Đông Bắc Campuchia và Thái Lan đến các tỉnh duyên hải Nam Trung Bộ.",
+      "Trước khi được đầu tư nâng cấp, Quốc lộ 14E có mặt đường rộng khoảng 5,5 - 6m, nhiều đoạn cong cua, dốc lớn. Vào mùa mưa bão, tuyến thường xuyên xảy ra ngập lụt, sạt trượt, gây khó khăn cho việc đi lại và vận chuyển hàng hóa. Đặc biệt, vị trí giao cắt với đường sắt Bắc - Nam tại Km15+610 thường xuyên xảy ra ùn tắc, nhất là trong các dịp lễ, Tết.",
+      "Đà Nẵng: Quốc lộ 14E dài hơn 71 km cơ bản hoàn thành nâng cấp\nÔng Trần Nam Hưng, Phó Chủ tịch UBND TP. Đà Nẵng, phát biểu tại lễ khánh thành, nhấn mạnh công trình giúp người dân không còn phải dừng chờ tàu tại đường ngang Km15+610, đồng thời tạo thuận lợi, bảo đảm an toàn đi lại và nâng cao tính chủ động về thời gian cho hoạt động vận tải hàng hóa giữa miền núi và đồng bằng. (Ảnh: Bình Nguyễn)\nDự án cải tạo, nâng cấp Quốc lộ 14E đoạn Km15+270 - Km89+700 được Bộ Giao thông vận tải phê duyệt tại Quyết định số 1070/QĐ-BGTVT ngày 4/8/2022, với tổng mức đầu tư 1.848,239 tỷ đồng từ ngân sách nhà nước. Cục Đường bộ Việt Nam là chủ đầu tư, Ban Quản lý dự án đường bộ miền Trung được giao quản lý dự án.",
+      "Toàn tuyến có chiều dài khoảng 71,38km. Trong đó, phần lớn tuyến được đầu tư theo quy mô đường cấp IV đồng bằng, nền đường rộng 9m, mặt đường rộng 8m. Riêng đoạn từ đầu tuyến đến cầu vượt cao tốc Đà Nẵng - Quảng Ngãi được thiết kế theo quy mô đường cấp III đồng bằng, nền đường rộng 12m, mặt đường rộng 11m. Kết cấu mặt đường sử dụng bê tông nhựa hai lớp.",
+      "Một trong những hạng mục đáng chú ý là cải tạo, xây mới 30 cầu trên toàn tuyến. Đặc biệt, cầu vượt đường sắt Bắc - Nam tại Km15+610 có chiều dài 165m, rộng 12m, gồm 5 nhịp sử dụng dầm bê tông cốt thép dự ứng lực và dầm thép. Công trình giúp các phương tiện lưu thông trên Quốc lộ 14E vượt qua tuyến đường sắt, khắc phục điểm giao cắt thường xuyên xảy ra ùn tắc trước đây.",
+      "Công tác giải phóng mặt bằng được triển khai theo tiểu dự án riêng do các đơn vị của thành phố làm chủ đầu tư. Tổng diện tích thu hồi khoảng 131,7ha, liên quan đến 5.287 thửa đất, với kinh phí bồi thường, hỗ trợ và tái định cư khoảng 293,22 tỷ đồng.",
+      "Trong quá trình triển khai, dự án gặp một số khó khăn do mặt bằng được bàn giao không liên tục, chia thành nhiều đợt và các đoạn nhỏ lẻ. Điều này khiến nhà thầu phải phân tán nhân lực, thiết bị, ảnh hưởng đến việc tổ chức thi công. Bên cạnh đó, từ tháng 3/2026 đến nay, giá xăng dầu tăng cao, nguồn cung nhựa đường khan hiếm và vật liệu xây dựng phân tán cũng tạo thêm áp lực đối với tiến độ thực hiện.",
+      "Đến thời điểm báo cáo, dự án đã cơ bản hoàn thành. Các hạng mục nâng cấp mặt đường, cải tạo và xây dựng cầu, đặc biệt là cầu vượt đường sắt tại Km15+610, góp phần nâng cao năng lực lưu thông, giảm nguy cơ ùn tắc và cải thiện điều kiện an toàn giao thông trên tuyến.",
+      "Việc đưa tuyến đường vào khai thác với quy mô được nâng cấp được kỳ vọng tạo thuận lợi hơn cho hoạt động vận chuyển hàng hóa, nông sản, lâm sản; đồng thời tăng cường kết nối giữa khu vực đồng bằng với các xã miền núi, mở rộng cơ hội giao thương và thúc đẩy phát triển kinh tế - xã hội tại các địa phương có tuyến đường đi qua.",
+      "Đà Nẵng: Quốc lộ 14E dài hơn 71 km cơ bản hoàn thành nâng cấp\nCác đại biểu chụp ảnh lưu niệm tại Lễ khánh thành cầu vượt đường sắt Km15+610, thuộc dự án cải tạo, nâng cấp Quốc lộ 14E tại Đà Nẵng. (Ảnh: Bình Nguyễn)\nSau khi công trình hoàn thành, công tác quản lý, khai thác và bảo trì sẽ tiếp tục được các cơ quan, đơn vị liên quan phối hợp thực hiện nhằm bảo đảm an toàn giao thông, duy trì hiệu quả khai thác và phát huy giá trị đầu tư lâu dài của tuyến Quốc lộ 14E."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [],
+    "sources": [
+      {
+        "name": "Tạp chí Hữu cơ Việt Nam",
+        "url": "https://nongnghiephuuco.vn/da-nang-quoc-lo-14e-dai-hon-71-km-co-ban-hoan-thanh-nang-cap-19136.html"
       }
     ],
     "originType": "dang-lai",
