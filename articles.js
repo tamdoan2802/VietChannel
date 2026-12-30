@@ -54,6 +54,47 @@ const ARTICLES = [
     "approvedAt": null
   },
   {
+    "id": "cap-cuu-nguoi-phu-nu-ban-hang-rong-bi-banh-xe-vang-trung",
+    "slug": "bai-cap-cuu-nguoi-phu-nu-ban-hang-rong-bi-banh-xe-vang-trung",
+    "title": "Cấp cứu người phụ nữ bán hàng rong bị bánh xe văng trúng",
+    "category": "Văn hóa - Đời sống",
+    "topic": "van-hoa-doi-song",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "place": "Đà Nẵng",
+    "date": "2026-12-30",
+    "dateDisplay": "30/12/2026",
+    "excerpt": "Sáng nay 29/12, Bệnh viện Việt – Hàn Đà Nẵng thông tin vừa tiếp nhận cấp cứu người phụ nữ 57 tuổi bị đa chấn thương do bánh xe bất ngờ văng trúng khi đang ngồi bán hàng rong phía trong lề đường. Bệnh viện đã nhanh chóng phối hợp nhiều chuyên khoa thăm khám, hội chẩn và đưa ra phương án xử trí kịp thời.",
+    "image": "images/cap-cuu-nguoi-phu-nu-ban-hang-rong-bi-banh-xe-vang-trung.jpg",
+    "caption": "Bác sĩ Khoa Cấp cứu, Bệnh viện Việt – Hàn Đà Nẵng thăm khám, đánh giá tình trạng sức khỏe người bệnh sau tai nạn giao thông.",
+    "featured": true,
+    "body": [
+      "Người bệnh là bà Nguyễn Thị L. (57 tuổi, trú xã Núi Thành, TP. Đà Nẵng).",
+      "Theo ông Trần Văn Thuận (chồng người bệnh), thời điểm xảy ra tai nạn, bà L. đang ngồi bán hàng rong ở phía trong lề đường thì bất ngờ bị bánh xe văng trúng, gây nhiều tổn thương trên cơ thể. Ngay sau tai nạn, người bệnh nhanh chóng được đưa đến Khoa Cấp cứu, Bệnh viện Việt – Hàn Đà Nẵng vào khoảng 8h45 cùng ngày.",
+      "Khi nhập viện, người bệnh tỉnh táo, tiếp xúc tốt nhưng đau nhiều vùng vai và khuỷu tay trái, vùng mặt sưng nề, mắt trái sưng bầm tím, khó mở. Vùng cung mày trái có vết thương dài khoảng 5 cm, rách đến màng xương, hốc mắt có nhiều dị vật, kèm vết thương mặt trong môi trên dài khoảng 2 cm.",
+      "Cấp cứu người phụ nữ bán hàng rong bị bánh xe văng trúng\nBác sĩ Khoa Mắt, Bệnh viện Việt – Hàn Đà Nẵng kiểm tra, đánh giá mức độ tổn thương mắt trái của người bệnh sau tai nạn giao thông.\nNgay sau khi tiếp nhận, các bác sĩ Khoa Cấp cứu khẩn trương thăm khám, đánh giá tình trạng người bệnh, thực hiện các xét nghiệm, chụp CT sọ não và X-quang nhằm xác định vị trí, mức độ tổn thương.",
+      "Kết quả kiểm tra ghi nhận người bệnh bị đa chấn thương, trong đó có chấn thương sọ não gây xuất huyết dưới nhện, tổn thương xoang hàm trái, tụ dịch nhiều xoang, chấn thương đụng dập nhãn cầu trái, vết thương hở mi mắt, gãy xương bả vai trái và vết thương môi trên.",
+      "Cấp cứu người phụ nữ bán hàng rong bị bánh xe văng trúng\nÊ-kíp Khoa Chẩn đoán hình ảnh thực hiện chụp CT, giúp đánh giá mức độ tổn thương vùng đầu, mặt, phục vụ hội chẩn đa chuyên khoa.\nTrước tình trạng trên, Khoa Cấp cứu nhanh chóng phối hợp với Khoa Ngoại chấn thương, Khoa Mắt và Khoa Răng – Hàm – Mặt tiến hành hội chẩn liên chuyên khoa, thống nhất phương án xử trí phù hợp với từng tổn thương.",
+      "Theo BSCKI. Lê Hảo – bác sĩ Khoa Cấp cứu, Bệnh viện Việt – Hàn Đà Nẵng, đối với các trường hợp đa chấn thương do tai nạn giao thông, việc thăm khám, thực hiện cận lâm sàng và phối hợp hội chẩn giữa các chuyên khoa ngay từ giai đoạn đầu có vai trò quan trọng, giúp phát hiện đầy đủ các tổn thương, hạn chế nguy cơ bỏ sót chấn thương và chủ động phòng ngừa biến chứng.",
+      "Cấp cứu người phụ nữ bán hàng rong bị bánh xe văng trúng\nBác sĩ trao đổi với người nhà về tình trạng chấn thương của người bệnh, đồng thời tư vấn hướng xử trí và điều trị tiếp theo.\nSau hội chẩn, các bác sĩ thống nhất hướng xử trí khâu phục hồi vết thương vùng mắt, cố định vai trái bằng đai chuyên dụng, đồng thời tiếp tục theo dõi các tổn thương phối hợp.",
+      "Hiện tại, tình trạng sức khỏe người bệnh ổn định, tiếp tục được đội ngũ y bác sĩ Bệnh viện theo dõi, chăm sóc và điều trị."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [],
+    "sources": [
+      {
+        "name": "Tạp chí Hữu cơ Việt Nam",
+        "url": "https://nongnghiephuuco.vn/cap-cuu-nguoi-phu-nu-ban-hang-rong-bi-banh-xe-vang-trung-19381.html"
+      }
+    ],
+    "originType": "dang-lai",
+    "assignment": "",
+    "submittedBy": "dang-bai",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  {
     "id": "da-nang-tong-ket-hanh-trinh-thuc-day-thanh-nien-cong-dong-phat-trien-do-thi-ben",
     "slug": "bai-da-nang-tong-ket-hanh-trinh-thuc-day-thanh-nien-cong-dong-phat-trien-do-thi-ben",
     "title": "Đà Nẵng tổng kết hành trình thúc đẩy thanh niên, cộng đồng phát triển đô thị bền vững",
@@ -401,7 +442,7 @@ const ARTICLES = [
     "excerpt": "Giảm\nSao chép liên kết\nChia sẻ Facebook\nBình luận\nIn bài viết\nDiễn đàn Kinh doanh có trách nhiệm Đà Nẵng 2026 công bố Bộ chỉ số RBP Index, đồng thời phát động chương trình công nhận doanh nghiệp uy tín nhằm thúc đẩy thực hành ESG và phát triển bền vững.",
     "image": "images/da-nang-cong-bo-bo-chi-so-danh-gia-doanh-nghiep-kinh-doanh-co-trach-nhiem.jpg",
     "caption": "Toàn cảnh Diễn đàn Kinh doanh có trách nhiệm thành phố Đà Nẵng 2026 diễn ra sáng 11/12. (Ảnh: Bình Nguyễn)",
-    "featured": true,
+    "featured": false,
     "body": [
       "Sáng 11/12, tại khách sạn NALOD (TP. Đà Nẵng), Liên hiệp các tổ chức hữu nghị thành phố, Liên đoàn Thương mại và Công nghiệp Việt Nam – Chi nhánh miền Trung – Tây Nguyên (VCCI) và Tổ chức Catalyste+ (Canada) phối hợp tổ chức Diễn đàn Kinh doanh có trách nhiệm thành phố Đà Nẵng 2026.",
       "Diễn đàn thu hút gần 200 đại biểu là lãnh đạo các cơ quan Trung ương, thành phố, đại diện cơ quan ngoại giao, tổ chức quốc tế, chuyên gia, nhà nghiên cứu và cộng đồng doanh nghiệp trong và ngoài nước.",
