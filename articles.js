@@ -5,6 +5,55 @@
 // dateDisplay, excerpt, image, body. Các trường khác có thể để null / [].
 const ARTICLES = [
   {
+    "id": "da-nang-dau-tu-1-427-ty-dong-nang-cap-ha-tang-khu-bay",
+    "slug": "bai-da-nang-dau-tu-1-427-ty-dong-nang-cap-ha-tang-khu-bay",
+    "title": "Đà Nẵng đầu tư 1.427 tỷ đồng nâng cấp hạ tầng khu bay",
+    "category": "Giao thông - Hạ tầng",
+    "topic": "giao-thong-ha-tang",
+    "region": "pho-ven-song",
+    "regionLabel": "Phố ven sông",
+    "place": "Đà Nẵng",
+    "date": "2026-12-30",
+    "dateDisplay": "30/12/2026",
+    "excerpt": "Dự án cải tạo đường cất hạ cánh và hệ thống đường lăn tại Cảng hàng không quốc tế Đà Nẵng có tổng vốn 1.427 tỷ đồng, nhằm nâng cao an toàn khai thác, đáp ứng nhu cầu vận tải hàng không ngày càng tăng.",
+    "image": "images/da-nang-dau-tu-1-427-ty-dong-nang-cap-ha-tang-khu-bay.jpg",
+    "caption": "Đại biểu thực hiện nghi thức phát động, chính thức triển khai dự án. (Ảnh: Q.H)",
+    "featured": false,
+    "body": [
+      "Ngày 28/12, Bộ Xây dựng tổ chức lễ triển khai Dự án đầu tư xây dựng, cải tạo đường cất hạ cánh và đường lăn tại Cảng hàng không quốc tế Đà Nẵng. Dự án có tổng mức đầu tư 1.427 tỷ đồng, sử dụng nguồn vốn ngân sách nhà nước trong kế hoạch đầu tư công trung hạn giai đoạn 2026 - 2030.",
+      "Đại biểu thực hiện nghi thức phát động, chính thức triển khai dự án. (Ảnh: Q.H)",
+      "Công trình do Ban Quản lý dự án Thăng Long làm chủ đầu tư, tập trung cải tạo đường cất hạ cánh 35L/17R với chiều dài 3.049 m, rộng 45 m, đáp ứng tiêu chuẩn sân bay cấp 4E theo quy định của Tổ chức Hàng không dân dụng quốc tế (ICAO).",
+      "Bên cạnh hạng mục đường băng, dự án sẽ xây dựng mới hai đường lăn nối, một đường lăn thoát nhanh và cải tạo các đường lăn nối hiện hữu giữa hai đường cất hạ cánh. Hệ thống thoát nước, cấp điện và các hạ tầng kỹ thuật liên quan cũng được đầu tư đồng bộ nhằm nâng cao khả năng vận hành của khu bay.",
+      "Sau khi hoàn thành, công trình hướng đến bảo đảm khai thác hiệu quả các loại tàu bay Code E như Boeing 747, Boeing 787, Airbus A350 hoặc các dòng máy bay có tính năng tương đương. Đây là nhóm tàu bay thân rộng, có khả năng chuyên chở lớn, phục vụ nhu cầu vận tải hành khách và hàng hóa, đặc biệt trên các đường bay quốc tế.",
+      "Việc nâng cấp hạ tầng khu bay được đặt ra trong bối cảnh hoạt động hàng không tại Đà Nẵng tiếp tục tăng trưởng. Theo thông tin từ Bộ Xây dựng, năm 2026, Cảng hàng không quốc tế Đà Nẵng dự kiến phục vụ khoảng 17,6 triệu lượt hành khách, với 104.000 lượt cất, hạ cánh và khoảng 39.500 tấn hàng hóa.",
+      "So với năm trước, sản lượng hành khách dự kiến tăng 15,8%, hàng hóa tăng khoảng 12%. Trong khi đó, theo định hướng quy hoạch, đến năm 2030, cảng hàng không này được hướng tới công suất khoảng 20 triệu hành khách mỗi năm.",
+      "Áp lực khai thác gia tăng khiến yêu cầu bảo đảm chất lượng hạ tầng đường băng, đường lăn trở nên cấp thiết. Dù đường cất hạ cánh 35L/17R từng được sửa chữa, nâng cấp và kéo dài, hệ thống đường cất hạ cánh và đường lăn vẫn chưa được cải tạo tổng thể, đồng bộ. Một số hạng mục phải duy tu, sửa chữa thường xuyên để duy trì hoạt động khai thác.",
+      "Theo Thứ trưởng Bộ Xây dựng Lê Anh Tuấn, việc triển khai dự án có ý nghĩa quan trọng trong nâng cao mức độ an toàn, ổn định và tin cậy của hệ thống đường cất hạ cánh, đồng thời đáp ứng yêu cầu khai thác các loại tàu bay theo quy hoạch.",
+      "Thứ trưởng Bộ Xây dựng Lê Anh Tuấn phát biểu, chỉ đạo triển khai dự án. (Ảnh: Q.H)",
+      "Đối với Đà Nẵng, Cảng hàng không quốc tế Đà Nẵng là cửa ngõ giao thông quan trọng của khu vực miền Trung - Tây Nguyên. Chủ tịch UBND thành phố Nguyễn Mạnh Hùng cho biết, khu vực dịch vụ hiện đóng góp gần 55% GRDP, trong khi khoảng 80% khách du lịch đến thành phố bằng đường hàng không. Vì vậy, việc đầu tư nâng cấp hạ tầng sân bay có ý nghĩa trực tiếp đối với hoạt động du lịch, dịch vụ và phát triển kinh tế địa phương.",
+      "Chủ tịch UBND TP. Đà Nẵng Nguyễn Mạnh Hùng phát biểu, nhấn mạnh ý nghĩa của dự án đối với việc hoàn thiện hạ tầng hàng không và thúc đẩy phát triển kinh tế - xã hội thành phố. (Ảnh: Q.H)",
+      "Theo kế hoạch, dự án được triển khai từ tháng 1/2027 đến tháng 9/2027, trong điều kiện Cảng hàng không quốc tế Đà Nẵng vẫn duy trì hoạt động khai thác. Đáng chú ý, thời gian thi công trùng với dịp Tết Nguyên đán Đinh Mùi, mùa đón khách quốc tế và cao điểm du lịch hè năm 2027.",
+      "Đây là thách thức đối với chủ đầu tư, nhà thầu và các đơn vị liên quan trong việc tổ chức thi công, bảo đảm an toàn hàng không nhưng không làm gián đoạn hoạt động khai thác của sân bay.",
+      "Lãnh đạo Bộ Xây dựng yêu cầu Ban Quản lý dự án Thăng Long cùng các đơn vị thi công tập trung nhân lực, thiết bị, kiểm soát chặt chẽ tiến độ, chất lượng công trình và an toàn lao động. Trong đó, hạng mục đường cất hạ cánh 35L/17R được yêu cầu phấn đấu hoàn thành trong tháng 6/2027.",
+      "Về phía địa phương, UBND thành phố Đà Nẵng cam kết phối hợp với Bộ Xây dựng, chủ đầu tư và nhà thầu để kịp thời tháo gỡ khó khăn liên quan đến giao thông, vật liệu xây dựng, môi trường và an ninh trật tự. Các đơn vị cũng cần chủ động phương án tổ chức thi công, hạn chế thấp nhất ảnh hưởng đến hoạt động bay, nhất là các chuyến bay quốc tế.",
+      "Việc đầu tư cải tạo đường cất hạ cánh và đường lăn được kỳ vọng góp phần hoàn thiện hạ tầng hàng không, nâng cao năng lực kết nối của Đà Nẵng với các trung tâm kinh tế, du lịch trong nước và quốc tế, tạo nền tảng cho mục tiêu tăng trưởng kinh tế của thành phố trong giai đoạn 2027 - 2030."
+    ],
+    "fieldNote": null,
+    "follow": null,
+    "related": [],
+    "sources": [
+      {
+        "name": "Tạp chí Hữu cơ Việt Nam",
+        "url": "https://banduong.vn/Da-Nang-dau-tu-1427-ty-dong-nang-cap-ha-tang-khu-bay-d32146.html"
+      }
+    ],
+    "originType": "dang-lai",
+    "assignment": "",
+    "submittedBy": "dang-bai",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  {
     "id": "da-nang-tong-ket-hanh-trinh-thuc-day-thanh-nien-cong-dong-phat-trien-do-thi-ben",
     "slug": "bai-da-nang-tong-ket-hanh-trinh-thuc-day-thanh-nien-cong-dong-phat-trien-do-thi-ben",
     "title": "Đà Nẵng tổng kết hành trình thúc đẩy thanh niên, cộng đồng phát triển đô thị bền vững",
