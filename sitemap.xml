@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://vietchannel.vn/chuyen-muc/giao-thong-ha-tang/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://vietchannel.vn/dia-danh/da-nang/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -119,6 +119,12 @@
     <lastmod>2026-09-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://vietchannel.vn/bai/da-nang-dau-tu-1-427-ty-dong-nang-cap-ha-tang-khu-bay.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://vietchannel.vn/bai/da-nang-tong-ket-hanh-trinh-thuc-day-thanh-nien-cong-dong-phat-trien-do-thi-ben.html</loc>
