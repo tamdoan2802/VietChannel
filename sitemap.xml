@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://vietchannel.vn/chuyen-muc/van-hoa-doi-song/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -122,6 +122,12 @@
   </url>
   <url>
     <loc>https://vietchannel.vn/bai/da-nang-dau-tu-1-427-ty-dong-nang-cap-ha-tang-khu-bay.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vietchannel.vn/bai/cap-cuu-nguoi-phu-nu-ban-hang-rong-bi-banh-xe-vang-trung.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
