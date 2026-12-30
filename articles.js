@@ -18,7 +18,7 @@ const ARTICLES = [
     "excerpt": "Dự án cải tạo đường cất hạ cánh và hệ thống đường lăn tại Cảng hàng không quốc tế Đà Nẵng có tổng vốn 1.427 tỷ đồng, nhằm nâng cao an toàn khai thác, đáp ứng nhu cầu vận tải hàng không ngày càng tăng.",
     "image": "images/da-nang-dau-tu-1-427-ty-dong-nang-cap-ha-tang-khu-bay.jpg",
     "caption": "Đại biểu thực hiện nghi thức phát động, chính thức triển khai dự án. (Ảnh: Q.H)",
-    "featured": false,
+    "featured": true,
     "body": [
       "Ngày 28/12, Bộ Xây dựng tổ chức lễ triển khai Dự án đầu tư xây dựng, cải tạo đường cất hạ cánh và đường lăn tại Cảng hàng không quốc tế Đà Nẵng. Dự án có tổng mức đầu tư 1.427 tỷ đồng, sử dụng nguồn vốn ngân sách nhà nước trong kế hoạch đầu tư công trung hạn giai đoạn 2026 - 2030.",
       "Đại biểu thực hiện nghi thức phát động, chính thức triển khai dự án. (Ảnh: Q.H)",
@@ -43,7 +43,7 @@ const ARTICLES = [
     "related": [],
     "sources": [
       {
-        "name": "Tạp chí Hữu cơ Việt Nam",
+        "name": "Tạp chí Bạn đường",
         "url": "https://banduong.vn/Da-Nang-dau-tu-1427-ty-dong-nang-cap-ha-tang-khu-bay-d32146.html"
       }
     ],
@@ -67,7 +67,7 @@ const ARTICLES = [
     "excerpt": "Sáng nay 29/12, Bệnh viện Việt – Hàn Đà Nẵng thông tin vừa tiếp nhận cấp cứu người phụ nữ 57 tuổi bị đa chấn thương do bánh xe bất ngờ văng trúng khi đang ngồi bán hàng rong phía trong lề đường. Bệnh viện đã nhanh chóng phối hợp nhiều chuyên khoa thăm khám, hội chẩn và đưa ra phương án xử trí kịp thời.",
     "image": "images/cap-cuu-nguoi-phu-nu-ban-hang-rong-bi-banh-xe-vang-trung.jpg",
     "caption": "Bác sĩ Khoa Cấp cứu, Bệnh viện Việt – Hàn Đà Nẵng thăm khám, đánh giá tình trạng sức khỏe người bệnh sau tai nạn giao thông.",
-    "featured": true,
+    "featured": false,
     "body": [
       "Người bệnh là bà Nguyễn Thị L. (57 tuổi, trú xã Núi Thành, TP. Đà Nẵng).",
       "Theo ông Trần Văn Thuận (chồng người bệnh), thời điểm xảy ra tai nạn, bà L. đang ngồi bán hàng rong ở phía trong lề đường thì bất ngờ bị bánh xe văng trúng, gây nhiều tổn thương trên cơ thể. Ngay sau tai nạn, người bệnh nhanh chóng được đưa đến Khoa Cấp cứu, Bệnh viện Việt – Hàn Đà Nẵng vào khoảng 8h45 cùng ngày.",
